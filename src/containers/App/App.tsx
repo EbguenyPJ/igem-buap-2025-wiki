@@ -1,12 +1,12 @@
 import "./App.css";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { Route, Routes } from "react-router-dom";
 import { getPathMapping, stringToSlug } from "../../utils";
 import { useEffect } from "react";
-import { Navbar } from "../../components/Navbar";
 import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
+import { Button } from "@/components/ui/button";
+import { Navbar } from "@/components/Navbar";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -28,7 +28,6 @@ const App = () => {
       {/* Navigation */}
       <Navbar />
 
-      {/* Header and PageContent */}
       <Routes>
         {Object.entries(pathMapping).map(
           ([path, { title, lead, component: Component }]) => (
@@ -44,7 +43,7 @@ const App = () => {
                 </>
               }
             />
-          ),
+          )
         )}
         <Route
           path="*"
