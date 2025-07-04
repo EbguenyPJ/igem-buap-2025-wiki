@@ -5,8 +5,7 @@ import { useEffect } from "react";
 import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
-import { Button } from "@/components/ui/button";
-import { Navbar } from "@/components/Navbar";
+import Navbar from "@/components/Navbar";
 
 const App = () => {
   const pathMapping = getPathMapping();
