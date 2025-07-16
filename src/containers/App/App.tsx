@@ -23,7 +23,7 @@ const App = () => {
   }, [title]);
 
   return (
-    <>
+    <div className="flex flex-col">
       {/* Navigation */}
       <Navbar />
 
@@ -61,7 +61,7 @@ const App = () => {
       {/* Footer */}
       {/* MUST mention license AND have a link to team wiki's repository on gitlab.igem.org */}
       <Footer />
-    </>
+    </div>
   );
 };
 
