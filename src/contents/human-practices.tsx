@@ -1,4 +1,7 @@
+import Card from "@/components/human_practices/Card";
 import { Inspirations, InspirationLink } from "../components/Inspirations";
+import { Award, BookOpen, UsersRound } from "lucide-react";
+import talaveraBackground from '@/assets/talaveraback.svg'
 
 export function HumanPractices() {
   const links: InspirationLink[] = [
@@ -12,100 +15,61 @@ export function HumanPractices() {
 
   return (
     <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Silver Medal Criterion #2</h4>
-            <p>
-              Explain how you have determined your work is responsible and good
-              for the world.
-            </p>
-            <hr />
-            <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/medals">
-                Medals page
-              </a>{" "}
-              for more information.
-            </p>
-          </div>
-
-          <div className="bd-callout bd-callout-info">
-            <h4>Best Integrated Human Practices</h4>
-            <p>
-              How does your project affect society and how does society
-              influence the direction of your project? How might ethical
-              considerations and stakeholder input guide your project purpose,
-              design and the experiments you conduct in the lab? How did this
-              feedback enter into the process of your work throughout the iGEM
-              Competition? Document a thoughtful and creative approach to
-              exploring these questions and how your project evolved in the
-              process, to compete for this award.
-            </p>
-            <hr />
-            <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/special-prizes">
-                Special Prizes page
-              </a>{" "}
-              for more information.
-            </p>
-          </div>
-        </div>
+      <div className="relative flex flex-col justify-center items-center gap-4 px-14">
+        <img src={talaveraBackground} className="absolute -top-4 opacity-40 mask-t-from-80% mask-b-from-5%"/>
+        <h1 className="font-semibold text-4xl text-primary">Human Practices</h1>
+        <p className="font-medium text-xl italic text-primary">
+          "Biotecnología que respira cultura, ética y compromiso social"
+        </p>
+        <p className="font-normal text-lg text-center text-primary/70">
+          El proyecto iGEM BUAP 2025 nació de la inquietud de un grupo de
+          estudiantes comprometidos con la ciencia, la salud y su comunidad. El
+          14 de noviembre de 2024, inspirados por el deseo de transformar la
+          curiosidad en acción, iniciamos la propuesta de incorporarnos a iGEM
+          con la meta de crear algo que no solo resolviera un problema médico
+          real, sino que también tocara vidas y ofreciera soluciones accesibles.
+          Nuestra elección: el surfactante pulmonar. Esta decisión no fue
+          casual. Nos basamos en revisiones científicas y entrevistas con
+          profesionales de la salud que indicaban la urgente necesidad de contar
+          con alternativas viables, sostenibles y accesibles para tratar
+          enfermedades asociadas a la disfunción del surfactante, desde el
+          síndrome de dificultad respiratoria neonatal hasta patologías
+          pulmonares crónicas en adultos. Así, construimos una propuesta que
+          conjuga la biología sintética con el compromiso social. Nuestro
+          trabajo se articula desde tres pilares fundamentales.
+        </p>
+         <div className="container grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-15">
+        <Card
+          icon={BookOpen}
+          title="Educación y comunicación"
+          list={[
+            "Talleres escolares desde primaria hasta preparatoria",
+            "Extracción de ADN con materiales caseros",
+            "Cápsulas audiovisuales y contenido digital",
+            "Charlas sobre biotecnología y ética",
+          ]}
+        />
+        <Card
+          icon={UsersRound}
+          title="Impacto social"
+          list={[
+            "Enfoque en patologías del surfactante pulmonar",
+            "Entrevistas con profesionales médicos", "Materiales de apoyo para familias", "Análisis de plataformas de expresión",
+          ]}
+        />
+        <Card
+          icon={Award}
+          title="Sustentabilidad y Bioética"
+          list={[
+            "Diseño de bioproductos sostenibles",
+            "Ciencia colaborativa y acceso abierto",
+            "Orientación hacia el bienestar común",
+            "Enfoque libre de derivados animales",
+          ]}
+        />
       </div>
-
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>Overview</h2>
-          <hr />
-          <p>
-            At iGEM, Human Practices is about more than just outreach. It's
-            about actively considering the societal implications of your
-            synthetic biology project and demonstrating how those considerations
-            have shaped your work. This page documents our team's Human
-            Practices activities and their impact on our project.
-          </p>
-          <div className="bd-callout bd-callout-info">
-            <p>
-              For more information, visit the{" "}
-              <a href="https://responsibility.igem.org/human-practices/what-is-human-practices">
-                Human Practices Hub
-              </a>
-              .
-            </p>
-          </div>
-          <ul>
-            <li>
-              You should demonstrate how you have thoughtfully and creatively
-              addressed the question: "Is our project responsible and good for
-              the world?"
-            </li>
-            <li>
-              Clearly identify the ethical, social, safety, security, and
-              sustainability issues relevant to your project.
-            </li>
-            <li>
-              Document all interactions with experts, stakeholders, and the
-              public.
-            </li>
-            <li>
-              Explain how the insights gained from your Human Practices
-              activities influenced your project's purpose, design, and
-              execution.
-            </li>
-            <li>
-              Discuss any ethical dilemmas or challenges encountered during your
-              project.
-            </li>
-            <li>
-              Assess the potential social impact of your project, both positive
-              and negative.
-            </li>
-            <li>Consider the perspectives of diverse stakeholders.</li>
-          </ul>
-        </div>
-        <Inspirations inspirationLinkList={links} />
       </div>
+     
     </>
   );
 }

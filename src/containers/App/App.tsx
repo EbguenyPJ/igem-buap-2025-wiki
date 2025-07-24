@@ -23,7 +23,7 @@ const App = () => {
   }, [title]);
 
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col items-center w-full gap-4">
       {/* Navigation */}
       <Navbar />
 
@@ -35,8 +35,7 @@ const App = () => {
               path={path}
               element={
                 <>
-                  <Header title={title || ""} lead={lead || ""} />
-                  <div className="container">
+                  <div className="">
                     <Component />
                   </div>
                 </>

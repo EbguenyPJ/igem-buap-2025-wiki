@@ -3,10 +3,9 @@ import {
   NavigationMenu,
   NavigationMenuLink,
 } from "./ui/navigation-menu";
-
 const Navbar = () => {
   return (
-    <div className="flex justify-between p-4 items-center sticky top-0 bg-white border-b-2">
+    <div className="hidden sm:flex justify-between p-4 items-center sticky top-0 bg-white border-b-2 self-stretch z-10" >
 
     <p>IGEM BUAP</p>
       <NavigationMenu className="flex gap-6">
@@ -31,7 +30,7 @@ const Navbar = () => {
         </NavigationMenuLink>
 
         <NavigationMenuLink asChild>
-          <Link to="/human_practices">Human Practices</Link>
+          <Link to="/human-practices">Human Practices</Link>
         </NavigationMenuLink>
       </NavigationMenu>
     </div>
