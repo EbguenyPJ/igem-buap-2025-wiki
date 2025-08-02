@@ -1,5 +1,5 @@
-import { CollaboratorProfileCard } from "@/components/attributions/CollaboratorProfileCard";
-import { collaborators } from "@/consts/attributions-collaborators";
+import { CollaboratorProfileCard } from "./../components/attributions/CollaboratorProfileCard";
+import { collaborators } from "./../consts/attributions-collaborators";
 
 export function Collaborators() {
   return (

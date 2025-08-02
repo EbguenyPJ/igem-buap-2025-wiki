@@ -1,5 +1,5 @@
-import { AdvisorProfileCard } from "@/components/attributions/AdvisorProfileCard";
-import { advisors } from "@/consts/attributions-advisors";
+import { AdvisorProfileCard } from "./../components/attributions/AdvisorProfileCard";
+import { advisors } from "./../consts/attributions-advisors";
 
 export function Advisors() {
   return (

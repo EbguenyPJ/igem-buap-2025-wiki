@@ -1,4 +1,4 @@
-import { Sponsor } from "@/types/sponsor";
+import { Sponsor } from "./../../types/sponsor";
 
 export function SponsorCard({ name, description, logo }: Sponsor) {
   return (

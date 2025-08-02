@@ -1,4 +1,4 @@
-import patternBackground from "@/assets/images/background-pattern.jpg";
+import patternBackground from "./../assets/images/background-pattern.jpg";
 
 export function PatternBackground({ className }: { className?: string }) {
   return (

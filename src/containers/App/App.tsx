@@ -1,10 +1,10 @@
-import { Navbar } from "@/components/Navbar";
-import "@/styles/globals.css";
+import { Navbar } from "./../../components/Navbar";
+import "./../../styles/globals.css";
 import { useEffect } from "react";
 import { Route, Routes } from "react-router-dom";
-import { Footer } from "@/components/Footer";
-import { NotFound } from "@/components/NotFound";
-import { getPathMapping, stringToSlug } from "@/utils";
+import { Footer } from "./../../components/Footer";
+import { NotFound } from "./../../components/NotFound";
+import { getPathMapping, stringToSlug } from "./../../utils";
 
 const App = () => {
   const pathMapping = getPathMapping();

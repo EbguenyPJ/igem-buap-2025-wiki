@@ -1,4 +1,4 @@
-import { Collaborator } from "@/types/collaborator";
+import { Collaborator } from "./../../types/collaborator";
 import { MailIcon } from "lucide-react";
 
 export function CollaboratorProfileCard({

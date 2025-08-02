@@ -1,6 +1,6 @@
-import { sponsors } from "@/consts/attributions-sponsors";
-import { SponsorCard } from "@/components/attributions/SponsorCard";
-import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
+import { sponsors } from "./../consts/attributions-sponsors";
+import { SponsorCard } from "./../components/attributions/SponsorCard";
+import { TochtliAvatar } from "./../components/visuals/TochtliAvatar";
 
 export function Sponsors() {
   return (

@@ -1,4 +1,4 @@
-import { Advisors, Collaborators, Sponsors, Home } from "@/contents";
+import { Advisors, Collaborators, Sponsors, Home } from "./contents";
 // import {
 //   Attributions,
 //   Contribution,

@@ -9,9 +9,9 @@ import {
   NavigationMenuLink,
   NavigationMenuList,
   NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu";
+} from "./../components/ui/navigation-menu";
 
-import { IGemLogo } from "@/components/IGemLogo";
+import { IGemLogo } from "./../components/IGemLogo";
 import { Toggle } from "./ui/toggle";
 
 export function Navbar() {
