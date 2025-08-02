@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export function NotFound() {
   return (
-    <div className="d-flex flex-column justify-content-center align-items-center">
+    <div className="mx-auto w-full max-w-7xl text-center">
       <h1 className="not-found-title" style={{ fontSize: "100pt" }}>
         404
       </h1>

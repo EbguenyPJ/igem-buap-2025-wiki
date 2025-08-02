@@ -17,7 +17,7 @@ export function Inspirations({ inspirationLinkList }: InspirationsProps) {
         <h2>Inspirations</h2>
         <hr />
         <ul>
-          {inspirationLinkList.map((inspirationLink) => {
+          {inspirationLinkList.map(inspirationLink => {
             const { year, teamName, pageName } = inspirationLink;
             const teamSlug = stringToSlug(teamName);
             const pageSlug = pageName ? `/${stringToSlug(pageName)}` : "";

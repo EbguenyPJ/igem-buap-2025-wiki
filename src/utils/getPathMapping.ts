@@ -17,7 +17,7 @@ export const getPathMapping = () => {
         lead: item.lead,
       };
     } else if ("folder" in item && item.folder) {
-      item.folder.forEach((page) => {
+      item.folder.forEach(page => {
         if (page.path && page.component) {
           map[page.path] = {
             name: page.name,

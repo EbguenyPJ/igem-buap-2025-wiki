@@ -5,7 +5,7 @@
   "tsx": true,
   "tailwind": {
     "config": "",
-    "css": "src/containers/App/App.css",
+    "css": "@/styles/globals.css",
     "baseColor": "slate",
     "cssVariables": true,
     "prefix": ""
