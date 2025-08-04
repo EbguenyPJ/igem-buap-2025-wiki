@@ -3,10 +3,10 @@ import Nav from "react-bootstrap/Nav";
 import BootstrapNavbar from "react-bootstrap/Navbar";
 import NavDropdown from "react-bootstrap/NavDropdown";
 import { Link } from "react-router-dom";
-import Pages from "../pages.ts";
+import { pages } from "@/pages";
 
 export function Navbar() {
-  const pages = Pages.map((item, pageIndex) => {
+  const navItems = pages.map((item, pageIndex) => {
     if ("folder" in item && item.folder) {
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
@@ -47,7 +47,7 @@ export function Navbar() {
         </BootstrapNavbar.Brand>
         <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
         <BootstrapNavbar.Collapse id="basic-navbar-nav">
-          <Nav className="left-aligned">{pages}</Nav>
+          <Nav className="left-aligned">{navItems}</Nav>
         </BootstrapNavbar.Collapse>
       </Container>
     </BootstrapNavbar>
