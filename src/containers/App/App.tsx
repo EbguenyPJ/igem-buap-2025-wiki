@@ -14,11 +14,11 @@ function App() {
   const location = useLocation();
 
   const currentPage = pages.find((page) => page.path === location.pathname);
-  const pageTitle = currentPage?.title ?? "Not Found";
+  const pageTitle = currentPage ? currentPage.title : "Not Found";
 
   useEffect(() => {
     const team = import.meta.env.VITE_TEAM_NAME;
-    const year = import.meta.env.VITE_YEAR;
+    const year = import.meta.env.VITE_TEAM_YEAR;
 
     document.title = `${pageTitle} | ${team} iGEM ${year}`;
   }, [pageTitle]);
