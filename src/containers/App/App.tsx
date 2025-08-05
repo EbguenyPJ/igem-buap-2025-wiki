@@ -4,9 +4,9 @@ import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
 import { Footer } from "../../components/Footer";
 import { Header } from "../../components/Header";
-import { Navbar } from "../../components/Navbar1";
+import { Navbar } from "../../components/Navbar";
 import { NotFound } from "../../components/NotFound";
-import "@/styles/globals.css";
+import "./App.css";
 
 const pages = flattenPages();
 
