@@ -1,3 +1,4 @@
+import "@/styles/globals.css";
 import { flattenPages } from "@/utils/flattenPages";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { useEffect } from "react";
@@ -6,7 +7,6 @@ import { Footer } from "../../components/Footer";
 import { Header } from "../../components/Header";
 import { Navbar } from "../../components/Navbar1";
 import { NotFound } from "../../components/NotFound";
-import "@/styles/globals.css";
 
 const pages = flattenPages();
 
