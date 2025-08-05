@@ -24,7 +24,7 @@ function App() {
   }, [pageTitle]);
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <>
       <Navbar />
 
       <Routes>
@@ -34,9 +34,10 @@ function App() {
             path={path}
             element={
               <>
-                <main className="container mt-20">
+                <Header title={title} lead={lead || ""} />
+                <div className="container">
                   <Component />
-                </main>
+                </div>
               </>
             }
           />
@@ -54,7 +55,7 @@ function App() {
       </Routes>
 
       <Footer />
-    </div>
+    </>
   );
 }
 
