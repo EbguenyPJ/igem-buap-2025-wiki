@@ -1,4 +1,4 @@
-import { stringToSlug } from "@/utils/stringToSlug";
+import { stringToSlug } from "../utils";
 
 export interface InspirationLink {
   year: number;
