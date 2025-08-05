@@ -1,5 +1,4 @@
 import {
-  Attributions,
   Contribution,
   Description,
   Education,
@@ -7,11 +6,13 @@ import {
   Experiments,
   Home,
   HumanPractices,
-  Members,
   Model,
   Notebook,
   Results,
+  Sponsors,
 } from "@/contents";
+import { Advisors } from "./contents/advisors";
+import { Collaborators } from "./contents/collaborators";
 
 interface Base {
   name: string | undefined;
@@ -39,27 +40,27 @@ export const pages: (Page | Folder)[] = [
     lead: "Your iGEM Journey Begins Here! We wish you a successful and rewarding season!",
   },
   {
-    name: "Atributions",
+    name: "Attributions",
     folder: [
       {
         name: "Advisors",
         title: "Meet Our Team",
         path: "/advisors",
-        component: Members,
+        component: Advisors,
         lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
       },
       {
         name: "Collaborators",
         title: "Collaborators",
         path: "/collaborators",
-        component: Attributions,
+        component: Collaborators,
         lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
       {
         name: "Sponsors",
         title: "Sponsors",
         path: "/sponsors",
-        component: Attributions,
+        component: Sponsors,
         lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
     ],
