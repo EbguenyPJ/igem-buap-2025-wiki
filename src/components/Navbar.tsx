@@ -16,21 +16,21 @@ export function Navbar() {
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
           return (
-            <NavigationMenuLink asChild>
+            <NavigationMenuLink key={subpageIndex} asChild>
               <Link to={subpage.path}>{subpage.name}</Link>
             </NavigationMenuLink>
           );
         }
       });
       return (
-        <NavigationMenuItem>
+        <NavigationMenuItem key={pageIndex}>
           <NavigationMenuTrigger>{item.name}</NavigationMenuTrigger>
           <NavigationMenuContent>{folderItems}</NavigationMenuContent>
         </NavigationMenuItem>
       );
     } else if ("path" in item && item.path) {
       return (
-        <NavigationMenuItem>
+        <NavigationMenuItem key={pageIndex}>
           <NavigationMenuLink asChild>
             <Link to={item.path}>{item.name}</Link>
           </NavigationMenuLink>
