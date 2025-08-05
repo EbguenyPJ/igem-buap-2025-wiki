@@ -7,29 +7,13 @@ import {
   Home,
   HumanPractices,
   Model,
+  Collaborators,
+  Advisors,
   Notebook,
   Results,
   Sponsors,
 } from "@/contents";
-import { Advisors } from "./contents/advisors";
-import { Collaborators } from "./contents/collaborators";
-
-interface Base {
-  name: string | undefined;
-}
-
-class Page implements Base {
-  name: string | undefined;
-  title: string | undefined;
-  path: string | undefined;
-  component: React.FC | undefined;
-  lead: string | undefined;
-}
-
-class Folder implements Base {
-  name: string | undefined;
-  folder: Page[] | undefined;
-}
+import { Page, Folder } from "@/types/page-folder";
 
 export const pages: (Page | Folder)[] = [
   {
