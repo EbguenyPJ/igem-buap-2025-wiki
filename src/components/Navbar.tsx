@@ -1,13 +1,8 @@
-import {
-  NavigationMenu,
-  NavigationMenuContent,
-  NavigationMenuItem,
-  NavigationMenuLink,
-  NavigationMenuList,
-  NavigationMenuTrigger,
-} from "@/components/ui/navigation-menu";
+import Container from "react-bootstrap/Container";
+import Nav from "react-bootstrap/Nav";
+import BootstrapNavbar from "react-bootstrap/Navbar";
+import NavDropdown from "react-bootstrap/NavDropdown";
 import { Link } from "react-router-dom";
-import { IGemLogo } from "@/components/shared/IGemLogo";
 import { pages } from "@/pages";
 
 export function Navbar() {
@@ -16,37 +11,45 @@ export function Navbar() {
       const folderItems = item.folder.map((subpage, subpageIndex) => {
         if (subpage.path) {
           return (
-            <NavigationMenuLink asChild>
-              <Link to={subpage.path}>{subpage.name}</Link>
-            </NavigationMenuLink>
+            <NavDropdown.Item
+              key={`subpage-${pageIndex}-${subpageIndex}`}
+              as={Link}
+              to={subpage.path}
+            >
+              {subpage.name}
+            </NavDropdown.Item>
           );
         }
       });
       return (
-        <NavigationMenuItem>
-          <NavigationMenuTrigger>{item.name}</NavigationMenuTrigger>
-          <NavigationMenuContent>{folderItems}</NavigationMenuContent>
-        </NavigationMenuItem>
+        <NavDropdown
+          key={`page-${pageIndex}`}
+          title={item.name}
+          id={`page-${pageIndex}`}
+        >
+          {folderItems}
+        </NavDropdown>
       );
     } else if ("path" in item && item.path) {
       return (
-        <NavigationMenuItem>
-          <NavigationMenuLink asChild>
-            <Link to={item.path}>{item.name}</Link>
-          </NavigationMenuLink>
-        </NavigationMenuItem>
+        <Nav.Link key={`page-${pageIndex}`} as={Link} to={item.path}>
+          {item.name}
+        </Nav.Link>
       );
     }
   });
 
   return (
-    <header className="fixed z-10 w-full border-b border-gray-200 bg-white">
-      <nav className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-2 md:px-0">
-        <IGemLogo />
-        <NavigationMenu>
-          <NavigationMenuList>{navItems}</NavigationMenuList>
-        </NavigationMenu>
-      </nav>
-    </header>
+    <BootstrapNavbar expand="lg" className="bg-body-tertiary" fixed="top">
+      <Container>
+        <BootstrapNavbar.Brand>
+          {import.meta.env.VITE_TEAM_NAME}
+        </BootstrapNavbar.Brand>
+        <BootstrapNavbar.Toggle aria-controls="basic-navbar-nav" />
+        <BootstrapNavbar.Collapse id="basic-navbar-nav">
+          <Nav className="left-aligned">{navItems}</Nav>
+        </BootstrapNavbar.Collapse>
+      </Container>
+    </BootstrapNavbar>
   );
 }
