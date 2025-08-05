@@ -13,7 +13,7 @@ const pages = flattenPages();
 function App() {
   const location = useLocation();
 
-  const currentPage = pages.find((page) => page.path === location.pathname);
+  const currentPage = pages.find(page => page.path === location.pathname);
   const pageTitle = currentPage ? currentPage.title : "Not Found";
 
   useEffect(() => {
