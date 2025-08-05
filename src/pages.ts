@@ -1,28 +1,33 @@
 import {
-  Home,
-  Members,
   Attributions,
   Contribution,
   Description,
-  Entrepreneurship,
   Engineering,
-  Results,
   Experiments,
-  Education,
-  Hardware,
+  Home,
   HumanPractices,
+  Notebook,
+  Results,
+  SafetyAndSecurity,
+  Members,
+  Education,
+  Entrepreneurship,
+  Hardware,
   Inclusivity,
   Measurement,
   Model,
-  Notebook,
   Plant,
-  SafetyAndSecurity,
   Software,
   Sustainability,
-} from "@/contents";
+} from "./contents";
 
 interface Base {
   name: string | undefined;
+}
+
+class Folder implements Base {
+  name: string | undefined;
+  folder: Page[] | undefined;
 }
 
 class Page implements Base {
@@ -33,12 +38,7 @@ class Page implements Base {
   lead: string | undefined;
 }
 
-class Folder implements Base {
-  name: string | undefined;
-  folder: Page[] | undefined;
-}
-
-export const pages: (Page | Folder)[] = [
+const Pages: (Page | Folder)[] = [
   {
     name: "Home",
     title: "Home",
@@ -205,3 +205,5 @@ export const pages: (Page | Folder)[] = [
     ],
   },
 ];
+
+export default Pages;
