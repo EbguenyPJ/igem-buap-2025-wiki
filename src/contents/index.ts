@@ -11,6 +11,7 @@ export * from "./hardware";
 export * from "./home";
 export * from "./human-practices";
 export * from "./inclusivity";
+export * from "./index";
 export * from "./measurement";
 export * from "./members";
 export * from "./model";
