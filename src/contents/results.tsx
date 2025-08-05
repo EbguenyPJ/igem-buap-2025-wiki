@@ -22,34 +22,21 @@ export function Results() {
           <h2>What Should this Page Contain?</h2>
           <hr />
           <ul>
-            <li>
-              Clearly and objectively describe the results of your experiments
-              and research.
-            </li>
+            <li>Clearly and objectively describe the results of your experiments and research.</li>
             <li>Use tables, graphs, and images to visualize your data.</li>
+            <li>Discuss the implications of your findings in the context of your project goals.</li>
+            <li>Highlight any trends, patterns, or significant observations.</li>
             <li>
-              Discuss the implications of your findings in the context of your
-              project goals.
+              Include an analysis summary section to synthesize your findings and discuss their
+              overall significance.
             </li>
             <li>
-              Highlight any trends, patterns, or significant observations.
+              Outline your future plans for the project, including potential applications, further
+              research, and development.
             </li>
-            <li>
-              Include an analysis summary section to synthesize your findings
-              and discuss their overall significance.
-            </li>
-            <li>
-              Outline your future plans for the project, including potential
-              applications, further research, and development.
-            </li>
-            <li>
-              Explain what went wrong and what you learned from these
-              experiences.
-            </li>
+            <li>Explain what went wrong and what you learned from these experiences.</li>
             <li>Discuss potential improvements or alternative approaches.</li>
-            <li>
-              Emphasize the importance of scientific honesty and transparency.
-            </li>
+            <li>Emphasize the importance of scientific honesty and transparency.</li>
           </ul>
         </div>
         <Inspirations inspirationLinkList={links} />

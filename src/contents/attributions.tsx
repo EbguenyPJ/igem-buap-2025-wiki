@@ -28,16 +28,13 @@ export function Attributions() {
           <div className="bd-callout bd-callout-info">
             <h4>Bronze Medal Criterion #2</h4>
             <p>
-              Describe what work your team members did and what other people did
-              for your project using the standardized Project Attributions Form.
+              Describe what work your team members did and what other people did for your project
+              using the standardized Project Attributions Form.
             </p>
             <hr />
             <p>
-              Visit the{" "}
-              <a href="https://competition.igem.org/judging/medals">
-                Medals page
-              </a>{" "}
-              for more information.
+              Visit the <a href="https://competition.igem.org/judging/medals">Medals page</a> for
+              more information.
             </p>
           </div>
         </div>
@@ -51,8 +48,7 @@ export function Attributions() {
             <li>The standard navigation menu of your wiki</li>
             <li>The standard footer of your wiki</li>
             <li>
-              The embedded iframe containing your standardized team's Project
-              Attribution form.
+              The embedded iframe containing your standardized team's Project Attribution form.
             </li>
             <li>Nothing else</li>
           </ul>
@@ -64,26 +60,22 @@ export function Attributions() {
           <h2>Tips for Success</h2>
           <hr />
           <p>
-            Teams must use the official Attributions form. This form clearly
-            delineates the work conducted by your team members and the support
-            received from others. Carefully review the instructions and
-            requirements of this deliverable on the{" "}
+            Teams must use the official Attributions form. This form clearly delineates the work
+            conducted by your team members and the support received from others. Carefully review
+            the instructions and requirements of this deliverable on the{" "}
             <a href="https://competition.igem.org/deliverables/project-attribution">
               Project Attribution page
             </a>
             . Please note:
           </p>
           <ul>
+            <li>Teams must use the standard form. Do not create your own form.</li>
             <li>
-              Teams must use the standard form. Do not create your own form.
+              The standard Attributions Form must be filled out completely, accurately and honestly.
             </li>
             <li>
-              The standard Attributions Form must be filled out completely,
-              accurately and honestly.
-            </li>
-            <li>
-              For the best results, we recommend teams start filling out the
-              Attributions Form early in the season and updating it often.
+              For the best results, we recommend teams start filling out the Attributions Form early
+              in the season and updating it often.
             </li>
           </ul>
         </div>
