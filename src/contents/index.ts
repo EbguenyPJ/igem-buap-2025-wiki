@@ -1,4 +1,6 @@
+export * from "./advisors";
 export * from "./attributions";
+export * from "./collaborators";
 export * from "./contribution";
 export * from "./description";
 export * from "./education";
@@ -17,4 +19,5 @@ export * from "./plant";
 export * from "./results";
 export * from "./safety-and-security";
 export * from "./software";
+export * from "./sponsors";
 export * from "./sustainability";
