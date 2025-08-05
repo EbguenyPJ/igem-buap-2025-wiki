@@ -1,12 +1,11 @@
 import "@/styles/globals.css";
 import { flattenPages } from "@/utils/flattenPages";
-import "bootstrap/dist/css/bootstrap.min.css";
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
-import { Footer } from "../../components/Footer";
-import { Header } from "../../components/Header";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
 import { Navbar } from "@/components/Navbar";
-import { NotFound } from "../../components/NotFound";
+import { NotFound } from "@/components/NotFound";
 
 const pages = flattenPages();
 
@@ -34,7 +33,7 @@ function App() {
             path={path}
             element={
               <>
-                <main className="container mt-20">
+                <main className="mx-auto mt-20 w-full max-w-7xl">
                   <Component />
                 </main>
               </>
