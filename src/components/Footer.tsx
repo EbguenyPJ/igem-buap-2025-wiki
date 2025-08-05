@@ -6,14 +6,14 @@ export function Footer() {
   const teamSlug = stringToSlug(teamName);
 
   return (
-    <footer className="pt-5 pb-5 footer py-5 mt-5 bg-dark text-white">
+    <footer className="footer bg-dark mt-5 py-5 pt-5 pb-5 text-white">
       <div className="container">
         <div className="row mb-4">
           <div className="col-lg-6 col-xs-12">
             <h4 className="mb-3">Heading</h4>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac
-              ante mollis quam tristique convallis
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam ac ante mollis quam
+              tristique convallis
             </p>
           </div>
           <div className="col-lg-3 col-xs-12">
