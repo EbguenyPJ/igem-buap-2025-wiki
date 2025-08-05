@@ -43,7 +43,7 @@ export function Navbar() {
     <header className="fixed z-10 w-full border-b border-gray-200 bg-white">
       <nav className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-2 md:px-0">
         <IGemLogo />
-        <NavigationMenu>
+        <NavigationMenu viewport={false}>
           <NavigationMenuList>{navItems}</NavigationMenuList>
         </NavigationMenu>
       </nav>
