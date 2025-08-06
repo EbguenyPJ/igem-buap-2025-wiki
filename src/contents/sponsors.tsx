@@ -4,17 +4,11 @@ import { TochtliGratefulAvatar } from "@/components/visuals/TochtliGratefulAvata
 
 export function Sponsors() {
   return (
-    <section>
-      <h1 className="mx-auto mb-10 max-w-[300px] text-center text-4xl font-bold text-black">
-        Collaborators
-      </h1>
-
-      <div className="relative grid grid-cols-1 gap-8 px-8 md:grid-cols-3">
-        {sponsors.map(sponsor => (
-          <SponsorCard key={sponsor.name} {...sponsor} />
-        ))}
-        <TochtliGratefulAvatar />
-      </div>
+    <section className="relative grid grid-cols-1 gap-8 px-8 md:grid-cols-3">
+      {sponsors.map(sponsor => (
+        <SponsorCard key={sponsor.name} {...sponsor} />
+      ))}
+      <TochtliGratefulAvatar />
     </section>
   );
 }
