@@ -1,12 +1,27 @@
 import { Sponsor } from "@/types/sponsor";
+import { Card, CardContent } from "@/components/ui/card";
 
 export function SponsorCard({ name, description, logo }: Sponsor) {
   return (
-    <article key={name} className="flex flex-col items-center gap-y-4 rounded-2xl bg-[#edf5ff] p-8">
-      <img src={logo} alt={`Avatar - ${name}`} className="h-auto w-64 rounded-md object-cover" />
-      <div className="flex flex-col gap-y-4">
-        <p className="text-justify text-pretty text-black">{description}</p>
-      </div>
-    </article>
+    <Card className="group relative items-center justify-center overflow-hidden border-border bg-card transition-all duration-500 hover:shadow-lg">
+      <CardContent className="p-0">
+        <div className="flex flex-col items-center justify-center p-4">
+          <figure className="h-auto w-56 overflow-hidden">
+            <img
+              src={logo}
+              alt={name}
+              className="h-full w-full overflow-hidden rounded-md object-cover"
+            />
+          </figure>
+        </div>
+
+        <div className="flex max-h-0 flex-col justify-center gap-y-4 overflow-hidden transition-all duration-500 ease-in-out group-hover:max-h-96">
+          <h3 className="mt-4 text-center text-lg font-semibold text-foreground">{name}</h3>
+          <p className="px-6 text-justify text-xs leading-relaxed text-muted-foreground">
+            {description}
+          </p>
+        </div>
+      </CardContent>
+    </Card>
   );
 }

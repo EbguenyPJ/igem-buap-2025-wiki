@@ -1,23 +1,39 @@
 import { Advisor } from "@/types/advisor";
+import { Card, CardContent } from "@/components/ui/card";
 import { MailIcon } from "lucide-react";
+import { TochtliIntroducingAvatar } from "@/components/visuals/TochtliIntroducingAvatar";
 
 export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) {
   return (
-    <article key={name} className="flex flex-col items-center gap-y-4 rounded-2xl bg-[#edf5ff] p-8">
-      <img src={avatar} alt={`Avatar - ${name}`} className="h-auto w-56 rounded-md object-cover" />
-      <div className="flex flex-col gap-y-4">
-        <h3 className="text-center text-2xl font-bold">{name}</h3>
-        <p className="text-justify text-pretty text-black">{semblance}</p>
-        <a
-          href={`mailto:${email}`}
-          className="group inline-flex items-center justify-center gap-x-2 text-center text-gray-600"
-        >
-          <MailIcon size={20} />
-          <span className="text-pretty group-hover:underline group-hover:underline-offset-4">
-            {email}
-          </span>
-        </a>
-      </div>
-    </article>
+    <Card className="group overflow-hidden border-border bg-card transition-all duration-500 hover:shadow-lg">
+      <CardContent className="p-0">
+        <div className="flex flex-col items-center justify-center p-4">
+          <div className="relative">
+            <figure className="h-auto w-56 overflow-hidden">
+              <img
+                src={avatar}
+                alt={name}
+                className="h-full w-full overflow-hidden rounded-md object-cover"
+              />
+            </figure>
+          </div>
+          <h3 className="mt-4 text-center text-lg font-semibold text-foreground">{name}</h3>
+        </div>
+
+        <div className="flex max-h-0 flex-col justify-center gap-y-4 overflow-hidden transition-all duration-500 ease-in-out group-hover:max-h-96">
+          <p className="px-6 text-justify text-xs leading-relaxed text-muted-foreground">
+            {semblance}
+          </p>
+
+          <a
+            href={`mailto:${email}`}
+            className="inline-flex items-center justify-center gap-x-2 text-center text-gray-600 hover:underline hover:underline-offset-4"
+          >
+            <MailIcon size={20} />
+            <span className="text-pretty">{email}</span>
+          </a>
+        </div>
+      </CardContent>
+    </Card>
   );
 }
