@@ -1,4 +1,4 @@
-import tochtliGratefulAvatar from "@/assets/images/avatar/tochtli-grateful-avatar1.png";
+import tochtliGratefulAvatar from "@/assets/images/avatar/tochtli-grateful-avatar.png";
 
 export function TochtliGratefulAvatar() {
   return (
