@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { Navbar } from "@/components/Navbar";
 import { NotFound } from "@/components/NotFound";
+import patternPoblano from "@/assets/images/pattern-poblano.webp";
 
 const pages = flattenPages();
 
@@ -25,6 +26,14 @@ function App() {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
+      <div
+        className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat"
+        style={{
+          backgroundImage: `url(${patternPoblano})`,
+          backgroundSize: "100% 100%",
+          top: "80px",
+        }}
+      />
 
       <Routes>
         {pages.map(({ path, title, lead, component: Component }) => (
@@ -33,7 +42,7 @@ function App() {
             path={path}
             element={
               <>
-                <main className="mx-auto mt-20 w-full max-w-7xl">
+                <main className="mx-auto mt-30 w-full max-w-5xl">
                   <Component />
                 </main>
               </>
