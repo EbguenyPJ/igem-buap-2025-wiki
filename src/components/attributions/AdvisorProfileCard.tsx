@@ -9,12 +9,13 @@ export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) 
       <CardContent className="p-0">
         <div className="flex flex-col items-center justify-center p-4">
           <div className="relative">
-            <figure className="h-auto w-56 overflow-hidden">
+            <figure className="relative h-auto w-56">
               <img
                 src={avatar}
                 alt={name}
                 className="h-full w-full overflow-hidden rounded-md object-cover"
               />
+              <TochtliIntroducingAvatar />
             </figure>
           </div>
           <h3 className="mt-4 text-center text-lg font-semibold text-foreground">{name}</h3>
