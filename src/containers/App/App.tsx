@@ -43,6 +43,7 @@ function App() {
             element={
               <>
                 <main className="mx-auto mt-30 w-full max-w-5xl">
+                  <Header title={title} lead={lead} />
                   <Component />
                 </main>
               </>
