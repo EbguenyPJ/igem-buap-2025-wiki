@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export function SponsorCard({ name, description, logo }: Sponsor) {
   return (
-    <Card className="group relative items-center justify-center overflow-hidden border-border bg-card transition-all duration-500 hover:shadow-lg">
+    <Card className="group relative items-center justify-center overflow-hidden border-border bg-[#edf5ff] transition-all duration-500 hover:shadow-lg">
       <CardContent className="p-0">
         <div className="flex flex-col items-center justify-center p-4">
           <figure className="h-auto w-56 overflow-hidden">
