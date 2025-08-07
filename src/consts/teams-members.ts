@@ -8,6 +8,18 @@ export const TEAMS_MEMBERS: Team[] = [
     members: [
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        name: "Mariana Hernandez Cruz",
+        career: "Lic. en Medicina",
+        linkedinUrl: "https://www.linkedin.com/in/mari-hdez-320520317/",
+        email: "mariana.hernandezce@alumno.buap.mx",
+        role: "Team Leader",
+        location: "San Martín Texmelucan, Puebla",
+        academicProfile:
+          "Soy estudiante de noveno semestre de licenciatura en Medicina. Me encuentro participando actualmente en un curso de carteles con enfoque en oncología organizado por la ASCO- OSIG-BUAP, por lo que he desarrolado conocimientos sobre investigación y metodología basicos. He tenido la oportunidad de asistir al 2º Congreso de Oncología para el Médico de Primer ContactoDr. Jorge George Sánchez. Tengo profundo interés en campos como la genética humana, medicina genómica, pediatría, psiquiatría y biología molecular. Por ultimo, poseo cerca de 7 años de experiencia en ilustracion digital, manejando softwares como Paint Tool Sai, ClipStudio y Medibang. Me considero una persona creativa y proactiva, con facilidad para trabajar en equipo.",
+        personalQuote: "Disfruta el camino",
+      },
+      {
+        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
         name: "Leslie Monserrat Hernández Hernández",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/leslie-hernández-hernández-47340b362",
@@ -21,7 +33,6 @@ export const TEAMS_MEMBERS: Team[] = [
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Mónica Alexa Cuautle Martínez",
         career: "Lic. en Biotecnología",
         linkedinUrl: "https://www.linkedin.com/in/mónica-cuautle-12b46a28b-mtz",
@@ -34,7 +45,6 @@ export const TEAMS_MEMBERS: Team[] = [
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Laura Jazmín Hernández Aguirre",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -48,7 +58,6 @@ export const TEAMS_MEMBERS: Team[] = [
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Julio Cesar Bello Aguilar",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/julio-cesar-bello-aguilar-676662330",
@@ -72,19 +81,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "Tuve la oportunidad de estudiar la carrera técnica de Laboratorista Clínico, por lo que tengo conocimiento en la técnica de toma de muestra sanguínea y el análisis de muestras corporales (orina, heces y sangre). Mi perfil también incluye la introducción a áreas como parasitología y bacteriología. He tenido la experiencia de participar en un concurso de protocolos, en el área de productos para la salud, por lo que he desarrollado ciertas habilidades en la redacción de este tipo de proyectos. Por mi experiencia, sé trabajar en equipo de una manera organizada, así como la resolución de problemas. Mi interés en la investigación se inclina a las áreas de inmunología, microbiología y oncología.",
         personalQuote: "Nada es por siempre",
       },
-      {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
 
-        name: "Mariana Hernandez Cruz",
-        career: "Lic. en Medicina",
-        linkedinUrl: "https://www.linkedin.com/in/mari-hdez-320520317/",
-        email: "mariana.hernandezce@alumno.buap.mx",
-        role: "Team Leader",
-        location: "San Martín Texmelucan, Puebla",
-        academicProfile:
-          "Soy estudiante de noveno semestre de licenciatura en Medicina. Me encuentro participando actualmente en un curso de carteles con enfoque en oncología organizado por la ASCO- OSIG-BUAP, por lo que he desarrolado conocimientos sobre investigación y metodología basicos. He tenido la oportunidad de asistir al 2º Congreso de Oncología para el Médico de Primer ContactoDr. Jorge George Sánchez. Tengo profundo interés en campos como la genética humana, medicina genómica, pediatría, psiquiatría y biología molecular. Por ultimo, poseo cerca de 7 años de experiencia en ilustracion digital, manejando softwares como Paint Tool Sai, ClipStudio y Medibang. Me considero una persona creativa y proactiva, con facilidad para trabajar en equipo.",
-        personalQuote: "Disfruta el camino",
-      },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
 
