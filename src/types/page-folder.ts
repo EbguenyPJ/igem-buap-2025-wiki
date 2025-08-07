@@ -1,6 +1,6 @@
 export interface Page {
-  name: string;
-  title: string;
+  name?: string;
+  title?: string;
   path: string;
   component: React.FC;
   lead: string;
