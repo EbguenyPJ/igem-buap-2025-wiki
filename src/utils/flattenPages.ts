@@ -2,11 +2,11 @@ import { pages } from "@/pages";
 import { Folder, PageOrFolder } from "@/types/page-folder";
 
 export interface Route {
-  name?: string;
+  name: string;
   path: string;
   title: string;
   component: React.FC;
-  lead: string;
+  lead?: string;
 }
 
 function isFolder(item: PageOrFolder): item is Folder {
