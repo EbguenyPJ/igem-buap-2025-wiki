@@ -36,14 +36,14 @@ function App() {
       />
 
       <Routes>
-        {pages.map(({ path, title, lead, component: Component }) => (
+        {pages.map(({ path, component: Component }) => (
           <Route
             key={path}
             path={path}
             element={
               <>
                 <main className="mx-auto mt-30 w-full max-w-5xl">
-                  <Header title={title} lead={lead} />
+                  {/* <Header title={name} /> */}
                   <Component />
                 </main>
               </>
@@ -62,7 +62,7 @@ function App() {
         />
       </Routes>
 
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
 }
