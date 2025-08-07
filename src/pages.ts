@@ -1,19 +1,20 @@
 import {
-  Contribution,
+  Advisors,
+  Collaborators,
   Description,
+  DryLab,
   Education,
   Engineering,
   Experiments,
   Home,
   HumanPractices,
   Model,
-  Collaborators,
-  Advisors,
   Notebook,
-  Results,
+  Project,
   Sponsors,
+  WetLab,
 } from "@/contents";
-import { Page, Folder } from "@/types/page-folder";
+import { Folder, Page } from "@/types/page-folder";
 
 export const pages: (Page | Folder)[] = [
   {
@@ -28,7 +29,7 @@ export const pages: (Page | Folder)[] = [
     folder: [
       {
         name: "Advisors",
-        title: "Meet Our Team",
+        title: "Principal Researchers",
         path: "/advisors",
         component: Advisors,
         lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
@@ -61,23 +62,23 @@ export const pages: (Page | Folder)[] = [
       },
       {
         name: "Project",
-        title: "Project Description",
+        title: "Project",
         path: "/project",
-        component: Engineering,
+        component: Project,
         lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
       },
       {
         name: "Dry Lab",
         title: "Dry Lab",
         path: "/dry-lab",
-        component: Results,
+        component: DryLab,
         lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
       },
       {
         name: "Wet Lab",
         title: "Wet Lab",
         path: "/wet-lab",
-        component: Contribution,
+        component: WetLab,
         lead: "Make a useful contribution for future iGEM teams and document it on this page.",
       },
     ],
