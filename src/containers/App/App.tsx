@@ -27,7 +27,7 @@ function App() {
     <div className="flex min-h-screen flex-col">
       <Navbar />
       <div
-        className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat"
+        className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat opacity-15"
         style={{
           backgroundImage: `url(${patternPoblano})`,
           backgroundSize: "100% 100%",

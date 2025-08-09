@@ -24,7 +24,7 @@ export function CollaboratorProfileCard({
           className="h-auto w-56 rounded-md object-cover"
         />
       </figure>
-
+      TEST TEST TEST
       <div className="flex flex-col gap-y-4">
         <h3 className="text-center text-2xl font-bold">{fullName}</h3>
         <Badge variant="colaborator" className="self-center">

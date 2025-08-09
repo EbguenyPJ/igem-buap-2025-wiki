@@ -24,13 +24,13 @@ export function Navbar() {
       });
       return (
         <NavigationMenuItem key={pageIndex}>
-          <NavigationMenuTrigger>{item.name}</NavigationMenuTrigger>
+          <NavigationMenuTrigger className="font-normal">{item.name}</NavigationMenuTrigger>
           <NavigationMenuContent>{folderItems}</NavigationMenuContent>
         </NavigationMenuItem>
       );
     } else if ("path" in item && item.path) {
       return (
-        <NavigationMenuItem key={pageIndex}>
+        <NavigationMenuItem key={pageIndex} className="font-normal">
           <NavigationMenuLink asChild>
             <Link to={item.path}>{item.name}</Link>
           </NavigationMenuLink>
