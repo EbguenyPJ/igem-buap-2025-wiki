@@ -5,7 +5,7 @@ import { TochtliIntroducingAvatar } from "@/components/visuals/TochtliIntroducin
 
 export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) {
   return (
-    <Card className="group overflow-hidden border-border bg-[#edf5ff] transition-all duration-500 hover:shadow-lg">
+    <Card className="group overflow-hidden border-border bg-igem-card-bg transition-all duration-500 hover:shadow-lg">
       <CardContent className="p-0">
         <div className="flex flex-col items-center justify-center p-4">
           <div className="relative">

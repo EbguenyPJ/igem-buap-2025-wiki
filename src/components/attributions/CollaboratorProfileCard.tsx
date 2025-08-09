@@ -15,7 +15,7 @@ export function CollaboratorProfileCard({
   personalQuote,
 }: Collaborator) {
   return (
-    <article className="flex flex-col items-center gap-y-4 rounded-2xl bg-[#edf5ff] p-8">
+    <article className="flex flex-col items-center gap-y-4 rounded-2xl bg-igem-card-bg p-8">
       <figure className="relative">
         <TochtliWithPichiaAvatar />
         <img
