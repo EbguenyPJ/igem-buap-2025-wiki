@@ -1,4 +1,4 @@
-import { Advisor } from "./../types/advisor";
+import { Advisor } from "@/types/advisor";
 
 export const advisors: Advisor[] = [
   {
