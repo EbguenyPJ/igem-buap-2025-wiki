@@ -1,58 +1,70 @@
-import { Navbar } from "./../../components/Navbar";
-import "./../../styles/globals.css";
+import "@/styles/globals.css";
+import { flattenPages } from "@/utils/flattenPages";
 import { useEffect } from "react";
-import { Route, Routes } from "react-router-dom";
-import { Footer } from "./../../components/Footer";
-import { NotFound } from "./../../components/NotFound";
-import { getPathMapping, stringToSlug } from "./../../utils";
+import { Route, Routes, useLocation } from "react-router-dom";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
+import { Navbar } from "@/components/Navbar";
+import { NotFound } from "@/components/NotFound";
+import patternPoblano from "@/assets/images/pattern-poblano.webp";
 
-const App = () => {
-  const pathMapping = getPathMapping();
-  const currentPath =
-    location.pathname.split(`${stringToSlug(import.meta.env.VITE_TEAM_NAME)}`).pop() || "/";
+const pages = flattenPages();
 
-  // Set Page Title
-  const title = currentPath in pathMapping ? pathMapping[currentPath].title : "Not Found";
+function App() {
+  const location = useLocation();
+
+  const currentPage = pages.find(page => page.path === location.pathname);
+  const pageTitle = currentPage ? currentPage.title : "Not Found";
 
   useEffect(() => {
-    document.title = `${title || ""} | ${import.meta.env.VITE_TEAM_NAME} - iGEM ${import.meta.env.VITE_TEAM_YEAR}`;
-  }, [title]);
+    const team = import.meta.env.VITE_TEAM_NAME;
+    const year = import.meta.env.VITE_TEAM_YEAR;
+
+    document.title = `${pageTitle} | ${team} iGEM ${year}`;
+  }, [pageTitle]);
 
   return (
-    <div className="flex min-h-dvh flex-col">
-      {/* Navigation */}
+    <div className="flex min-h-screen flex-col">
       <Navbar />
+      <div
+        className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat opacity-15"
+        style={{
+          backgroundImage: `url(${patternPoblano})`,
+          backgroundSize: "100% 100%",
+          top: "80px",
+        }}
+      />
 
       <Routes>
-        {Object.entries(pathMapping).map(([path, { component: Component }]) => (
+        {pages.map(({ path, component: Component }) => (
           <Route
             key={path}
             path={path}
             element={
-              <div className="relative min-h-dvh w-full grow">
-                {/* <PatternBackground /> */}
-                <main className="z-10 mx-auto w-full max-w-7xl px-4 md:px-0">
+              <>
+                <main className="mx-auto mt-30 w-full max-w-5xl">
+                  {/* <Header title={name} /> */}
                   <Component />
                 </main>
-              </div>
+              </>
             }
           />
         ))}
+
         <Route
           path="*"
           element={
             <>
+              <Header title="Not Found" />
               <NotFound />
             </>
           }
         />
       </Routes>
 
-      {/* Footer */}
-      {/* MUST mention license AND have a link to team wiki's repository on gitlab.igem.org */}
-      <Footer />
+      {/* <Footer /> */}
     </div>
   );
-};
+}
 
 export default App;
