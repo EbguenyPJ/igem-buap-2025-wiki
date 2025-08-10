@@ -24,7 +24,7 @@ function App() {
   }, [pageTitle]);
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <>
       <Navbar />
       <div
         className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat opacity-15"
@@ -42,7 +42,7 @@ function App() {
             path={path}
             element={
               <>
-                <main className="mx-auto mt-30 w-full max-w-5xl">
+                <main className="mx-auto mt-30 h-dvh w-full max-w-5xl">
                   {/* <Header title={name} /> */}
                   <Component />
                 </main>
@@ -63,7 +63,7 @@ function App() {
       </Routes>
 
       {/* <Footer /> */}
-    </div>
+    </>
   );
 }
 
