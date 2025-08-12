@@ -1,5 +1,5 @@
 import { SpeechBubble } from "@/components/visuals/SpeechBubble";
-import { TochtliAvatar } from "@/components/TochtliAvatar";
+import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 import { Dialog } from "@/types/dialog";
 
 export function TochtliDialogue({ text, avatarSrc, avatarAltText, directionsTail }: Dialog) {
