@@ -12,6 +12,7 @@ export const homeDialogues: Dialog[] = [
       mobile: "down",
       desktop: "right",
     },
+    changeDirection: false,
   },
   {
     id: 2,
@@ -19,8 +20,9 @@ export const homeDialogues: Dialog[] = [
     avatarSrc: tochtliDeflatingBalloon,
     avatarAltText: "Tochtli deflating balloon",
     directionsTail: {
-      mobile: "up",
-      desktop: "right",
+      mobile: "down",
+      desktop: "left",
     },
+    changeDirection: true,
   },
 ];
