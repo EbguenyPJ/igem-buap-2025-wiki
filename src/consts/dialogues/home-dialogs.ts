@@ -1,4 +1,5 @@
 import tochtliHappyAvatar from "@/assets/images/avatar/tochtli-happy.png";
+import tochtliDeflatingBalloon from "@/assets/images/avatar/tochtli-deflating-balloon.png";
 import { Dialog } from "@/types/dialog";
 
 export const homeDialogues: Dialog[] = [
@@ -9,6 +10,16 @@ export const homeDialogues: Dialog[] = [
     avatarAltText: "Tochtli happy avatar",
     directionsTail: {
       mobile: "down",
+      desktop: "right",
+    },
+  },
+  {
+    id: 2,
+    text: "Imagine a balloon that inflates and deflates with each breath. That balloon is like the alveoli in our lungs; for them to function properly, they need a special lubricant called pulmonary surfactant.",
+    avatarSrc: tochtliDeflatingBalloon,
+    avatarAltText: "Tochtli deflating balloon",
+    directionsTail: {
+      mobile: "up",
       desktop: "right",
     },
   },
