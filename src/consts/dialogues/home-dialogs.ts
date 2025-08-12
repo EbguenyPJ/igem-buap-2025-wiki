@@ -1,4 +1,4 @@
-import tochtliHappyAvatar from "@/assets/images/avatar/tochtli-happy-avatar.png";
+import tochtliHappyAvatar from "@/assets/images/avatar/tochtli-happy.png";
 import { Dialog } from "@/types/dialog";
 
 export const homeDialogues: Dialog[] = [
