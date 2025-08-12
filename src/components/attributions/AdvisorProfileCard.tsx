@@ -1,7 +1,8 @@
-import { Advisor } from "@/types/advisor";
 import { Card, CardContent } from "@/components/ui/card";
+import { Advisor } from "@/types/advisor";
 import { MailIcon } from "lucide-react";
-import { TochtliIntroducingAvatar } from "@/components/visuals/TochtliIntroducingAvatar";
+import { TochtliAvatar } from "../TochtliAvatar";
+import tochtliIntroducing from "@/assets/images/avatar/tochtli-introducing.png";
 
 export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) {
   return (
@@ -15,7 +16,11 @@ export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) 
                 alt={name}
                 className="h-full w-full overflow-hidden rounded-md object-cover"
               />
-              <TochtliIntroducingAvatar />
+              <TochtliAvatar
+                className="absolute bottom-0 -left-9 h-30 w-auto object-cover transition-transform duration-300 ease-in-out hover:scale-110"
+                imageSrc={tochtliIntroducing}
+                altText="Tochtli Introducing"
+              />
             </figure>
           </div>
           <h3 className="mt-4 text-center text-lg font-semibold text-foreground">{name}</h3>
