@@ -1,6 +1,6 @@
 import tochtliGratefulAvatar from "@/assets/images/avatar/tochtli-grateful.png";
 import { SponsorCard } from "@/components/attributions/SponsorCard";
-import { TochtliAvatar } from "@/components/TochtliAvatar";
+import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 import { sponsors } from "@/consts/attributions-sponsors";
 
 export function Sponsors() {
