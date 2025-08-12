@@ -4,7 +4,13 @@ import { cn } from "@/lib/utils";
 import { Dialog } from "@/types/dialog";
 import { useEffect, useRef, useState } from "react";
 
-export function TochtliDialogue({ text, avatarSrc, avatarAltText, directionsTail }: Dialog) {
+export function TochtliDialogue({
+  text,
+  avatarSrc,
+  avatarAltText,
+  directionsTail,
+  changeDirection,
+}: Dialog) {
   const [isVisible, setIsVisible] = useState(false);
   const [hasBeenVisible, setHasBeenVisible] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -45,6 +51,7 @@ export function TochtliDialogue({ text, avatarSrc, avatarAltText, directionsTail
         {
           "translate-x-0 scale-100 rotate-0 opacity-100": isVisible,
           "translate-x-20 scale-95 rotate-3 opacity-0": !isVisible,
+          "md:flex-row-reverse": changeDirection,
         }
       )}
     >
@@ -58,7 +65,9 @@ export function TochtliDialogue({ text, avatarSrc, avatarAltText, directionsTail
       <TochtliAvatar
         imageSrc={avatarSrc}
         altText={avatarAltText}
-        className="w-60 max-w-xs md:w-72 lg:w-80"
+        className={cn("w-60 max-w-xs md:w-72 lg:w-80", {
+          "rotate-y-180": changeDirection,
+        })}
       />
     </div>
   );
