@@ -9,4 +9,5 @@ export interface Dialog {
     mobile: Direction;
     desktop: Direction;
   };
+  changeDirection: boolean;
 }
