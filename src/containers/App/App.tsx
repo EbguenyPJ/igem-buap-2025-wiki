@@ -26,14 +26,14 @@ function App() {
   return (
     <>
       <Navbar />
-      <div
+      {/* <div
         className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat opacity-15"
         style={{
           backgroundImage: `url(${patternPoblano})`,
           backgroundSize: "100% 100%",
           top: "80px",
         }}
-      />
+      /> */}
 
       <Routes>
         {pages.map(({ path, component: Component }) => (
@@ -42,8 +42,7 @@ function App() {
             path={path}
             element={
               <>
-                <main className="mx-auto mt-30 h-dvh w-full max-w-5xl">
-                  {/* <Header title={name} /> */}
+                <main className="mx-auto flex h-screen w-full max-w-5xl items-center justify-center pt-20">
                   <Component />
                 </main>
               </>
@@ -51,7 +50,7 @@ function App() {
           />
         ))}
 
-        <Route
+        {/* <Route
           path="*"
           element={
             <>
@@ -59,7 +58,7 @@ function App() {
               <NotFound />
             </>
           }
-        />
+        /> */}
       </Routes>
 
       {/* <Footer /> */}
