@@ -1,7 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Advisor } from "@/types/advisor";
 import { MailIcon } from "lucide-react";
-import { TochtliAvatar } from "../TochtliAvatar";
+import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 import tochtliIntroducing from "@/assets/images/avatar/tochtli-introducing.png";
 
 export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) {

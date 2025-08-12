@@ -3,7 +3,7 @@ import { Collaborator } from "@/types/collaborator";
 import { MailIcon } from "lucide-react";
 
 import tochtliWithPichia from "@/assets/images/avatar/tochtli-with-pichia.png";
-import { TochtliAvatar } from "../TochtliAvatar";
+import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 
 export function CollaboratorProfileCard({
   avatar,
