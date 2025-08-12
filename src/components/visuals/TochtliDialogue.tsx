@@ -1,5 +1,6 @@
 import { SpeechBubble } from "@/components/visuals/SpeechBubble";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
+import { cn } from "@/lib/utils";
 import { Dialog } from "@/types/dialog";
 import { useEffect, useRef, useState } from "react";
 
@@ -39,11 +40,13 @@ export function TochtliDialogue({ text, avatarSrc, avatarAltText, directionsTail
   return (
     <div
       ref={dialogRef}
-      className={`flex min-h-[calc(100vh-5rem)] w-full -translate-x-20 flex-col items-center justify-center gap-8 opacity-0 transition-all duration-700 ease-in-out md:flex-row md:items-center md:gap-14 ${
-        isVisible
-          ? "translate-x-0 scale-100 rotate-0 opacity-100"
-          : "translate-x-20 scale-95 rotate-3 opacity-0"
-      }`}
+      className={cn(
+        "flex min-h-[calc(100vh-5rem)] w-full -translate-x-20 flex-col items-center justify-center gap-8 opacity-0 transition-all duration-700 ease-in-out md:flex-row md:items-center md:gap-14",
+        {
+          "translate-x-0 scale-100 rotate-0 opacity-100": isVisible,
+          "translate-x-20 scale-95 rotate-3 opacity-0": !isVisible,
+        }
+      )}
     >
       <SpeechBubble
         directions={directionsTail}
