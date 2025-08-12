@@ -1,12 +1,20 @@
-import tochtliHappyAvatar from "@/assets/images/avatar/tochtli-happy-avatar.png";
 import { cn } from "@/lib/utils";
 
-export function TochtliAvatar({ className }: { className?: string }) {
+interface AvatarProps {
+  imageSrc: string;
+  altText: string;
+  className?: string;
+}
+
+export function TochtliAvatar({ imageSrc, altText, className }: AvatarProps) {
   return (
     <img
-      src={tochtliHappyAvatar}
-      alt="Tochtli Happy Avatar"
-      className={cn("fixed z-10 h-auto w-24 animate-bounce object-cover", className)}
+      src={imageSrc}
+      alt={altText}
+      className={cn(
+        "object-contain drop-shadow-[0_6px_10px_rgba(0,0,0,0.25)] select-none",
+        className
+      )}
     />
   );
 }
