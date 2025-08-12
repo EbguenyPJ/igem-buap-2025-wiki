@@ -1,6 +1,7 @@
-import { sponsors } from "@/consts/attributions-sponsors";
+import tochtliGratefulAvatar from "@/assets/images/avatar/tochtli-grateful.png";
 import { SponsorCard } from "@/components/attributions/SponsorCard";
-import { TochtliGratefulAvatar } from "@/components/visuals/TochtliGratefulAvatar";
+import { TochtliAvatar } from "@/components/TochtliAvatar";
+import { sponsors } from "@/consts/attributions-sponsors";
 
 export function Sponsors() {
   return (
@@ -11,7 +12,11 @@ export function Sponsors() {
         {sponsors.map(sponsor => (
           <SponsorCard key={sponsor.name} {...sponsor} />
         ))}
-        <TochtliGratefulAvatar />
+        <TochtliAvatar
+          className="fixed top-[50%] right-24 h-60 w-auto animate-bounce"
+          imageSrc={tochtliGratefulAvatar}
+          altText="Tochtli Grateful"
+        />
       </div>
     </section>
   );
