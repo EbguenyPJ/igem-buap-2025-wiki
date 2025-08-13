@@ -1,12 +1,9 @@
+import patternPoblano from "@/assets/images/pattern-poblano.webp";
+import { Navbar } from "@/components/Navbar";
 import "@/styles/globals.css";
 import { flattenPages } from "@/utils/flattenPages";
 import { useEffect } from "react";
 import { Route, Routes, useLocation } from "react-router-dom";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
-import { Navbar } from "@/components/Navbar";
-import { NotFound } from "@/components/NotFound";
-import patternPoblano from "@/assets/images/pattern-poblano.webp";
 
 const pages = flattenPages();
 
@@ -26,14 +23,14 @@ function App() {
   return (
     <>
       <Navbar />
-      {/* <div
+      <div
         className="pointer-events-none fixed inset-0 -z-10 w-full bg-no-repeat opacity-15"
         style={{
           backgroundImage: `url(${patternPoblano})`,
           backgroundSize: "100% 100%",
           top: "80px",
         }}
-      /> */}
+      />
 
       <Routes>
         {pages.map(({ path, component: Component }) => (
