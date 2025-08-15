@@ -1,3 +1,5 @@
+import { IGemBUAPLogo } from "@/components/shared/IGemBUAPLogo";
+import { SurFactoryLogo } from "@/components/shared/SurFactoryLogo";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -6,12 +8,10 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
-import { Link, useLocation } from "react-router-dom";
-import { IGemLogo } from "@/components/shared/IGemLogo";
 import { pages } from "@/pages";
-import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-
+import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
@@ -56,11 +56,14 @@ export function Navbar() {
 
   return (
     <header className="fixed z-10 w-full border-b border-gray-200 bg-white">
-      <nav className="mx-auto w-full max-w-7xl px-4 py-2 md:px-0">
+      <nav className="mx-auto w-full max-w-7xl p-4">
         <div className="flex items-center justify-between">
-          <IGemLogo />
+          <div className="flex items-center justify-between gap-x-3">
+            <IGemBUAPLogo />
+            <SurFactoryLogo />
+          </div>
           {/* Desktop */}
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <NavigationMenu viewport={false}>
               <NavigationMenuList>{navItems}</NavigationMenuList>
             </NavigationMenu>
@@ -71,7 +74,7 @@ export function Navbar() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav"
             onClick={() => setMobileOpen(o => !o)}
-            className="inline-flex size-10 items-center justify-center rounded-md border border-transparent text-gray-700 transition-colors hover:bg-gray-100 focus:bg-gray-100 focus:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 md:hidden"
+            className="inline-flex size-10 items-center justify-center rounded-md border border-transparent text-gray-700 transition-colors hover:bg-gray-100 focus:bg-gray-100 focus:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 lg:hidden"
           >
             {mobileOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
