@@ -10,27 +10,14 @@ export function Experiments() {
 
   return (
     <>
-      <div className="row mt-4">
-        <div className="col-lg-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <p>
-            Provide comprehensive, step-by-step protocols for all experiments conducted. Include a
-            list of materials, reagents, and equipment used. Specify concentrations, volumes,
-            incubation times, temperatures, and other critical parameters. Document any
-            modifications or optimizations made to standard protocols.
-          </p>
-          <p>
-            Explain the purpose of each experiment and its relevance to your project goals. Describe
-            the experimental design, including controls and replicates. Provide a clear rationale
-            for the chosen methods and approaches.
-          </p>
-          <p>
-            Document any troubleshooting steps taken and optimizations made during the experimental
-            process. Share any lessons learned that could benefit future teams.
-          </p>
+      <div>
+        <h1 className="mb-10 text-center text-4xl font-bold text-black">Experiments</h1>
+      </div>
+      <div className="grid min-w-6xl grid-cols-3 gap-4">
+        <div className="col-span-1 flex flex-col gap-2 rounded-md bg-primary/5 p-4">
+          
         </div>
-        <Inspirations inspirationLinkList={links} />
+        <section className="col-span-2 bg-amber-100"></section>
       </div>
     </>
   );
