@@ -65,32 +65,35 @@ export function Parts() {
   ];
 
   return (
-    <div className="overflow-x-auto w-full">
-      <table className="w-full border border-gray-300 text-sm">
-        <thead className="bg-gray-200">
-          <tr>
-            <th className="border border-gray-300 p-2">Accession Number</th>
-            <th className="border border-gray-300 p-2">Part Type</th>
-            <th className="border border-gray-300 p-2">Length</th>
-            <th className="border border-gray-300 p-2">Status</th>
-            <th className="border border-gray-300 p-2">Description</th>
-          </tr>
-        </thead>
-        <tbody>
-          {parts.map((part, index) => (
-            <tr
-              key={index}
-              className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}
-            >
-              <td className="border border-gray-300 p-2">{part.accession}</td>
-              <td className="border border-gray-300 p-2">{part.type}</td>
-              <td className="border border-gray-300 p-2">{part.length}</td>
-              <td className="border border-gray-300 p-2">{part.status}</td>
-              <td className="border border-gray-300 p-2">{part.description}</td>
+    <div>
+        <h1 className="mb-10 text-center text-4xl font-bold text-primary font-Poppins">Parts</h1>
+      <div className="overflow-x-auto w-full">
+        <table className="w-full border border-gray-300 text-sm">
+          <thead className="bg-[#dce9fa]">
+            <tr>
+              <th className="border border-gray-300 p-2">Accession Number</th>
+              <th className="border border-gray-300 p-2">Part Type</th>
+              <th className="border border-gray-300 p-2">Length</th>
+              <th className="border border-gray-300 p-2">Status</th>
+              <th className="border border-gray-300 p-2">Description</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {parts.map((part, index) => (
+              <tr
+                key={index}
+                className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}
+              >
+                <td className="border border-gray-300 p-2">{part.accession}</td>
+                <td className="border border-gray-300 p-2">{part.type}</td>
+                <td className="border border-gray-300 p-2">{part.length}</td>
+                <td className="border border-gray-300 p-2">{part.status}</td>
+                <td className="border border-gray-300 p-2">{part.description}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

@@ -17,6 +17,7 @@ export * from "./members";
 export * from "./model";
 export * from "./notebook";
 export * from "./plant";
+export * from "./parts";
 export * from "./project";
 export * from "./results";
 export * from "./safety-and-security";

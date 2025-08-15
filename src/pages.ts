@@ -10,6 +10,7 @@ import {
   HumanPractices,
   Model,
   Notebook,
+  Parts,
   Project,
   Sponsors,
   WetLab,
@@ -104,7 +105,7 @@ export const pages: (Page | Folder)[] = [
         name: "Parts",
         title: "Parts",
         path: "/parts",
-        component: Notebook,
+        component: Parts,
         lead: "This serves as a chronological record of your team's progress throughout the season. It documents your daily activities, experiments, discussions, and decisions.",
       },
       {
