@@ -1,23 +1,85 @@
-import { Inspirations, InspirationLink } from "../components/Inspirations";
+import { useState } from "react";
+import { FaChevronDown } from "react-icons/fa";
 
 export function Experiments() {
-  const links: InspirationLink[] = [
-    { year: 2024, teamName: "Heidelberg", pageName: "experiments" },
-    { year: 2024, teamName: "Marburg", pageName: "experiments" },
-    { year: 2024, teamName: "EPFL", pageName: "experiments" },
-    { year: 2023, teamName: "Estonia-TUIT", pageName: "experiments" },
+  // Estado para los desplegables de Genetic Profile
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
+
+  // Cuadros de GENETIC PROFILE
+  const geneticProfiles = [
+    { title: <em>Pichia pastoris</em> + " Genetic Profile" },
+    { title: <em>Pichia pastoris</em> + " Genetic Profile 2" },
   ];
+
+  // PDFs de PROTOCOLS
+  const protocolLinks = [
+    { title: " PDF 1", url: "/docs/pichia1.pdf" },
+    { title: " PDF 2", url: "/docs/pichia2.pdf" },
+  ];
+
+  // Función para toggle de los desplegables
+  const toggleOpen = (index: number) => {
+    setOpenIndex(openIndex === index ? null : index);
+  };
+
+  // Función para abrir PDFs
+  const handleClickPDF = (url: string) => {
+    window.open(url, "_blank");
+  };
 
   return (
     <>
       <div>
-        <h1 className="mb-10 text-center text-4xl font-bold text-black">Experiments</h1>
+        <h1 className="font-Poppins mb-10 text-center text-4xl font-bold text-primary">
+          Experiments
+        </h1>
       </div>
-      <div className="grid min-w-6xl grid-cols-3 gap-4">
-        <div className="col-span-1 flex flex-col gap-2 rounded-md bg-primary/5 p-4">
-          
-        </div>
-        <section className="col-span-2 bg-amber-100"></section>
+
+      {/* GENETIC PROFILE */}
+      <div className="mb-10">
+        <section className="mb-5 border-b-4 border-primary">
+          <h2 className="font-Poppins pb-2 text-xl font-bold text-primary">GENETIC PROFILE</h2>
+        </section>
+
+        {geneticProfiles.map((profile, index) => (
+          <div key={index} className="mb-4 w-full">
+            <div
+              className="flex w-full cursor-pointer items-center justify-between bg-[#cbe4ff] p-3"
+              onClick={() => toggleOpen(index)}
+            >
+              <p className="font-Poppins font-bold text-primary">{profile.title}</p>
+              {/* Flecha animada */}
+              <FaChevronDown
+                className={`transform text-primary transition-transform duration-200 ${
+                  openIndex === index ? "rotate-180" : "rotate-0"
+                }`}
+              />
+            </div>
+
+            {openIndex === index && (
+              <div className="w-[99%] mx-auto p-3 bg-gray-100">
+                Este es el texto que quiero mostrar cuando se despliega la sección.
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+
+      {/* PROTOCOLS */}
+      <div>
+        <section className="mb-5 border-b-4 border-primary">
+          <h2 className="font-Poppins pb-2 text-xl font-bold text-primary">PROTOCOLS</h2>
+        </section>
+
+        {protocolLinks.map((protocol, index) => (
+          <section
+            key={index}
+            onClick={() => handleClickPDF(protocol.url)}
+            className="mb-4 w-full cursor-pointer bg-[#cbe4ff] p-3 hover:bg-blue-300"
+          >
+            <p className="font-Poppins font-bold text-primary">{protocol.title}</p>
+          </section>
+        ))}
       </div>
     </>
   );
