@@ -9,12 +9,7 @@ export function CollaboratorProfileCard({
   avatar,
   fullName,
   degree,
-  linkedIn,
   institutionalEmail,
-  role,
-  origin,
-  profileDescription,
-  personalQuote,
 }: Collaborator) {
   return (
     <article className="flex flex-col items-center gap-y-4 rounded-2xl bg-igem-card-bg p-8">
