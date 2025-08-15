@@ -28,7 +28,6 @@ function App() {
         style={{
           backgroundImage: `url(${patternPoblano})`,
           backgroundSize: "100% 100%",
-          top: "80px",
         }}
       />
 
