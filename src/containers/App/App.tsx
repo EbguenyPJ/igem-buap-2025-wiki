@@ -38,7 +38,7 @@ function App() {
             path={path}
             element={
               <>
-                <main className="mx-auto flex h-screen w-full max-w-5xl items-center justify-center pt-20">
+                <main className="mx-auto flex h-screen w-screen max-w-5xl items-center justify-center pt-20">
                   <Component />
                 </main>
               </>
