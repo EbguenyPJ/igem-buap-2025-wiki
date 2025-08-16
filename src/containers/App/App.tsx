@@ -1,11 +1,10 @@
-import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import { getPathMapping, stringToSlug } from "../../utils";
 import { useEffect } from "react";
 import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
-import Navbar from "@/components/Navbar";
+import { Navbar } from "@/components/Navbar";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -31,7 +30,7 @@ const App = () => {
       <div className="w-full mt-12 sm:mt-16">
         <Routes>
         {Object.entries(pathMapping).map(
-          ([path, { title, lead, component: Component }]) => (
+          ([path, { component: Component }]) => (
             <Route
               key={path}
               path={path}
@@ -49,10 +48,7 @@ const App = () => {
           path="*"
           element={
             <>
-              <Header
-                title="Not Found"
-                lead="The requested URL was not found on this server."
-              />
+              <Header title="Not Found" />
               <NotFound />
             </>
           }
