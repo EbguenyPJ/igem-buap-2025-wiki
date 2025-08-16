@@ -82,11 +82,11 @@ export function HumanPractices() {
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Objetivo de impacto comunitario</p>
+                  <p className="text-sm">Materiales de apoyo para familias</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Filosofía del corazón científico</p>
+                  <p className="text-sm">Analisis de plataformas de expresion</p>
                 </div>
               </div>
               <div className="mt-6 text-center">
@@ -110,19 +110,19 @@ export function HumanPractices() {
               <div className="space-y-4 text-[#292B60]/80">
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Bioética y valores fundamentales</p>
+                  <p className="text-sm">Diseño de bioproductos sostenibles</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Sostenibilidad, solidaridad y servicio</p>
+                  <p className="text-sm">Ciencia colaborativa y acceso abierto</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Compromiso con el bienestar común</p>
+                  <p className="text-sm">Orientacion hacia el bienestar común</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Perspectivas de impacto futuro</p>
+                  <p className="text-sm">Enfoque libre de derivados animales</p>
                 </div>
               </div>
               <div className="mt-6 text-center">
