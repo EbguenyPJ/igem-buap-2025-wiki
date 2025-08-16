@@ -30,36 +30,24 @@ export function Notebook() {
 
   return (
     <>
-      <style>{`
-        html {
-          scroll-behavior: smooth;
-        }
-      `}</style>
+      <div className="relative flex h-full flex-col items-center py-10">
+        <h1 className="mb-10 text-center text-4xl font-bold text-black">Notebook</h1>
 
-      <div>
-        <h1 className="mb-10 text-center text-4xl font-bold text-primary font-Poppins">Notebook</h1>
-      </div>
-      <div className="flex min-h-screen">
-        {/* Sidebar */}
-        <aside className="flex w-48 flex-col p-4 justify-center">
-          <nav className="flex flex-col gap-3 text-left">
-            {MENU.map((item) => (
+        <div className="grid grid-cols-6">
+          <section className="sticky top-20 col-span-1 self-start">
+            {MENU.map(item => (
               <MenuItem key={item.content} content={item.content} />
             ))}
-          </nav>
-        </aside>
+          </section>
 
-        {/* Main content */}
-        <main className="flex flex-1 flex-col items-center p-4 space-y-16 max-w-3xl">
-          {/* Cada sección con id para scroll */}
-          <div className="rounded-xl bg-[#dce9fa] p-6 shadow-md w-full">
-            <section id="may" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">MAY 2025</h2>
+          <div className="col-span-5 w-full rounded-xl bg-[#dce9fa] p-6 shadow-md">
+            <section id="may" className="w-full bg-amber-700 p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">MAY 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">
                 Los parámetros clave (rendimiento, solubilidad y actividad biológica) se compararán
-                entre los tres sistemas de expresión. El rendimiento se cuantificará mediante ELISA o
-                ensayos de BCA, mientras que la solubilidad se evaluará por fraccionamiento celular y
-                SEC-HPLC. La actividad biológica se determinará mediante los ensayos de
+                entre los tres sistemas de expresión. El rendimiento se cuantificará mediante ELISA
+                o ensayos de BCA, mientras que la solubilidad se evaluará por fraccionamiento
+                celular y SEC-HPLC. La actividad biológica se determinará mediante los ensayos de
                 Langmuir-Wilhelmy. Los datos se analizarán estadísticamente utilizando ANOVA de una
                 vía (p {"<"} 0.05) en GraphPad Prism.
                 <br />
@@ -74,32 +62,32 @@ export function Notebook() {
               </p>
             </section>
 
-            <section id="june" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">JUNE 2025</h2>
+            <section id="june" className="w-full p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">JUNE 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">Text</p>
             </section>
 
-            <section id="july" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">JULY 2025</h2>
+            <section id="july" className="w-full p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">JULY 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">Text</p>
             </section>
 
-            <section id="august" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">AUGUST 2025</h2>
+            <section id="august" className="w-full p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">AUGUST 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">Text</p>
             </section>
 
-            <section id="september" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">SEPTEMBER 2025</h2>
+            <section id="september" className="w-full p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">SEPTEMBER 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">Text</p>
             </section>
 
-            <section id="october" className="p-6 w-full">
-              <h2 className="mb-4 text-3xl font-bold text-primary font-Poppins">OCTOBER 2025</h2>
+            <section id="october" className="w-full p-6">
+              <h2 className="font-Poppins mb-4 text-3xl font-bold text-primary">OCTOBER 2025</h2>
               <p className="text-sm leading-relaxed text-gray-700">Text</p>
             </section>
           </div>
-        </main>
+        </div>
       </div>
     </>
   );
