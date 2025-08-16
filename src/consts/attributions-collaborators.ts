@@ -1,4 +1,5 @@
 import { Collaborator } from "@/types/collaborator";
+import MGPhoto from "@/assets/images/photos/MG_collaborators.jpg"
 
 export const collaborators: Collaborator[] = [
   {
@@ -15,7 +16,7 @@ export const collaborators: Collaborator[] = [
     personalQuote: "Live a life you will remember",
   },
   {
-    avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+    avatar: MGPhoto,
     component: "Dry Lab",
     fullName: "María Guadalupe Juárez Hernández",
     degree: "Lic. en Biotecnología",
