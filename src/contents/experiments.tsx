@@ -1,5 +1,6 @@
+import { cvJuan, test } from "@/assets/pdf";
+import { ChevronDown } from "lucide-react";
 import { useState } from "react";
-import { FaChevronDown } from "react-icons/fa";
 
 export function Experiments() {
   // Estado para los desplegables de Genetic Profile
@@ -13,8 +14,8 @@ export function Experiments() {
 
   // PDFs de PROTOCOLS
   const protocolLinks = [
-    { title: " PDF 1", url: "/docs/pichia1.pdf" },
-    { title: " PDF 2", url: "/docs/pichia2.pdf" },
+    { title: " PDF 1", url: cvJuan },
+    { title: " PDF 2", url: test },
   ];
 
   // Función para toggle de los desplegables
@@ -28,7 +29,7 @@ export function Experiments() {
   };
 
   return (
-    <>
+    <div className="w-full">
       <div>
         <h1 className="font-Poppins mb-10 text-center text-4xl font-bold text-primary">
           Experiments
@@ -49,7 +50,7 @@ export function Experiments() {
             >
               <p className="font-Poppins font-bold text-primary">{profile.title}</p>
               {/* Flecha animada */}
-              <FaChevronDown
+              <ChevronDown
                 className={`transform text-primary transition-transform duration-200 ${
                   openIndex === index ? "rotate-180" : "rotate-0"
                 }`}
@@ -57,7 +58,7 @@ export function Experiments() {
             </div>
 
             {openIndex === index && (
-              <div className="w-[99%] mx-auto p-3 bg-gray-100">
+              <div className="mx-auto w-[99%] bg-gray-100 p-3">
                 Este es el texto que quiero mostrar cuando se despliega la sección.
               </div>
             )}
@@ -81,6 +82,6 @@ export function Experiments() {
           </section>
         ))}
       </div>
-    </>
+    </div>
   );
 }
