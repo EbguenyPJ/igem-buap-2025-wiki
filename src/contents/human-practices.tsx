@@ -4,7 +4,7 @@ const teamHumanPractices = TEAMS_MEMBERS[0];
 
 export function HumanPractices() {
   return (
-    <section>
+    <section className="flex h-full flex-col items-center py-10">
       <header className="flex flex-col items-center justify-center gap-x-4 gap-y-4 md:flex-row">
         <img
           src={teamHumanPractices.logoUrl}
