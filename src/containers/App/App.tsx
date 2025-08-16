@@ -23,11 +23,13 @@ const App = () => {
   }, [title]);
 
   return (
-    <div className="flex flex-col items-center w-full gap-4">
+    <div className="flex flex-col items-center w-full">
       {/* Navigation */}
       <Navbar />
 
-      <Routes>
+      {/* Content */}
+      <div className="w-full mt-12 sm:mt-16">
+        <Routes>
         {Object.entries(pathMapping).map(
           ([path, { title, lead, component: Component }]) => (
             <Route
@@ -55,7 +57,8 @@ const App = () => {
             </>
           }
         />
-      </Routes>
+        </Routes>
+      </div>
 
       {/* Footer */}
       {/* MUST mention license AND have a link to team wiki's repository on gitlab.igem.org */}
