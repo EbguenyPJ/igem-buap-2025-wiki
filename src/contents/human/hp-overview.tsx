@@ -1,12 +1,39 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { BookOpen, Users, Trophy } from "lucide-react"
+import tochtliImg from "@/assets/images/hp-images/tochtli.png"
+import { useEffect } from "react"
+import { useNavigate } from "react-router-dom"
 
-export function HumanPractices() {
+export function Overview() {
+  const navigate = useNavigate()
+  useEffect(() => {
+    const mainEl = document.querySelector('main') as HTMLElement | null
+    if (!mainEl) return
+    const removedClasses: string[] = []
+    ;['h-screen', 'items-center', 'justify-center'].forEach(cls => {
+      if (mainEl.classList.contains(cls)) {
+        mainEl.classList.remove(cls)
+        removedClasses.push(cls)
+      }
+    })
+    const prev = {
+      height: mainEl.style.height,
+      alignItems: mainEl.style.alignItems,
+      justifyContent: mainEl.style.justifyContent,
+    }
+    mainEl.style.height = 'auto'
+    mainEl.style.alignItems = 'stretch'
+    mainEl.style.justifyContent = 'flex-start'
+    return () => {
+      removedClasses.forEach(c => mainEl.classList.add(c))
+      mainEl.style.height = prev.height
+      mainEl.style.alignItems = prev.alignItems
+      mainEl.style.justifyContent = prev.justifyContent
+    }
+  }, [])
   return (
-    <div className="min-h-screen" style={{
-      background: 'radial-gradient(circle at center, rgba(29, 47, 87, 0.05) 10%, rgba(122, 141, 184, 0.1) 50%, white 100%)'
-    }}>
+    <div>
       {/* Main Content Container */}
       <div className="container mx-auto px-4 py-8 max-w-6xl">
         
@@ -14,120 +41,120 @@ export function HumanPractices() {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-[#292B60] mb-6">Human Practices</h1>
           <p className="text-xl md:text-2xl text-[#292B60]/90 font-medium mb-4 italic">
-            "Biotecnología que respira cultura, ética y compromiso social."
+            "Biotechnology that breathes culture, ethics and social commitment."
           </p>
           <p className="text-lg text-[#292B60]/80 max-w-4xl mx-auto leading-relaxed">
-            Nuestro proyecto nació el 14 de noviembre de 2024, inspirado por el deseo de transformar la curiosidad en
-            acción. Creamos soluciones de surfactante pulmonar que no solo resuelven problemas médicos reales, sino
-            que tocan vidas y ofrecen alternativas accesibles para nuestra comunidad.
+            Our project was born on November 14, 2024, inspired by the desire to transform curiosity into
+            action. We create pulmonary surfactant solutions that not only solve real medical problems, but
+            also touch lives and offer accessible alternatives for our community.
           </p>
         </div>
 
         {/* Three Pillars Cards */}
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
-          {/* Pilar 1: Educación */}
+          {/* Pillar 1: Education */}
           <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
-                onClick={() => window.location.href = '/buap-puebla/human-practices/educacion'}>
+                onClick={() => navigate('/education')}>
             <CardContent className="p-8">
               <div className="text-center mb-6">
                 <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
                   <BookOpen className="w-10 h-10 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">Educación y Comunicación</h3>
+                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">Education and Communication</h3>
               </div>
               <div className="space-y-4 text-[#292B60]/80">
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Talleres escolares desde primaria hasta preparatoria</p>
+                  <p className="text-sm">School workshops from elementary to high school</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Extracción de ADN con materiales caseros</p>
+                  <p className="text-sm">DNA extraction with household materials</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Cápsulas audiovisuales y contenido digital</p>
+                  <p className="text-sm">Audiovisual capsules and digital content</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Charlas sobre biotecnología y ética</p>
+                  <p className="text-sm">Talks about biotechnology and ethics</p>
                 </div>
               </div>
               <div className="mt-6 text-center">
                 <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  Ver más detalles →
+                  See more details →
                 </Button>
               </div>
             </CardContent>
           </Card>
 
-          {/* Pilar 2: Historia */}
+          {/* Pillar 2: History */}
           <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
-                onClick={() => window.location.href = '/buap-puebla/human-practices/historia'}>
+                onClick={() => navigate('/history')}>
             <CardContent className="p-8">
               <div className="text-center mb-6">
                 <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
                   <Users className="w-10 h-10 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">Historia</h3>
+                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">History</h3>
               </div>
               <div className="space-y-4 text-[#292B60]/80">
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">El nacimiento de un sueño científico</p>
+                  <p className="text-sm">The birth of a scientific dream</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">La búsqueda del propósito médico</p>
+                  <p className="text-sm">The search for a medical purpose</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Materiales de apoyo para familias</p>
+                  <p className="text-sm">Support materials for families</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Analisis de plataformas de expresion</p>
+                  <p className="text-sm">Analysis of expression platforms</p>
                 </div>
               </div>
               <div className="mt-6 text-center">
                 <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  Ver más detalles →
+                  See more details →
                 </Button>
               </div>
             </CardContent>
           </Card>
 
-          {/* Pilar 3: Nosotros */}
+          {/* Pillar 3: About Us */}
           <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
-                onClick={() => window.location.href = '/buap-puebla/human-practices/nosotros'}>
+                onClick={() => navigate('/us')}>
             <CardContent className="p-8">
               <div className="text-center mb-6">
                 <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
                   <Trophy className="w-10 h-10 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">Nosotros</h3>
+                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">About Us</h3>
               </div>
               <div className="space-y-4 text-[#292B60]/80">
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Diseño de bioproductos sostenibles</p>
+                  <p className="text-sm">Design of sustainable bioproducts</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Ciencia colaborativa y acceso abierto</p>
+                  <p className="text-sm">Collaborative science and open access</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Orientacion hacia el bienestar común</p>
+                  <p className="text-sm">Orientation toward the common good</p>
                 </div>
                 <div className="flex items-start space-x-3">
                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Enfoque libre de derivados animales</p>
+                  <p className="text-sm">Animal-derivative-free approach</p>
                 </div>
               </div>
               <div className="mt-6 text-center">
                 <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  Ver más detalles →
+                  See more details →
                 </Button>
               </div>
             </CardContent>
@@ -138,43 +165,40 @@ export function HumanPractices() {
         <div className="bg-white rounded-3xl p-8 mb-16 border border-[#B8C8E8]/30">
           <div className="grid lg:grid-cols-2 gap-8 items-center">
             <div>
-              <h3 className="text-3xl font-bold text-[#292B60] mb-6">Tochtli: Nuestro Guardián del Aliento</h3>
+              <h3 className="text-3xl font-bold text-[#292B60] mb-6">Tochtli: Our Guardian of Breath</h3>
               <p className="text-lg text-[#292B60]/80 mb-6 leading-relaxed">
-                Desarrollamos la historieta educativa <strong>"Tochtli, el guardián del aliento"</strong>,
-                protagonizada por un teporingo, especie endémica de Puebla. Este personaje sirve como puente cultural
-                entre el conocimiento científico y nuestra identidad local, acercando la biología sintética a las
-                comunidades.
+                We developed the educational comic <strong>"Tochtli, the Guardian of Breath"</strong>, starring a teporingo, an endemic rabbit species from Puebla. This character serves as a cultural bridge between scientific knowledge and our local identity, bringing synthetic biology closer to communities.
               </p>
               <div className="flex flex-wrap items-center gap-4 text-[#292B60]/70">
                 <div className="flex items-center space-x-2">
                   <div className="w-3 h-3 bg-[#B8C8E8] rounded-full"></div>
-                  <span className="text-sm">Identidad cultural</span>
+                  <span className="text-sm">Cultural identity</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <div className="w-3 h-3 bg-[#B8C8E8] rounded-full"></div>
-                  <span className="text-sm">Educación accesible</span>
+                  <span className="text-sm">Accessible education</span>
                 </div>
                 <div className="flex items-center space-x-2">
                   <div className="w-3 h-3 bg-[#B8C8E8] rounded-full"></div>
-                  <span className="text-sm">Conexión local</span>
+                  <span className="text-sm">Local connection</span>
                 </div>
               </div>
             </div>
             <div className="text-center">
               <button
-                onClick={() => window.location.href = "/buap-puebla/tochtli-story/book-style"}
+                onClick={() => { window.location.href = `${import.meta.env.BASE_URL}tochtli-story/book-style` }}
                 className="inline-flex items-center justify-center w-40 h-40 rounded-full mb-4  hover:scale-105 transition-all duration-300 cursor-pointer group"
               >
-                                  <img 
-                    src="/buap-puebla/brand-guidelines.png" 
-                    alt="Tochtli" 
-                    className="w-36 h-36 object-contain group-hover:animate-bounce drop-shadow-lg"
-                  />
+                <img 
+                  src={tochtliImg} 
+                  alt="Tochtli" 
+                  className="w-36 h-36 object-contain group-hover:animate-bounce drop-shadow-lg"
+                />
               </button>
               <p className="text-[#292B60] font-semibold italic mb-2 max-w-sm mx-auto">
-                "Desde la más pequeña madriguera puede surgir una idea capaz de cambiar el aliento del mundo"
+                "From the smallest burrow, an idea can arise that changes the world's breath"
               </p>
-              <p className="text-sm text-[#292B60]/60">¡Haz clic en Tochtli para conocer su historia!</p>
+              <p className="text-sm text-[#292B60]/60">Click on Tochtli to learn his story!</p>
             </div>
           </div>
         </div>
@@ -182,10 +206,9 @@ export function HumanPractices() {
         {/* Video Section */}
         <div className="bg-gradient-to-l from-[#FFFAF5] to-[#B8C8E8]/20 rounded-3xl p-8 border border-[#B8C8E8]/30">
           <div className="text-center mb-8">
-            <h3 className="text-3xl font-bold text-[#292B60] mb-4">Nuestro Impacto en Acción</h3>
+            <h3 className="text-3xl font-bold text-[#292B60] mb-4">Our Impact in Action</h3>
             <p className="text-lg text-[#292B60]/80 max-w-3xl mx-auto leading-relaxed">
-              Descubre cómo estamos transformando la biotecnología y creando conexiones significativas 
-              entre la ciencia y nuestra comunidad poblana a través de este cortometraje.
+              Discover how we are transforming biotechnology and creating meaningful connections between science and our Puebla community through this short film.
             </p>
           </div>
           
@@ -199,14 +222,14 @@ export function HumanPractices() {
                 allowFullScreen
                 sandbox="allow-same-origin allow-scripts allow-popups"
               >
-                Su navegador no soporta el elemento de video embebido.
+                Your browser does not support the embedded video element.
               </iframe>
             </div>
             
             {/* Video Caption */}
             <div className="mt-6 text-center">
               <p className="text-[#292B60]/70 text-sm italic">
-                "Biotecnología que respira cultura, ética y compromiso social" - Un viaje por nuestro proyecto
+                "Biotechnology that breathes culture, ethics, and social commitment" - A journey through our project
               </p>
             </div>
           </div>
