@@ -23,3 +23,7 @@ export * from "./human-practices.tsx";
 export * from "./education.tsx";
 export * from "./inclusivity.tsx";
 export * from "./sustainability.tsx";
+// Human Practices Subpages
+export * from "./educacion.tsx";
+export * from "./historia.tsx";
+export * from "./nosotros.tsx";

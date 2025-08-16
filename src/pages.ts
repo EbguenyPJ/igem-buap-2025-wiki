@@ -19,7 +19,13 @@ import {
   Plant,
   Software,
   Sustainability,
+  Educacion,
+  Historia,
+  Nosotros,
 } from "./contents";
+
+// Import Tochtli story component directly
+import TochtliBookPage from "./app/tochtli-story/book-style/book-style";
 
 interface Base {
   name: string | undefined;
@@ -203,6 +209,34 @@ const Pages: (Page | Folder)[] = [
         lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
       },
     ],
+  },
+  {
+    name: "Tochtli Story (Book Style)",
+    title: "La Historia de Tochtli - Estilo Libro",
+    path: "/tochtli-story/book-style",
+    component: TochtliBookPage,
+    lead: "Un cuento sobre ciencia, tradición y esperanza en formato de libro interactivo.",
+  },
+  {
+    name: "Educación",
+    title: "Educación - Human Practices",
+    path: "/human-practices/educacion",
+    component: Educacion,
+    lead: "Democratizando el conocimiento científico y acercando la biología sintética a nuestra comunidad.",
+  },
+  {
+    name: "Historia",
+    title: "Historia - Human Practices", 
+    path: "/human-practices/historia",
+    component: Historia,
+    lead: "Un viaje desde la curiosidad hasta la innovación biotecnológica.",
+  },
+  {
+    name: "Nosotros",
+    title: "Nosotros - Human Practices",
+    path: "/human-practices/nosotros", 
+    component: Nosotros,
+    lead: "Conoce al equipo que está transformando la biotecnología en Puebla.",
   },
 ];
 
