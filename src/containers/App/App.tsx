@@ -5,6 +5,7 @@ import { Header } from "../../components/Header";
 import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
 import { Navbar } from "@/components/Navbar";
+import { PatternBackground } from "@/components/visuals/PatternBackground";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -22,7 +23,8 @@ const App = () => {
   }, [title]);
 
   return (
-    <div className="flex flex-col items-center w-full">
+    <div className="relative flex flex-col items-center w-full">
+      <PatternBackground className="opacity-20" />
       {/* Navigation */}
       <Navbar />
 
