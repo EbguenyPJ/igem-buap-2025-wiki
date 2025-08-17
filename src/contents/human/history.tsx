@@ -31,7 +31,22 @@ export function History() {
   }, [])
   return (
     <div className="font-nunito">
-      <div className="container mx-auto px-4 py-8 max-w-6xl">
+      <header className="w-full">
+        <div
+          className="w-full"
+          style={{
+            backgroundImage: `linear-gradient(to right, rgba(29,47,87,0.92), rgba(255,255,255,0.45)), url(${import.meta.env.BASE_URL}BUAP1.png)`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
+          <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
+            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16">History</h1>
+          </div>
+        </div>
+      </header>
+      <div className="w-full px-4 py-8 bg-white">
         <div>
           <div>
             {/* Hero Introduction */}
@@ -52,7 +67,7 @@ export function History() {
                     <Lightbulb className="w-6 h-6" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
-                    <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4">The Dream is Born</h3>
+                                         <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Dream is Born</h3>
                     <p className="text-gray-700 leading-relaxed font-nunito mb-3 md:mb-4 text-sm md:text-lg">
                       Driven by curiosity and the desire to learn, they decided to contribute to the world with a project that would transcend. 
                       Thus was born the initiative to be part of iGEM.
@@ -73,7 +88,7 @@ export function History() {
                     <Users className="w-6 h-6" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
-                    <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4">The Search for Purpose</h3>
+                                         <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Search for Purpose</h3>
                     <p className="text-gray-700 leading-relaxed font-nunito mb-3 md:mb-4 text-sm md:text-lg">
                       From the beginning, we knew we wanted to address a real medical problem—something that touches lives. Through brainstorming and literature review discussions, we arrived at <strong>pulmonary surfactant</strong>: a vital, complex molecule that is often inaccessible to those who need it most.
                     </p>
@@ -98,7 +113,7 @@ export function History() {
                     <Award className="w-6 h-6" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
-                    <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4">The Objective</h3>
+                    <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Objective</h3>
                     <p className="text-gray-700 leading-relaxed font-nunito mb-4 md:mb-6 text-sm md:text-lg">
                       Our objective became clear at that moment: to design an accessible and effective alternative that could make a difference in the treatment of respiratory diseases.
                     </p>
@@ -114,11 +129,11 @@ export function History() {
             {/* Our Philosophy - Redesigned */}
             <div className="bg-white rounded-2xl p-6 md:p-10 shadow-2xl border border-gray-100">
               <div className="text-center">
-                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#667eea] to-[#764ba2] rounded-full mb-4 md:mb-6 shadow-lg">
-                  <Clock className="w-6 h-6 md:w-10 md:h-10 text-white" />
+                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-4 md:mb-6 shadow-lg">
+                  <Lightbulb className="w-8 h-8 md:w-12 md:h-12 text-white" />
                 </div>
                 <h3 className="text-2xl md:text-4xl font-poppins font-semibold mb-4 md:mb-6 text-[#292B60]">Our Philosophy</h3>
-                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#764ba2] mx-auto mb-6 md:mb-8 rounded-full"></div>
+                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#1d2f57] to-[#2d4f77] mx-auto mb-6 md:mb-8 rounded-full"></div>
                 <blockquote className="text-base md:text-xl leading-relaxed font-nunito italic text-gray-700 max-w-4xl mx-auto">
                   "We believe that when science is done with heart, it becomes breath for those who need it."
                 </blockquote>

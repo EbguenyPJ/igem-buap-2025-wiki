@@ -33,9 +33,9 @@ export function Overview() {
     }
   }, [])
   return (
-    <div className="font-nunito">
+    <div className="font-nunito bg-white">
       {/* Main Content Container */}
-      <div className="container mx-auto px-4 py-8 max-w-6xl">
+      <div className="w-full px-4 py-8 bg-white">
         
         {/* Header Section */}
         <div className="text-center mb-16">
@@ -53,110 +53,95 @@ export function Overview() {
         {/* Three Pillars Cards */}
         <div className="grid lg:grid-cols-3 gap-8 mb-16">
           {/* Pillar 1: Education */}
-          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
+          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-80"
                 onClick={() => navigate('/education')}>
-            <CardContent className="p-8">
-              <div className="text-center mb-6">
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
-                  <BookOpen className="w-10 h-10 text-white" />
+            <CardContent className="p-6 h-full flex flex-col">
+              <div className="text-center mb-4">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                  <BookOpen className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">Education and Communication</h3>
+                <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">Education and Communication</h3>
               </div>
-              <div className="space-y-4 text-[#292B60]/80">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">School workshops from elementary to high school</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">DNA extraction with household materials</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Audiovisual capsules and digital content</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Talks about biotechnology and ethics</p>
-                </div>
-              </div>
-              <div className="mt-6 text-center">
-                <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  See more details →
-                </Button>
-              </div>
+                             <div className="space-y-3 text-[#292B60]/80 flex-1 text-center">
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">School workshops from elementary to high school</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">DNA extraction with household materials</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Audiovisual capsules and digital content</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Talks about biotechnology and ethics</p>
+                 </div>
+               </div>
             </CardContent>
           </Card>
 
           {/* Pillar 2: History */}
-          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
+          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-80"
                 onClick={() => navigate('/history')}>
-            <CardContent className="p-8">
-              <div className="text-center mb-6">
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
-                  <Users className="w-10 h-10 text-white" />
+            <CardContent className="p-6 h-full flex flex-col">
+              <div className="text-center mb-4">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                  <Users className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">History</h3>
+                <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">History</h3>
               </div>
-              <div className="space-y-4 text-[#292B60]/80">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">The birth of a scientific dream</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">The search for a medical purpose</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Support materials for families</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Analysis of expression platforms</p>
-                </div>
-              </div>
-              <div className="mt-6 text-center">
-                <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  See more details →
-                </Button>
-              </div>
+                             <div className="space-y-3 text-[#292B60]/80 flex-1 text-center">
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">The birth of a scientific dream</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">The search for a medical purpose</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Support materials for families</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Analysis of expression platforms</p>
+                 </div>
+               </div>
             </CardContent>
           </Card>
 
           {/* Pillar 3: About Us */}
-          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group"
+          <Card className="border-[#B8C8E8] hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-80"
                 onClick={() => navigate('/us')}>
-            <CardContent className="p-8">
-              <div className="text-center mb-6">
-                <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-[#B8C8E8] to-[#292B60] rounded-full mb-4 group-hover:scale-110 transition-transform duration-300">
-                  <Trophy className="w-10 h-10 text-white" />
+            <CardContent className="p-6 h-full flex flex-col">
+              <div className="text-center mb-4">
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                  <Trophy className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-[#292B60] mb-4 group-hover:text-[#1e2a5e] transition-colors">About Us</h3>
+                <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">About Us</h3>
               </div>
-              <div className="space-y-4 text-[#292B60]/80">
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Design of sustainable bioproducts</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Collaborative science and open access</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Orientation toward the common good</p>
-                </div>
-                <div className="flex items-start space-x-3">
-                  <div className="w-2 h-2 bg-[#B8C8E8] rounded-full mt-2 flex-shrink-0"></div>
-                  <p className="text-sm">Animal-derivative-free approach</p>
-                </div>
-              </div>
-              <div className="mt-6 text-center">
-                <Button variant="outline" className="border-[#292B60] text-[#292B60] hover:bg-[#292B60] hover:text-white transition-all duration-300">
-                  See more details →
-                </Button>
-              </div>
+                             <div className="space-y-3 text-[#292B60]/80 flex-1 text-center">
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Design of sustainable bioproducts</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Collaborative science and open access</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Orientation toward the common good</p>
+                 </div>
+                 <div className="flex items-center justify-center space-x-3">
+                   <div className="w-2 h-2 bg-[#B8C8E8] rounded-full flex-shrink-0"></div>
+                   <p className="text-sm">Animal-derivative-free approach</p>
+                 </div>
+               </div>
             </CardContent>
           </Card>
         </div>
@@ -204,10 +189,10 @@ export function Overview() {
         </div>
 
         {/* Video Section */}
-        <div className="bg-gradient-to-l from-[#FFFAF5] to-[#B8C8E8]/20 rounded-3xl p-8 border border-[#B8C8E8]/30">
+        <div className="bg-gradient-to-tl from-[#1d2f57]/15 to-white rounded-3xl p-8 border border-[#B8C8E8]/30">
           <div className="text-center mb-8">
-            <h3 className="text-3xl font-bold text-[#292B60] mb-4">Our Impact in Action</h3>
-            <p className="text-lg text-[#292B60]/80 max-w-3xl mx-auto leading-relaxed">
+            <h3 className="text-3xl font-bold mb-4 text-[#292B60]">Our Impact in Action</h3>
+            <p className="text-lg max-w-3xl mx-auto leading-relaxed">
               Discover how we are transforming biotechnology and creating meaningful connections between science and our Puebla community through this short film.
             </p>
           </div>
@@ -228,7 +213,7 @@ export function Overview() {
             
             {/* Video Caption */}
             <div className="mt-6 text-center">
-              <p className="text-[#292B60]/70 text-sm italic">
+              <p className="text-sm italic">
                 "Biotechnology that breathes culture, ethics, and social commitment" - A journey through our project
               </p>
             </div>
