@@ -31,15 +31,30 @@ export function Us() {
   }, [])
   return (
     <div className="font-nunito">
-      <div className="container mx-auto px-4 py-8 max-w-6xl">
+      <header className="w-full">
+        <div
+          className="w-full"
+          style={{
+            backgroundImage: `linear-gradient(to right, rgba(29,47,87,0.92), rgba(255,255,255,0.45)), url(${import.meta.env.BASE_URL}BUAP1.png)`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
+                    <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
+            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16">About Us</h1>
+          </div>
+        </div>
+      </header>
+      <div className="w-full px-4 py-8 bg-white">
         <div>
           <div>
             
             {/* Bioethics Section - Redesigned */}
             <div className="bg-white rounded-2xl p-6 md:p-10 mb-6 md:mb-10 shadow-2xl border border-gray-100">
               <div className="text-center mb-6 md:mb-10">
-                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#667eea] to-[#764ba2] rounded-full mb-4 md:mb-6 shadow-lg">
-                  <span className="text-2xl md:text-4xl">🧬</span>
+                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-4 md:mb-6 shadow-lg">
+                  <span className="text-2xl md:text-4xl">⚖️</span>
                 </div>
                 <h2 className="text-2xl md:text-4xl font-poppins font-semibold mb-3 md:mb-4 text-[#292B60]">Bioethics</h2>
                 <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#764ba2] mx-auto mb-4 md:mb-6 rounded-full"></div>
@@ -52,38 +67,38 @@ export function Us() {
                 <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60]">🧬 Work Ethics</h3>
               </div>
 
-              {/* Three Core Values Cards */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
-                <div className="group relative">
-                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-                  <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-emerald-500">
-                    <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-emerald-100 rounded-full mb-4 md:mb-6 mx-auto">
-                      <span className="text-2xl md:text-3xl">🌱</span>
-                    </div>
-                    <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-emerald-800 text-center">Sustainability</h3>
-                  </div>
-                </div>
-                
-                <div className="group relative">
-                  <div className="absolute inset-0 bg-gradient-to-br from-blue-400 to-blue-600 rounded-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-                  <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-blue-500">
-                    <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-blue-100 rounded-full mb-4 md:mb-6 mx-auto">
-                      <span className="text-2xl md:text-3xl">🤝</span>
-                    </div>
-                    <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-blue-800 text-center">Solidarity</h3>
-                  </div>
-                </div>
-                
-                <div className="group relative">
-                  <div className="absolute inset-0 bg-gradient-to-br from-purple-400 to-purple-600 rounded-2xl opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
-                  <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-purple-500">
-                    <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-purple-100 rounded-full mb-4 md:mb-6 mx-auto">
-                      <span className="text-2xl md:text-3xl">💝</span>
-                    </div>
-                    <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-purple-800 text-center">Service</h3>
-                  </div>
-                </div>
-              </div>
+                             {/* Three Core Values Cards */}
+               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
+                 <div className="group relative">
+                   <div className="absolute inset-0 bg-gradient-to-br from-[#0a0f1a] to-[#1d2f57] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#0a0f1a]">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#0a0f1a]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                       <span className="text-2xl md:text-3xl">🌱</span>
+                     </div>
+                     <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#0a0f1a] text-center">Sustainability</h3>
+                   </div>
+                 </div>
+                 
+                 <div className="group relative">
+                   <div className="absolute inset-0 bg-gradient-to-br from-[#2d4f77] to-[#4a6fa5] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#2d4f77]">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#2d4f77]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                       <span className="text-2xl md:text-3xl">🤝</span>
+                     </div>
+                     <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#2d4f77] text-center">Solidarity</h3>
+                   </div>
+                 </div>
+                 
+                 <div className="group relative">
+                   <div className="absolute inset-0 bg-gradient-to-br from-[#4a6fa5] to-[#7ba3d1] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#4a6fa5]">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#4a6fa5]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                       <span className="text-2xl md:text-3xl">💝</span>
+                     </div>
+                     <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#4a6fa5] text-center">Service</h3>
+                   </div>
+                 </div>
+               </div>
             </div>
 
             {/* Fundamental Principles */}
@@ -93,22 +108,22 @@ export function Us() {
                   <Target className="w-6 h-6" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6">1. Fundamental Principles</h3>
+                  <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">1. Fundamental Principles</h3>
                   
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-                    <div className="bg-blue-50 p-4 md:p-6 rounded-lg">
-                      <h4 className="font-poppins font-semibold text-blue-800 mb-2 md:mb-3 text-sm md:text-base">Mission</h4>
-                      <p className="text-xs md:text-sm text-blue-700 font-nunito leading-relaxed">
-                        Synthesize a pulmonary surfactant to minimize monetary cost and make it accessible to the general population, while reducing environmental footprint and positively impacting public health.
-                      </p>
+                                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                      <div className="bg-[#0a0f1a]/10 p-4 md:p-6 rounded-lg border-l-4 border-[#0a0f1a]">
+                        <h4 className="font-poppins font-semibold text-[#0a0f1a] mb-2 md:mb-3 text-sm md:text-base">Mission</h4>
+                        <p className="text-xs md:text-sm text-[#0a0f1a]/90 font-nunito leading-relaxed">
+                          Synthesize a pulmonary surfactant to minimize monetary cost and make it accessible to the general population, while reducing environmental footprint and positively impacting public health.
+                        </p>
+                      </div>
+                                             <div className="bg-[#2d4f77]/10 p-4 md:p-6 rounded-lg border-l-4 border-[#2d4f77]">
+                         <h4 className="font-poppins font-semibold text-[#2d4f77] mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
+                         <p className="text-xs md:text-sm text-[#2d4f77]/90 font-nunito leading-relaxed">
+                           Promote the creation of long-term research projects focused on innovation with social and environmental awareness to solve human health problems.
+                         </p>
+                       </div>
                     </div>
-                    <div className="bg-green-50 p-4 md:p-6 rounded-lg">
-                      <h4 className="font-poppins font-semibold text-green-800 mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
-                      <p className="text-xs md:text-sm text-green-700 font-nunito leading-relaxed">
-                        Promote the creation of long-term research projects focused on innovation with social and environmental awareness to solve human health problems.
-                      </p>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -120,39 +135,39 @@ export function Us() {
                   <Heart className="w-6 h-6" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6">2. Valores Éticos Aplicados</h3>
-                  
-                  <div className="space-y-4 md:space-y-6">
-                    {/* Sostenibilidad */}
-                    <div className="border-l-4 border-green-400 pl-4 md:pl-6">
-                      <h4 className="text-lg md:text-xl font-poppins font-semibold text-green-800 mb-2 md:mb-3">A. Sustainability</h4>
-                      <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
-                        <li><strong>Sustainable design:</strong> Development of synthetic products with low-waste life cycles and reduced use of animal-derived resources.</li>
-                        <li><strong>Regulatory compliance:</strong> Adherence to national and international environmental regulations.</li>
-                      </ul>
-                    </div>
+                                     <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">2. Applied Ethical Values</h3>
+                   
+                                                          <div className="space-y-4 md:space-y-6">
+                       {/* Sostenibilidad */}
+                       <div className="border-l-4 border-[#0a0f1a] pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#0a0f1a] mb-2 md:mb-3">A. Sustainability</h4>
+                         <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
+                           <li><strong>Sustainable design:</strong> Development of synthetic products with low-waste life cycles and reduced use of animal-derived resources.</li>
+                           <li><strong>Regulatory compliance:</strong> Adherence to national and international environmental regulations.</li>
+                         </ul>
+                       </div>
 
-                    {/* Solidaridad */}
-                    <div className="border-l-4 border-blue-400 pl-4 md:pl-6">
-                      <h4 className="text-lg md:text-xl font-poppins font-semibold text-blue-800 mb-2 md:mb-3">B. Solidarity</h4>
-                      <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
-                        <li><strong>Scientific collaboration:</strong> Promote access to knowledge and cooperation among institutions, researchers, and communities globally.</li>
-                        <li><strong>Internal equality:</strong> Ensure an inclusive, fair, and respectful work environment.</li>
-                        <li><strong>Community engagement:</strong> Work with local communities to ensure objectives address plausible and ethical needs.</li>
-                        <li><strong>Education:</strong> Participate in activities to share knowledge with vulnerable sectors and promote research and science outreach.</li>
-                        <li><strong>Economically accessible product:</strong> Ensure affordability for everyone.</li>
-                      </ul>
-                    </div>
+                       {/* Solidaridad */}
+                       <div className="border-l-4 border-[#2d4f77] pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#2d4f77] mb-2 md:mb-3">B. Solidarity</h4>
+                         <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
+                           <li><strong>Scientific collaboration:</strong> Promote access to knowledge and cooperation among institutions, researchers, and communities globally.</li>
+                           <li><strong>Internal equality:</strong> Ensure an inclusive, fair, and respectful work environment.</li>
+                           <li><strong>Community engagement:</strong> Work with local communities to ensure objectives address plausible and ethical needs.</li>
+                           <li><strong>Education:</strong> Participate in activities to share knowledge with vulnerable sectors and promote research and science outreach.</li>
+                           <li><strong>Economically accessible product:</strong> Ensure affordability for everyone.</li>
+                         </ul>
+                       </div>
 
-                    {/* Servicio */}
-                    <div className="border-l-4 border-purple-400 pl-4 md:pl-6">
-                      <h4 className="text-lg md:text-xl font-poppins font-semibold text-purple-800 mb-2 md:mb-3">C. Service</h4>
-                      <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
-                        <li><strong>Common well-being:</strong> Our project clearly aims to improve health and quality of life.</li>
-                        <li><strong>Transparency and accountability:</strong> Ethical and open reporting of activities, processes, and results.</li>
-                      </ul>
-                    </div>
-                  </div>
+                       {/* Servicio */}
+                       <div className="border-l-4 border-[#4a6fa5] pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#4a6fa5] mb-2 md:mb-3">C. Service</h4>
+                         <ul className="space-y-2 text-gray-700 font-nunito text-sm md:text-base">
+                           <li><strong>Common well-being:</strong> Our project clearly aims to improve health and quality of life.</li>
+                           <li><strong>Transparency and accountability:</strong> Ethical and open reporting of activities, processes, and results.</li>
+                         </ul>
+                       </div>
+                     </div>
                 </div>
               </div>
             </div>
@@ -164,7 +179,7 @@ export function Us() {
                   <Star className="w-6 h-6" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6">Future Perspectives</h3>
+                  <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">Future Perspectives</h3>
                   
                   <div className="space-y-4 md:space-y-6 text-gray-700 font-nunito">
                     <p className="leading-relaxed text-sm md:text-base">

@@ -6,7 +6,7 @@ export function Footer() {
   const teamSlug = stringToSlug(teamName);
 
   return (
-    <footer className="relative z-10 bg-[#3b3b7a] text-white py-8 w-full">
+    <footer className="relative z-10 bg-[#1d2f57] text-white py-8 w-full">
       <div className="w-full px-4 sm:px-6 lg:px-8">
 
         {/* Connect With Us Section */}
