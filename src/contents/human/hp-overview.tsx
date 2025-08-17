@@ -33,7 +33,7 @@ export function Overview() {
     }
   }, [])
   return (
-    <div>
+    <div className="font-nunito">
       {/* Main Content Container */}
       <div className="container mx-auto px-4 py-8 max-w-6xl">
         
