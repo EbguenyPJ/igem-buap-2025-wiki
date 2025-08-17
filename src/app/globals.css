@@ -92,6 +92,9 @@
 }
 
 @layer base {
+  html {
+    @apply font-poppins;
+  }
   * {
     border-color: hsl(var(--border));
   }
