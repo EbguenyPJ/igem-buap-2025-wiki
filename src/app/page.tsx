@@ -102,13 +102,13 @@ export default function HomePage() {
           >
             <div className="mb-8 flex justify-center">
               <div className="relative">
-                <Image
+                {/* <Image
                   src="/igem-buap-logo.png"
                   alt="iGEM BUAP Logo"
                   width={200}
                   height={200}
                   className="animate-bounce"
-                />
+                /> */}
                 <div className="absolute -inset-4 bg-gradient-to-r from-[#B8C8E8] to-[#292B60] rounded-full opacity-20 blur-xl animate-pulse" />
               </div>
             </div>
