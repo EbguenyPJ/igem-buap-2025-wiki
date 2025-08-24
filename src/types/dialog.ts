@@ -5,6 +5,8 @@ export interface Dialog {
   text: string;
   avatarSrc: string;
   avatarAltText: string;
+  avatar2Src?: string;
+  avatar2AltText?: string;
   directionsTail: {
     mobile: Direction;
     desktop: Direction;
