@@ -6,13 +6,16 @@ import {
   Education,
   Engineering,
   Experiments,
+  History,
   Home,
   HumanPractices,
   Model,
   Notebook,
+  Overview,
   Parts,
   Project,
   Sponsors,
+  Us,
   WetLab,
 } from "@/contents";
 import { Folder, Page } from "@/types/page-folder";
@@ -140,10 +143,17 @@ export const pages: (Page | Folder)[] = [
     name: "Human Practices",
     folder: [
       {
+        name: "Overview",
+        title: "Overview",
+        path: "/overview",
+        component: Overview,
+        lead: "Overview of the Human Practices Team.",
+      },
+      {
         name: "Us",
         title: "Us",
         path: "/us",
-        component: HumanPractices,
+        component: Us,
         lead: "The Us prize recognizes exceptional effort to build a business case and commercialize an iGEM project.",
       },
       {
@@ -157,7 +167,7 @@ export const pages: (Page | Folder)[] = [
         name: "History",
         title: "History",
         path: "/history",
-        component: Education,
+        component: History,
         lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
     ],
