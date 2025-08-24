@@ -1,8 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import App from "./containers/App/App.tsx";
 import { BrowserRouter } from "react-router-dom";
-import "./app/globals.css";
+import './styles/globals.css'
+import App from "./containers/App/App";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
