@@ -13,7 +13,7 @@ export function Sponsors() {
           <SponsorCard key={sponsor.name} {...sponsor} />
         ))}
         <TochtliAvatar
-          className="hidden md:block absolute bottom-2 md:bottom-4 lg:bottom-0 right-[-1.5rem] lg:right-[-2rem] xl:right-[5rem] h-40 lg:h-56 w-auto pointer-events-none select-none drop-shadow-md animate-bounce"
+          className="fixed top-[50%] right-24 h-60 w-auto animate-bounce"
           imageSrc={tochtliGratefulAvatar}
           altText="Tochtli Grateful"
         />
