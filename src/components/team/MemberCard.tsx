@@ -1,15 +1,24 @@
 import { Member } from "@/types/member";
 import { Badge } from "@/components/ui/badge";
+import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
+import tochtliWithPichia from "@/assets/images/avatar/tochtli-with-pichia.png";
 
 export function MemberCard({ name, avatarUrl, personalQuote, academicProfile, ...rest }: Member) {
   return (
     <article className="group overflow-hidden rounded-xl bg-igem-card-bg transition-all duration-500 hover:shadow-lg">
       <header className="flex flex-col items-center justify-center p-4">
-        <img
-          src={avatarUrl}
-          alt={`${name} - Profile Picture`}
-          className="h-auto w-56 overflow-hidden rounded-md object-cover"
-        />
+        <figure className="relative">
+          <TochtliAvatar
+            imageSrc={tochtliWithPichia}
+            altText="Tochtli With Pichia"
+            className="absolute bottom-0 left-[-36px] w-20 h-auto object-contain pointer-events-none select-none"
+          />
+          <img
+            src={avatarUrl}
+            alt={`${name} - Profile Picture`}
+            className="h-auto w-56 overflow-hidden rounded-md object-cover"
+          />
+        </figure>
         <hgroup className="mt-2 space-y-2 text-center leading-2.5">
           <Badge variant={"colaborator"}>{rest.role}</Badge>
           <h3 className="text-lg leading-5 font-semibold">{name}</h3>
