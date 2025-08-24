@@ -6,15 +6,8 @@ export function Footer() {
   const teamSlug = stringToSlug(teamName);
 
   return (
-    <footer className="bg-[#3b3b7a] text-white py-8 w-full">
+    <footer className="relative z-10 bg-[#1d2f57] text-white py-8 w-full">
       <div className="w-full px-4 sm:px-6 lg:px-8">
-        {/* Main Content Section */}
-        <div className="text-center mb-8">
-          <h2 className="text-3xl font-bold mb-2">Get In Touch</h2>
-          <p className="text-gray-300 text-base">
-            Interested in our work? Want to collaborate? We'd love to hear from you!
-          </p>
-        </div>
 
         {/* Connect With Us Section */}
         <div className="text-center mb-12">
