@@ -92,14 +92,12 @@
 }
 
 @layer base {
-  html {
-    @apply font-poppins;
-  }
   * {
     border-color: hsl(var(--border));
   }
   body {
-    background-color: hsl(var(--background));
+    background: linear-gradient(to bottom right, white, rgba(255, 255, 255, 0.95), #292B60);
+    background-attachment: fixed;
     color: hsl(var(--foreground));
     min-height: 100vh;
   }

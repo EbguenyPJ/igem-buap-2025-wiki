@@ -1,11 +1,11 @@
-import patternBackground from "@/assets/images/pattern-poblano.webp";
+import patternBackground from "./../assets/images/background-pattern.jpg";
 
 export function PatternBackground({ className }: { className?: string }) {
   return (
-    <div className={`fixed inset-0 -z-10 h-full pointer-events-none ${className ?? ""}`}>
+    <div className="fixed inset-0 -z-10 h-full">
       <img
         src={patternBackground}
-        alt="Pattern background"
+        alt="Pattern Background"
         className="h-screen w-screen object-cover"
       />
     </div>
