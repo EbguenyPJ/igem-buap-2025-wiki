@@ -1,26 +1,50 @@
 import {
-  Advisors,
-  Collaborators,
+  Attributions,
+  Contribution,
   Description,
-  DryLab,
-  Education,
   Engineering,
   Experiments,
-  History,
   Home,
   HumanPractices,
-  Model,
   Notebook,
-  Overview,
-  Parts,
-  Project,
-  Sponsors,
-  Us,
-  WetLab,
-} from "@/contents";
-import { Folder, Page } from "@/types/page-folder";
+  Results,
+  SafetyAndSecurity,
+  Members,
+  Education,
+  Entrepreneurship,
+  Hardware,
+  Inclusivity,
+  Measurement,
+  Model,
+  Plant,
+  Software,
+  Sustainability,
+  Educacion,
+  Historia,
+  Nosotros,
+} from "./contents";
 
-export const pages: (Page | Folder)[] = [
+// Import Tochtli story component directly
+import TochtliBookPage from "./app/tochtli-story/book-style/book-style";
+
+interface Base {
+  name: string | undefined;
+}
+
+class Folder implements Base {
+  name: string | undefined;
+  folder: Page[] | undefined;
+}
+
+class Page implements Base {
+  name: string | undefined;
+  title: string | undefined;
+  path: string | undefined;
+  component: React.FC | undefined;
+  lead: string | undefined;
+}
+
+const Pages: (Page | Folder)[] = [
   {
     name: "Home",
     title: "Home",
@@ -29,60 +53,53 @@ export const pages: (Page | Folder)[] = [
     lead: "Your iGEM Journey Begins Here! We wish you a successful and rewarding season!",
   },
   {
-    name: "Attributions",
+    name: "Team",
     folder: [
       {
-        name: "Advisors",
-        title: "Principal Researchers",
-        path: "/advisors",
-        component: Advisors,
+        name: "Members",
+        title: "Meet Our Team",
+        path: "/team",
+        component: Members,
         lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
       },
       {
-        name: "Collaborators",
-        title: "Collaborators",
-        path: "/collaborators",
-        component: Collaborators,
-        lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
-      },
-      {
-        name: "Sponsors",
-        title: "Sponsors",
-        path: "/sponsors",
-        component: Sponsors,
+        name: "Attributions",
+        title: "Attributions",
+        path: "/attributions",
+        component: Attributions,
         lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
       },
     ],
   },
   {
-    name: "Team",
+    name: "Project",
     folder: [
       {
-        name: "Human Practices",
-        title: "Human Practices",
-        path: "/human-practices",
-        component: HumanPractices,
+        name: "Description",
+        title: "Project Description",
+        path: "/description",
+        component: Description,
         lead: "Describe how and why you chose your iGEM project.",
       },
       {
-        name: "Project",
-        title: "Project",
-        path: "/project",
-        component: Project,
+        name: "Engineering",
+        title: "Engineering Success",
+        path: "/engineering",
+        component: Engineering,
         lead: "Demonstrate engineering success in a technical aspect of your project by going through at least one iteration of the engineering design cycle.",
       },
       {
-        name: "Dry Lab",
-        title: "Dry Lab",
-        path: "/dry-lab",
-        component: DryLab,
+        name: "Results",
+        title: "Results",
+        path: "/results",
+        component: Results,
         lead: "Present the results of your project, along with a detailed analysis and discussion of their significance. Also outline future plans and reflections on the impact of your project.",
       },
       {
-        name: "Wet Lab",
-        title: "Wet Lab",
-        path: "/wet-lab",
-        component: WetLab,
+        name: "Contribution",
+        title: "Contribution",
+        path: "/contribution",
+        component: Contribution,
         lead: "Make a useful contribution for future iGEM teams and document it on this page.",
       },
     ],
@@ -91,8 +108,8 @@ export const pages: (Page | Folder)[] = [
     name: "Wet Lab",
     folder: [
       {
-        name: "Protocol",
-        title: "Protocol",
+        name: "Experiments",
+        title: "Experiments",
         path: "/experiments",
         component: Experiments,
         lead: "Describe the research, experiments, and protocols you used in your project. It is designed to provide sufficient information for other teams to replicate our work.",
@@ -102,21 +119,28 @@ export const pages: (Page | Folder)[] = [
         title: "Notebook",
         path: "/notebook",
         component: Notebook,
-        lead: "Describe the research, experiments, and protocols you used in your project. It is designed to provide sufficient information for other teams to replicate our work.",
-      },
-      {
-        name: "Parts",
-        title: "Parts",
-        path: "/parts",
-        component: Parts,
         lead: "This serves as a chronological record of your team's progress throughout the season. It documents your daily activities, experiments, discussions, and decisions.",
       },
       {
-        name: "Engineering",
-        title: "Engineering",
-        path: "/engineering",
-        component: Engineering,
-        lead: "Synthetic Biology needs great engineering approaches for characterizing parts, and efficient new methods for characterizing many parts at once. Describe your engineering approaches on this page.",
+        name: "Measurement",
+        title: "Measurement",
+        path: "/measurement",
+        component: Measurement,
+        lead: "Synthetic Biology needs great measurement approaches for characterizing parts, and efficient new methods for characterizing many parts at once. Describe your measurement approaches on this page.",
+      },
+      {
+        name: "Plant",
+        title: "Plant",
+        path: "/plant",
+        component: Plant,
+        lead: "This award is designed to celebrate exemplary work done in plant synthetic biology.",
+      },
+      {
+        name: "Safety and Security",
+        title: "Safety and Security",
+        path: "/safety-and-security",
+        component: SafetyAndSecurity,
+        lead: "Detail the safety and security considerations of your project, adressing potential risks and outlining the measures taken to mitigate them.",
       },
     ],
   },
@@ -131,45 +155,89 @@ export const pages: (Page | Folder)[] = [
         lead: "Explain your model's assumptions, data, parameters, and results in a way that anyone could understand.",
       },
       {
-        name: "Vector",
-        title: "Vector",
-        path: "/vector",
-        component: Description,
-        lead: "Explain your vector's features, applications, and significance in a way that anyone could understand.",
+        name: "Software",
+        title: "Software",
+        path: "/software",
+        component: Software,
+        lead: "Software in iGEM should make synthetic biology based on standard parts easier, faster, better or more accessible to our community.",
+      },
+      {
+        name: "Hardware",
+        title: "Hardware",
+        path: "/hardware",
+        component: Hardware,
+        lead: "Hardware in iGEM should make synthetic biology based on standard parts easier, faster, better, or more accessible to our community.",
       },
     ],
   },
   {
-    name: "Human Practices",
+    name: "Engagement",
     folder: [
       {
-        name: "Overview",
-        title: "Overview",
-        path: "/overview",
-        component: Overview,
-        lead: "Overview of the Human Practices Team.",
+        name: "Entrepreneurship",
+        title: "Entrepreneurship",
+        path: "/entrepreneurship",
+        component: Entrepreneurship,
+        lead: "The entrepreneurship prize recognizes exceptional effort to build a business case and commercialize an iGEM project.",
       },
       {
-        name: "Us",
-        title: "Us",
-        path: "/us",
-        component: Us,
-        lead: "The Us prize recognizes exceptional effort to build a business case and commercialize an iGEM project.",
+        name: "Human Practices",
+        title: "Human Practices",
+        path: "/human-practices",
+        component: HumanPractices,
+        lead: "We ask every team to think deeply and creatively about whether their project is responsible and good for the world. Consider how the world affects your work and how your work affects the world.",
       },
       {
         name: "Education",
         title: "Education",
         path: "/education",
         component: Education,
-        lead: "We ask every team to think deeply and creatively about whether their project is responsible and good for the world. Consider how the world affects your work and how your work affects the world.",
+        lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
       {
-        name: "History",
-        title: "History",
-        path: "/history",
-        component: History,
-        lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
+        name: "Inclusivity",
+        title: "Diversity and Inclusion",
+        path: "/inclusivity",
+        component: Inclusivity,
+        lead: "Every individual, regardless of background or experience, should have an equal opportunity to engage with scientific knowledge and technological development.",
+      },
+      {
+        name: "Sustainability",
+        title: "Sustainability",
+        path: "/sustainability",
+        component: Sustainability,
+        lead: "Describe how you have evaluated your project ideas against one or more of the SDGs.",
       },
     ],
   },
+  {
+    name: "Tochtli Story (Book Style)",
+    title: "La Historia de Tochtli - Estilo Libro",
+    path: "/tochtli-story/book-style",
+    component: TochtliBookPage,
+    lead: "Un cuento sobre ciencia, tradición y esperanza en formato de libro interactivo.",
+  },
+  {
+    name: "Educación",
+    title: "Educación - Human Practices",
+    path: "/human-practices/educacion",
+    component: Educacion,
+    lead: "Democratizando el conocimiento científico y acercando la biología sintética a nuestra comunidad.",
+  },
+  {
+    name: "Historia",
+    title: "Historia - Human Practices", 
+    path: "/human-practices/historia",
+    component: Historia,
+    lead: "Un viaje desde la curiosidad hasta la innovación biotecnológica.",
+  },
+  {
+    name: "Nosotros",
+    title: "Nosotros - Human Practices",
+    path: "/human-practices/nosotros", 
+    component: Nosotros,
+    lead: "Conoce al equipo que está transformando la biotecnología en Puebla.",
+  },
 ];
+
+export default Pages;
