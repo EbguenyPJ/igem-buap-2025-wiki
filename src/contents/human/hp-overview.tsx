@@ -39,7 +39,7 @@ export function Overview() {
         
         {/* Header Section */}
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#292B60] mb-6">Human Practices</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-[#292B60] mb-6 font-bold">Human Practices</h1>
           <p className="text-xl md:text-2xl text-[#292B60]/90 font-medium mb-4 italic">
             "Biotechnology that breathes culture, ethics and social commitment."
           </p>
@@ -57,7 +57,7 @@ export function Overview() {
                 onClick={() => navigate('/education')}>
             <CardContent className="p-6 h-full flex flex-col">
               <div className="text-center mb-4">
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                <div className="inline-flex items-center justify-center w-8 h-8 md:w-18 md:h-18 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
                   <BookOpen className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">Education and Communication</h3>
@@ -88,7 +88,7 @@ export function Overview() {
                 onClick={() => navigate('/history')}>
             <CardContent className="p-6 h-full flex flex-col">
               <div className="text-center mb-4">
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                <div className="inline-flex items-center justify-center w-8 h-8 md:w-18 md:h-18 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
                   <Users className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">History</h3>
@@ -119,7 +119,7 @@ export function Overview() {
                 onClick={() => navigate('/us')}>
             <CardContent className="p-6 h-full flex flex-col">
               <div className="text-center mb-4">
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-3 group-hover:scale-110 transition-transform duration-300">
+                <div className="inline-flex items-center justify-center w-8 h-8 md:w-18 md:h-18 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">
                   <Trophy className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-bold text-[#292B60] mb-3 group-hover:text-[#1e2a5e] transition-colors">About Us</h3>

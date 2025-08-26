@@ -42,11 +42,11 @@ export function History() {
           }}
         >
           <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
-            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16">History</h1>
+            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16 font-bold">History</h1>
           </div>
         </div>
       </header>
-      <div className="w-full px-4 py-8 bg-white">
+      <div className="w-full px-16 py-8 bg-white">
         <div>
           <div>
             {/* Hero Introduction */}
@@ -62,9 +62,9 @@ export function History() {
               
               {/* Card 1: The Dream */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                  <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                    <Lightbulb className="w-6 h-6" />
+                <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
+                  <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                    <Lightbulb className="w-6 h-6 md:w-10 md:h-10 text-white" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
                                          <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Dream is Born</h3>
@@ -84,8 +84,8 @@ export function History() {
               {/* Card 2: The Search */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                  <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                    <Users className="w-6 h-6" />
+                  <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                    <Users className="w-6 h-6 md:w-10 md:h-10 text-white" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
                                          <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Search for Purpose</h3>
@@ -109,8 +109,8 @@ export function History() {
               {/* Card 3: The Objective */}
               <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm hover:shadow-md transition-shadow">
                 <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                  <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                    <Award className="w-6 h-6" />
+                  <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                    <Award className="w-6 h-6 md:w-10 md:h-10 text-white" />
                   </div>
                   <div className="flex-1 text-center md:text-left">
                     <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-3 md:mb-4 border-b-2 border-[#1d2f57] pb-1">The Objective</h3>
@@ -126,14 +126,13 @@ export function History() {
 
             </div>
 
-            {/* Our Philosophy - Redesigned */}
             <div className="bg-white rounded-2xl p-6 md:p-10 shadow-2xl border border-gray-100">
               <div className="text-center">
-                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-4 md:mb-6 shadow-lg">
+                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg">
                   <Lightbulb className="w-8 h-8 md:w-12 md:h-12 text-white" />
                 </div>
                 <h3 className="text-2xl md:text-4xl font-poppins font-semibold mb-4 md:mb-6 text-[#292B60]">Our Philosophy</h3>
-                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#1d2f57] to-[#2d4f77] mx-auto mb-6 md:mb-8 rounded-full"></div>
+                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#1835b4] mx-auto mb-6 md:mb-8 rounded-full"></div>
                 <blockquote className="text-base md:text-xl leading-relaxed font-nunito italic text-gray-700 max-w-4xl mx-auto">
                   "We believe that when science is done with heart, it becomes breath for those who need it."
                 </blockquote>

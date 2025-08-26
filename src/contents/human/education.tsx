@@ -42,11 +42,11 @@ export function Education() {
           }}
         >
           <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
-            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16">Education</h1>
+            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16 font-bold">Education</h1>
           </div>
         </div>
       </header>
-      <div className="w-full px-4 py-8 bg-white">
+      <div className="w-full px-16 py-8 bg-white">
         <h2 className="text-2xl md:text-3xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 mt-4 md:mt-6 border-b-2 border-[#1d2f57] pb-2">TARGET AUDIENCE</h2>
         
         <p className="text-sm md:text-lg text-gray-700 mb-4 leading-relaxed font-nunito">
@@ -110,8 +110,8 @@ export function Education() {
         <div className="grid gap-4 md:gap-6 mb-6 md:mb-8">
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-[#292B60] text-white rounded-full p-2 flex-shrink-0 mx-auto md:mx-0">
-                <Users className="w-5 h-5" />
+              <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <Users className="w-8 h-8" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#292B60] mb-2 md:mb-3 border-b-2 border-[#1d2f57] pb-1">
@@ -148,8 +148,8 @@ export function Education() {
 
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-[#292B60] text-white rounded-full p-2 flex-shrink-0 mx-auto md:mx-0">
-                <BookOpen className="w-5 h-5" />
+              <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <BookOpen className="w-8 h-8" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#292B60] mb-2 md:mb-3 border-b-2 border-[#1d2f57] pb-1">
@@ -165,8 +165,8 @@ export function Education() {
 
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-[#292B60] text-white rounded-full p-2 flex-shrink-0 mx-auto md:mx-0">
-                <Video className="w-5 h-5" />
+              <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <Video className="w-8 h-8" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#292B60] mb-2 md:mb-3 border-b-2 border-[#1d2f57] pb-1">
@@ -195,8 +195,8 @@ export function Education() {
 
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-[#292B60] text-white rounded-full p-2 flex-shrink-0 mx-auto md:mx-0">
-                <MessageCircle className="w-5 h-5" />
+              <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <MessageCircle className="w-8 h-8" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-poppins font-semibold text-[#292B60] mb-2 md:mb-3 border-b-2 border-[#1d2f57] pb-1">
@@ -224,14 +224,13 @@ export function Education() {
           </div>
         </div>
 
-        {/* Objetivo - Redesigned */}
         <div className="bg-white rounded-2xl p-6 md:p-10 shadow-2xl border border-gray-100">
           <div className="text-center">
-            <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-4 md:mb-6 shadow-lg">
+            <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg">
               <Target className="w-6 h-6 md:w-10 md:h-10 text-white" />
             </div>
             <h4 className="text-2xl md:text-4xl font-poppins font-semibold mb-4 md:mb-6 text-[#292B60]">Objective</h4>
-            <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#764ba2] mx-auto mb-6 md:mb-8 rounded-full"></div>
+            <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#1835b4] mx-auto mb-6 md:mb-8 rounded-full"></div>
             <p className="text-base md:text-xl leading-relaxed font-nunito text-gray-700 max-w-4xl mx-auto">
               These activities are designed to adapt to different educational levels and sociocultural contexts. Our objective is not only to disseminate our project, but to spark scientific curiosity and help form citizens who are more aware of the impact of science and its various disciplines on society.
             </p>

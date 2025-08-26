@@ -42,7 +42,7 @@ export function Us() {
           }}
         >
                     <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
-            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16">About Us</h1>
+            <h1 className="text-4xl md:text-6xl font-poppins text-white pl-8 md:pl-16 font-bold">About Us</h1>
           </div>
         </div>
       </header>
@@ -53,11 +53,11 @@ export function Us() {
             {/* Bioethics Section - Redesigned */}
             <div className="bg-white rounded-2xl p-6 md:p-10 mb-6 md:mb-10 shadow-2xl border border-gray-100">
               <div className="text-center mb-6 md:mb-10">
-                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white rounded-full mb-4 md:mb-6 shadow-lg">
+                <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-[#467cb9] rounded-full mb-4 md:mb-6 shadow-lg">
                   <span className="text-2xl md:text-4xl">⚖️</span>
                 </div>
                 <h2 className="text-2xl md:text-4xl font-poppins font-semibold mb-3 md:mb-4 text-[#292B60]">Bioethics</h2>
-                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#764ba2] mx-auto mb-4 md:mb-6 rounded-full"></div>
+                <div className="w-24 md:w-32 h-1 bg-gradient-to-r from-[#667eea] to-[#1835b4] mx-auto mb-4 md:mb-6 rounded-full"></div>
                 <p className="text-base md:text-xl leading-relaxed font-nunito text-gray-700 max-w-3xl mx-auto">
                   The three values that define us are: Sustainability, solidarity and service
                 </p>
@@ -72,7 +72,7 @@ export function Us() {
                  <div className="group relative">
                    <div className="absolute inset-0 bg-gradient-to-br from-[#0a0f1a] to-[#1d2f57] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
                    <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#0a0f1a]">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#0a0f1a]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#233e5c]/95 rounded-full mb-4 md:mb-6 mx-auto">
                        <span className="text-2xl md:text-3xl">🌱</span>
                      </div>
                      <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#0a0f1a] text-center">Sustainability</h3>
@@ -82,7 +82,7 @@ export function Us() {
                  <div className="group relative">
                    <div className="absolute inset-0 bg-gradient-to-br from-[#2d4f77] to-[#4a6fa5] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
                    <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#2d4f77]">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#2d4f77]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#3f6fa6]/95 rounded-full mb-4 md:mb-6 mx-auto">
                        <span className="text-2xl md:text-3xl">🤝</span>
                      </div>
                      <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#2d4f77] text-center">Solidarity</h3>
@@ -92,7 +92,7 @@ export function Us() {
                  <div className="group relative">
                    <div className="absolute inset-0 bg-gradient-to-br from-[#4a6fa5] to-[#7ba3d1] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
                    <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[#4a6fa5]">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#4a6fa5]/20 rounded-full mb-4 md:mb-6 mx-auto">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[#90b0d5]/95 rounded-full mb-4 md:mb-6 mx-auto">
                        <span className="text-2xl md:text-3xl">💝</span>
                      </div>
                      <h3 className="text-lg md:text-2xl font-poppins font-semibold mb-3 md:mb-4 text-[#4a6fa5] text-center">Service</h3>
@@ -104,22 +104,21 @@ export function Us() {
             {/* Fundamental Principles */}
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
               <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                  <Target className="w-6 h-6" />
+                <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                  <Target className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
                   <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">1. Fundamental Principles</h3>
-                  
-                                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-                      <div className="bg-[#0a0f1a]/10 p-4 md:p-6 rounded-lg border-l-4 border-[#0a0f1a]">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+                      <div className="bg-[#90b0d5]/30 p-4 md:p-6 rounded-lg border-l-4 border-[#0a0f1a]">
                         <h4 className="font-poppins font-semibold text-[#0a0f1a] mb-2 md:mb-3 text-sm md:text-base">Mission</h4>
                         <p className="text-xs md:text-sm text-[#0a0f1a]/90 font-nunito leading-relaxed">
                           Synthesize a pulmonary surfactant to minimize monetary cost and make it accessible to the general population, while reducing environmental footprint and positively impacting public health.
                         </p>
                       </div>
-                                             <div className="bg-[#2d4f77]/10 p-4 md:p-6 rounded-lg border-l-4 border-[#2d4f77]">
-                         <h4 className="font-poppins font-semibold text-[#2d4f77] mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
-                         <p className="text-xs md:text-sm text-[#2d4f77]/90 font-nunito leading-relaxed">
+                                             <div className="bg-[#b5cae3]/20 p-4 md:p-6 rounded-lg border-l-4 border-[#2d4f77]">
+                         <h4 className="font-poppins font-semibold text-[#233e5c] mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
+                         <p className="text-xs md:text-sm text-[#233e5c] font-nunito leading-relaxed">
                            Promote the creation of long-term research projects focused on innovation with social and environmental awareness to solve human health problems.
                          </p>
                        </div>
@@ -131,8 +130,8 @@ export function Us() {
             {/* Applied Ethical Values */}
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
               <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                  <Heart className="w-6 h-6" />
+                <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                  <Heart className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
                                      <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">2. Applied Ethical Values</h3>
@@ -175,8 +174,8 @@ export function Us() {
             {/* Future Perspectives */}
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
               <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                <div className="bg-[#292B60] text-white rounded-full p-3 flex-shrink-0 mx-auto md:mx-0">
-                  <Star className="w-6 h-6" />
+                <div className="bg-[#292B60] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                  <Star className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
                   <h3 className="text-xl md:text-2xl font-poppins font-semibold text-[#292B60] mb-4 md:mb-6 border-b-2 border-[#1d2f57] pb-1">Future Perspectives</h3>
