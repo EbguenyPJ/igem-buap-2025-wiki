@@ -16,6 +16,8 @@ pages:
     - yarn build
     - cp -a dist/. public/
     - echo '/* /index.html 200' > public/_redirects
+    - find public -name "*.map" -delete  # Remove source maps to reduce size
+    - rm -f public/BUAP1.png public/BUAP2.png  # Remove large files to reduce artifact size
   artifacts:
     paths:
       - public
