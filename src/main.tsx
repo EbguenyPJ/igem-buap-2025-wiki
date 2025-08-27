@@ -1,7 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import './styles/globals.css'
+import "./styles/globals.css";
 import App from "./containers/App/App";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(

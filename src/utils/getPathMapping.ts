@@ -19,5 +19,3 @@ export function getPathMapping(): Record<string, PathInfo> {
   }
   return mapping;
 }
-
-
