@@ -4,7 +4,7 @@ import tochtliImg from "@/assets/images/hp-images/tochtli.png";
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
-export function Overview() {
+const Overview = () => {
   const navigate = useNavigate();
   useEffect(() => {
     const mainEl = document.querySelector("main") as HTMLElement | null;
@@ -36,9 +36,9 @@ export function Overview() {
       {/* Main Content Container */}
       <div className="w-full bg-white px-4 py-8">
         {/* Header Section */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#292B60] mb-6">Human Practices</h1>
-          <p className="text-xl md:text-2xl text-[#292B60]/90 font-medium mb-4 italic">
+        <div className="mb-16 text-center">
+          <h1 className="mb-6 text-4xl font-bold text-[#292B60] md:text-5xl">Human Practices</h1>
+          <p className="mb-4 text-xl font-medium text-[#292B60]/90 italic md:text-2xl">
             "Biotechnology that breathes culture, ethics and social commitment."
           </p>
           <p className="mx-auto max-w-4xl text-lg leading-relaxed text-[#292B60]/80">
@@ -242,4 +242,6 @@ export function Overview() {
       </div>
     </div>
   );
-}
+};
+
+export { Overview };

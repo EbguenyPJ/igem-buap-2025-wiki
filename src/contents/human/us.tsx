@@ -45,13 +45,13 @@ const Us = () => {
             {/* Bioethics Section - Redesigned */}
             <div className="mb-6 rounded-2xl border border-gray-100 bg-white p-6 shadow-2xl md:mb-10 md:p-10">
               <div className="mb-6 text-center md:mb-10">
-                <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full bg-[linear-gradient(to_bottom_right,var(--hp-gradient-start),var(--hp-gradient-mid),var(--hp-gradient-end))] shadow-lg md:mb-6 md:h-24 md:w-24">
+                <div className="mb-4 inline-flex h-16 w-16 items-center justify-center rounded-full shadow-lg md:mb-6 md:h-24 md:w-24">
                   <span className="text-2xl md:text-4xl">⚖️</span>
                 </div>
                 <h2 className="font-poppins mb-3 text-2xl font-semibold text-[var(--color-primary)] md:mb-4 md:text-4xl">
                   Bioethics
                 </h2>
-                <div className="mx-auto mb-4 h-1 w-24 rounded-full bg-gradient-to-r from-[var(--hp-gradient-start)] to-[var(--hp-gradient-end)] md:mb-6 md:w-32"></div>
+                <div className="mx-auto mb-4 h-1 w-24 rounded-full md:mb-6 md:w-32"></div>
                 <p className="font-nunito mx-auto max-w-3xl text-base leading-relaxed text-[var(--hp-card-content-text)] md:text-xl">
                   The three values that define us are: Sustainability, solidarity and service
                 </p>
@@ -467,4 +467,4 @@ const Us = () => {
   );
 };
 
-export default Us;
+export { Us };
