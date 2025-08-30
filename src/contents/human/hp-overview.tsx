@@ -1,11 +1,10 @@
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Users, Trophy } from "lucide-react";
 import tochtliImg from "@/assets/images/hp-images/tochtli.png";
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
-export function Overview() {
+const Overview = () => {
   const navigate = useNavigate();
   useEffect(() => {
     const mainEl = document.querySelector("main") as HTMLElement | null;
@@ -58,7 +57,7 @@ export function Overview() {
           >
             <CardContent className="flex h-full flex-col p-6">
               <div className="mb-4 text-center">
-                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white transition-transform duration-300 group-hover:scale-110">
+                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] transition-transform duration-300 group-hover:scale-110">
                   <BookOpen className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="mb-3 text-xl font-bold text-[#292B60] transition-colors group-hover:text-[#1e2a5e]">
@@ -93,7 +92,7 @@ export function Overview() {
           >
             <CardContent className="flex h-full flex-col p-6">
               <div className="mb-4 text-center">
-                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white transition-transform duration-300 group-hover:scale-110">
+                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] transition-transform duration-300 group-hover:scale-110">
                   <Users className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="mb-3 text-xl font-bold text-[#292B60] transition-colors group-hover:text-[#1e2a5e]">
@@ -128,7 +127,7 @@ export function Overview() {
           >
             <CardContent className="flex h-full flex-col p-6">
               <div className="mb-4 text-center">
-                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] to-white transition-transform duration-300 group-hover:scale-110">
+                <div className="mb-3 inline-flex h-16 w-16 items-center justify-center rounded-full bg-gradient-to-br from-[#1d2f57] to-[#2d4f77] transition-transform duration-300 group-hover:scale-110">
                   <Trophy className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="mb-3 text-xl font-bold text-[#292B60] transition-colors group-hover:text-[#1e2a5e]">
@@ -243,4 +242,6 @@ export function Overview() {
       </div>
     </div>
   );
-}
+};
+
+export { Overview };
