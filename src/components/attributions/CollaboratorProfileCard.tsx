@@ -17,7 +17,7 @@ export function CollaboratorProfileCard({
         <TochtliAvatar
           imageSrc={tochtliWithPichia}
           altText="Tochtli With Pichia"
-          className="absolute bottom-0 -left-9 h-30 w-auto object-cover transition-transform duration-300 ease-in-out hover:scale-110"
+          className="absolute bottom-0 left-[-36px] h-auto w-20 object-contain transition-transform duration-300 ease-in-out hover:scale-105 sm:left-[-36px] md:left-[-36px]"
         />
 
         <img

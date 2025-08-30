@@ -8,6 +8,8 @@ export function TochtliDialogue({
   text,
   avatarSrc,
   avatarAltText,
+  avatar2Src,
+  avatar2AltText,
   directionsTail,
   changeDirection,
 }: Dialog) {
@@ -18,13 +20,10 @@ export function TochtliDialogue({
   useEffect(() => {
     const observer = new IntersectionObserver(
       entries => {
-        // Si el elemento entra en el viewport
         if (entries[0].isIntersecting) {
           setIsVisible(true);
           setHasBeenVisible(true);
-        }
-        // Si el elemento sale del viewport y ya había sido visible antes
-        else if (hasBeenVisible) {
+        } else if (hasBeenVisible) {
           setIsVisible(false);
         }
       },
@@ -43,32 +42,89 @@ export function TochtliDialogue({
     };
   }, [isVisible, hasBeenVisible]);
 
+  const isDual = Boolean(avatar2Src);
+
+  /* Layout contract:
+   - Single avatar: bubble + avatar (old behavior)
+   - Dual avatars: bubble centered with two avatars on each side in desktop, stacked on mobile
+   - changeDirection still flips the primary layout on md+ as before
+  */
+
   return (
     <div
       ref={dialogRef}
       className={cn(
-        "flex min-h-[calc(100vh-5rem)] w-full -translate-x-20 flex-col items-center justify-center gap-8 opacity-0 transition-all duration-700 ease-in-out md:flex-row md:items-center md:gap-14",
+        "flex min-h-[calc(100vh-5rem)] w-full -translate-x-20 flex-col items-center justify-center gap-8 opacity-0 transition-all duration-700 ease-in-out md:items-center md:gap-14",
         {
           "translate-x-0 scale-100 rotate-0 opacity-100": isVisible,
           "translate-x-20 scale-95 rotate-3 opacity-0": !isVisible,
-          "md:flex-row-reverse": changeDirection,
+          // keep md:flex-row or md:flex-row-reverse only for single avatar or when changeDirection is desired
         }
       )}
     >
-      <SpeechBubble
-        directions={directionsTail}
-        className="max-w-xs text-center text-xs font-medium text-pretty md:max-w-sm md:text-sm lg:text-base"
-      >
-        {text}
-      </SpeechBubble>
+      {isDual ? (
+        // Dual avatar layout
+        <div
+          className={cn(
+            "flex w-full flex-col items-center justify-center gap-6 md:flex-row md:items-center md:justify-center md:gap-10",
+            { "md:flex-row-reverse": changeDirection }
+          )}
+        >
+          {/* <div className="gap-3 md:items-end flex flex-col items-center"> */}
+          <TochtliAvatar
+            imageSrc={avatarSrc}
+            altText={avatarAltText}
+            className={cn("max-h-xs h-40 md:h-56 lg:h-64", {
+              "rotate-y-180": changeDirection,
+            })}
+          />
+          {/* </div> */}
 
-      <TochtliAvatar
-        imageSrc={avatarSrc}
-        altText={avatarAltText}
-        className={cn("w-60 max-w-xs md:w-72 lg:w-80", {
-          "rotate-y-180": changeDirection,
-        })}
-      />
+          <SpeechBubble
+            directions={directionsTail}
+            className="max-w-xs text-center text-xs font-medium text-pretty md:max-w-sm md:text-sm lg:text-base"
+          >
+            {text}
+          </SpeechBubble>
+
+          {/* <div className="gap-3 md:items-start flex flex-col items-center"> */}
+          {avatar2Src && avatar2AltText ? (
+            <TochtliAvatar
+              imageSrc={avatar2Src}
+              altText={avatar2AltText}
+              className={cn("max-h-xs h-40 md:h-56 lg:h-64", {
+                "rotate-y-180": !changeDirection,
+              })}
+            />
+          ) : null}
+          {/* </div> */}
+        </div>
+      ) : (
+        // Single avatar: keep old markup and behavior
+        <div
+          className={cn(
+            "flex w-full flex-col items-center justify-center gap-8 md:flex-row md:gap-14",
+            {
+              "md:flex-row-reverse": changeDirection,
+            }
+          )}
+        >
+          <SpeechBubble
+            directions={directionsTail}
+            className="max-w-xs text-center text-xs font-medium text-pretty md:max-w-sm md:text-sm lg:text-base"
+          >
+            {text}
+          </SpeechBubble>
+
+          <TochtliAvatar
+            imageSrc={avatarSrc}
+            altText={avatarAltText}
+            className={cn("w-60 max-w-xs md:w-72 lg:w-80", {
+              "rotate-y-180": changeDirection,
+            })}
+          />
+        </div>
+      )}
     </div>
   );
 }
