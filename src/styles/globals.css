@@ -40,6 +40,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-igem-card-bg: var(--igem-card-bg);
+  --color-success: var(--success);
 }
 
 :root {
@@ -75,9 +76,30 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --success: oklch(57.899% 0.1508 151.466);
+
 
   /* Custom Properties */
   --igem-card-bg: #edf5ff;
+
+  /* Human Practices */
+  --hp-header-gradient-end: oklch(100% 0.00011 271.152 / 0.336);
+  --hp-gradient-start: var(--color-primary);
+  --hp-gradient-mid: oklch(0.362 0.147 271.5);
+  --hp-gradient-end: oklch(56.907% 0.09439 269.66);
+  --hp-container-bg: oklch(97.015% 0.00011 271.152);
+  --hp-container-border-strong: oklch(0.175 0.067 271.5);
+  --hp-container-border: oklch(0.68 0.15 220);
+  --hp-card-gradient-start: oklch(24.853% 0.10013 271.393);
+  --hp-card-gradient-mid: oklch(43.679% 0.11915 275.07);
+  --hp-card-gradient-end: oklch(57.265% 0.13798 268.401);
+  --hp-container-red: oklch(87.382% 0.06771 15.064 / 0.404);
+  --hp-container-green: oklch(95.955% 0.02467 156.962 / 0.89);
+  --hp-red-font: oklch(55.678% 0.21084 25.802);
+  --hp-green-font: oklch(57.899% 0.1508 151.466);
+  --hp-icons-bg: oklch(32.547% 0.09893 271.515);
+  --hp-quote: oklch(90.649% 0.0452 261.895 / 0.493);
+  --hp-card-content-text: oklch(26.033% 0.00003 271.152 / 0.884);
 }
 
 .dark {

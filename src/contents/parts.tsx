@@ -30,7 +30,7 @@ export function Parts() {
       length: 18,
       status: "",
       description:
-        "A polyhistidine-tag is an amino acid motif in proteins that typically consists of at least six histidine (His) residues, often at the N- or C-terminus of the protein...",
+        "A polyhistidine-tag is an amino acid motif in proteins that typically consists of at least six histidine (His) residues, often at the N- or C-terminus of the protein.",
     },
     {
       accession: "BBa_K3196026",
@@ -41,50 +41,59 @@ export function Parts() {
         "AOX1 Terminator. A Terminator used to terminate transcription. The Terminator is derived from the AOX gene of Pichia pastoris.",
     },
     {
-      accession: "– (a registrar)",
-      type: "Codificante SP-A",
+      accession: "BBa_25AZCCPH",
+      type: "SP-A (pulmonary surfactant A protein) coding sequence",
       length: 833,
       status: "",
-      description: "",
+      description: 
+        "SP-A is the most abundant hydrophilic collectin of pulmonary surfactant, encoded by the SFTPA1 and SFTPA2 paralogs at 10q22–q23. Its proximal promoters integrate signals from NKX2-1/TTF-1, FOXA/HNF-3, C/EBP, SP1, and AP-1. Its calcium-dependent CRD domain allows it to recognize carbohydrates from pathogens, promoting their binding to receptors such as SP-R210 and calreticulin/CD91 to activate phagocytosis. By interacting with PAMPs and TLR2/TLR4/CD14, it modulates immune signaling towards anti-inflammatory profiles, decreasing the activation of NF-κB/AP-1, TNF-α, and NADPH oxidase. In type II pneumocytes, it regulates lamellar body dynamics.",
     },
     {
-      accession: "–",
-      type: "Codificante SP-B",
+      accession: "BBa_25V3PXG4",
+      type: "SP-B (pulmonary surfactant B protein) coding sequence",
       length: 1143,
       status: "",
-      description: "",
+      description:
+        "SP-B is a highly hydrophobic protein critical for the biophysical function of pulmonary surfactant, encoded by SFTPB at 2p11.2. Its precursor (~381 aa, ~42 kDa) undergoes sequential proteolytic cleavage and partial glycosylation within lamellar bodies of type II pneumocytes to yield the mature ~79-aa (~8–9 kDa) peptide. Structurally, SP-B is rich in amphipathic α-helices that facilitate insertion into lipid bilayers and the alveolar phospholipid monolayer, promoting lateral diffusion and redistribution of dipalmitoylphosphatidylcholine (DPPC). It interacts cooperatively with SP-C, stabilizing the film under cyclic compression-expansion and modulating viscoelastic properties. At the molecular level, SP-B binds anionic phospholipids and surfactant-associated proteins, forming transient lipid–protein complexes essential for film spreading.",
     },
     {
-      accession: "–",
-      type: "Codificante SP-C",
+      accession: "BBa_259K8CUB",
+      type: "SP-C (pulmonary surfactant C protein) coding sequence",
       length: 602,
       status: "",
-      description: "",
+      description:
+        "SP-C is one of the most hydrophobic peptides in biology, encoded by SFTPC at 8p21. The 197-aa precursor (proSP-C) is proteolytically processed in lamellar bodies to yield a mature ~35-aa (~4 kDa) transmembrane α-helix, which is virtually insoluble in water. Molecularly, the α-helical conformation embeds parallel to the acyl chains of DPPC, enhancing packing and stabilizing the alveolar monolayer against surface tension collapse. SP-C dynamically promotes phospholipid reorganization during respiratory cycles, contributing to film elasticity and rapid spread. SP-C also serves as a molecular model for studying protein misfolding, amyloidogenesis, and membrane–protein interactions.",
     },
   ];
 
   return (
-    <div>
-      <h1 className="font-Poppins mb-10 text-center text-4xl font-bold text-primary">Parts</h1>
-      <div className="w-full overflow-x-auto">
-        <table className="w-full border border-gray-300 text-sm">
-          <thead className="bg-[#dce9fa]">
+    <div className="max-w-6xl mx-auto mt-24">
+      <h1 className="font-Poppins mb-6 text-center text-4xl font-bold text-primary">Basic Parts</h1>
+      
+      <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-md">
+        <table className="w-full text-sm">
+          {/* Encabezado con degradado */}
+          <thead className="bg-gradient-to-r from-primary to-blue-900 text-white">
             <tr>
-              <th className="border border-gray-300 p-2">Accession Number</th>
-              <th className="border border-gray-300 p-2">Part Type</th>
-              <th className="border border-gray-300 p-2">Length</th>
-              <th className="border border-gray-300 p-2">Status</th>
-              <th className="border border-gray-300 p-2">Description</th>
+              <th className="p-3 text-center font-semibold">Accession Number</th>
+              <th className="p-3 text-center font-semibold">Part Type</th>
+              <th className="p-3 text-center font-semibold">Length</th>
+              <th className="p-3 w-20 text-center font-semibold">Status</th>
+              <th className="p-3 text-center font-semibold">Description</th>
             </tr>
           </thead>
+
+          {/* Cuerpo de la tabla */}
           <tbody>
             {parts.map((part, index) => (
-              <tr key={index} className={index % 2 === 0 ? "bg-white" : "bg-gray-50"}>
-                <td className="border border-gray-300 p-2">{part.accession}</td>
-                <td className="border border-gray-300 p-2">{part.type}</td>
-                <td className="border border-gray-300 p-2">{part.length}</td>
-                <td className="border border-gray-300 p-2">{part.status}</td>
-                <td className="border border-gray-300 p-2">{part.description}</td>
+              <tr key={index} className="border-t transition-colors hover:bg-blue-50">
+                <td className="p-3 text-center font-semibold text-gray-800">{part.accession}</td>
+                <td className="p-3 text-center text-gray-600">{part.type}</td>
+                <td className="p-3 text-center">{part.length}</td>
+                <td className="p-3 text-center text-gray-500 italic">{part.status}</td>
+                <td className="p-3 text-justify leading-relaxed text-gray-700">
+                  {part.description}
+                </td>
               </tr>
             ))}
           </tbody>
