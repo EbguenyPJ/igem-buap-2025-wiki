@@ -13,7 +13,7 @@ const MenuItem = ({ content }: { content: string }) => {
   return (
     <a
       href={`#${content.toLowerCase()}`}
-      className="block cursor-pointer p-2 rounded font-Poppins font-bold text-left text-black"
+      className="font-Poppins block cursor-pointer rounded p-2 text-left font-bold text-black"
     >
       {content}
     </a>
