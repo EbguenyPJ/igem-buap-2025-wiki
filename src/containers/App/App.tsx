@@ -10,29 +10,25 @@ import { PatternBackground } from "@/components/visuals/PatternBackground";
 const App = () => {
   const pathMapping = getPathMapping();
   const currentPath =
-    location.pathname
-      .split(`${stringToSlug(import.meta.env.VITE_TEAM_NAME)}`)
-      .pop() || "/";
+    location.pathname.split(`${stringToSlug(import.meta.env.VITE_TEAM_NAME)}`).pop() || "/";
 
   // Set Page Title
-  const title =
-    currentPath in pathMapping ? pathMapping[currentPath].title : "Not Found";
+  const title = currentPath in pathMapping ? pathMapping[currentPath].title : "Not Found";
 
   useEffect(() => {
     document.title = `${title || ""} | ${import.meta.env.VITE_TEAM_NAME} - iGEM ${import.meta.env.VITE_TEAM_YEAR}`;
   }, [title]);
 
   return (
-    <div className="relative flex flex-col items-center w-full">
+    <div className="relative flex w-full flex-col items-center">
       <PatternBackground className="opacity-20" />
       {/* Navigation */}
       <Navbar />
 
       {/* Content */}
-      <div className="w-full mt-12 sm:mt-16">
+      <div className="mt-12 w-full sm:mt-16">
         <Routes>
-        {Object.entries(pathMapping).map(
-          ([path, { component: Component }]) => (
+          {Object.entries(pathMapping).map(([path, { component: Component }]) => (
             <Route
               key={path}
               path={path}
@@ -44,17 +40,16 @@ const App = () => {
                 </>
               }
             />
-          )
-        )}
-        <Route
-          path="*"
-          element={
-            <>
-              <Header title="Not Found" />
-              <NotFound />
-            </>
-          }
-        />
+          ))}
+          <Route
+            path="*"
+            element={
+              <>
+                <Header title="Not Found" />
+                <NotFound />
+              </>
+            }
+          />
         </Routes>
       </div>
 

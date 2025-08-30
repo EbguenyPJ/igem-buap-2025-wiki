@@ -1,5 +1,5 @@
 import { Collaborator } from "@/types/collaborator";
-import MGPhoto from "@/assets/images/photos/MG_collaborators.jpg"
+import MGPhoto from "@/assets/images/photos/MG_collaborators.jpg";
 
 export const collaborators: Collaborator[] = [
   {
