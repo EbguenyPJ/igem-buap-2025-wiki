@@ -1,9 +1,11 @@
 import { Collaborator } from "@/types/collaborator";
 import MGPhoto from "@/assets/images/photos/MG_collaborators.jpg";
+import EAPhoto from "@/assets/images/photos/EA_collaborator.jpg"
+import AVPhoto from "@/assets/images/photos/AV_collaborator.jpg"
 
 export const collaborators: Collaborator[] = [
   {
-    avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+    avatar: EAPhoto,
     component: "Dry Lab",
     fullName: "Emmanuel Alejandro Ayala Miranda",
     degree: "Lic. en Fisica",
@@ -12,7 +14,7 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "Toluca, Edo. Mexico",
     profileDescription:
-      "Soy estudiante de la licenciatura en Fisica con interés en la divulgación científica y la investigacion biologica asi como su relacion con la fisica. A lo largo de mi formacion he tenido la oportunidad de desarrollar varios proyectos en el area de la fisica teorica y aplicada. Mi perfil académico se ha desarrollado en tres principales áreas de investigación: modelado matemático de sistemas físicos, física atómica y sus interacciones bajo condiciones extremas, y divulgación científica, con énfasis en la creación de contenidos accesibles que conecten la ciencia con la sociedad y como medio para comunicar el valor de la investigación fundamental y su impacto interdisciplinario. Cuento con experiencia en el desarrollo de modelos computacionales y el uso de herramientas de programación para simular procesos físicos, lo que me ha permitido abordar problemas desde una perspectiva cuantitativa y predictiva.",
+      "I'm a physics student with interest in scientific dissemination and the relation between physics and biological research. Through my education, I'd had the opportunity to develop projects in the applied and theoretical physics area. My academic profile has developed in 3 main research areas: mathematical modeling of physical systems, atomic physics and its interaction under extreme conditions, and scientific dissemination, with emphasis in the creation of accessible content that connect science with society and as media that communicates the value of research and its interdisciplinary impact. I have experience in the development of computational modelling and the use of programming tools to simulate physical processes, which has taught me to handle problems from a cuantitative and predictive perspective.",
     personalQuote: "Live a life you will remember",
   },
   {
@@ -25,8 +27,8 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "Puebla, Pue.",
     profileDescription:
-      "Soy estudiante de la licenciatura en Biotecnología, interesada en la innovación científica abordada desde una perspectiva multidisciplinaria. Durante mi trayectoria académica y personal, he desarrollado un profundo interés por la divulgación científica y la ciencia de vanguardia; lo que me ha llevado a participar en proyectos de investigación y concursos de biología. Complementando mi formación, he realizado distintos cursos para usar herramientas tecnológicas de investigación, interpretación estadística y modelado matemático. Así mismo, aspiro a contribuir significativamente en proyectos de investigación que generen un impacto social positivo, lo cual he reforzado en experiencias de voluntariado. Actualmente, mis tres áreas de investigación de mayor interés son: terapias regenerativas, el desarrollo de anticuerpos monoclonales de nueva generación, y el análisis de ciencias ómicas junto con el uso de Inteligencia Artificial y Machine Learning para predicciones clínicas.",
-    personalQuote: "Solo necesitas una voluntad fuerte y un propósito claro.– Kureo Mado",
+      "I'm a biotechnology student interest in scientific innovation addressed from a multidisciplinary perspective. During my academic and personal journey, I've developed a profound interest for cutting-edge science and its dissemination; which has taken me to participate in research projects and biology competitions. Complementing my education, I've taken many courses about technology investigation tools, statistitcal interpretation and math modelling. As so, I aspire to contribute significatively in research projects that generate a positive social impact, which I've strengthen in volunteering experiences. Currently my 3 main areas of interest are: regenerative therapy, development of monoclonnal antibodies and the analysis of omic sciences and the use of AI and machine learning for clinical predictions.",
+    personalQuote: "You only need a strong will and a clear purpose – Kureo Mado",
   },
   {
     avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -39,8 +41,8 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "Puebla, puebla.",
     profileDescription:
-      "Soy Mariana Ramos, estudiante de noveno semestre de la carrera de Biomedicina. Estoy especialmente interesada en las áreas de biología molecular y neurociencias, campos que me apasionan profundamente por su capacidad de explicar los mecanismos fundamentales de la vida y del funcionamiento del sistema nervioso. Mi experiencia académica abarca estancias de investigación enfocadas en biología molecular y neurofisiología, donde he podido desarrollar habilidades teóricas y las he complementado con prácticas en el laboratorio. Además, he enriquecido mi formación con diversos cursos, seminarios y talleres relacionados con estas áreas. Me gusta mucho compartir el conocimiento que voy adquiriendo, por lo que he participado como tallerista en eventos de divulgación científica dirigidos a distintos públicos, y he brindado asesorías académicas a estudiantes de nivel preparatoria y universitario. Mis tres principales áreas de interés científico son: la biología molecular, la electrofisiología y la microscopía, ya que considero que juntas permiten un abordaje integral para el estudio de los seres vivos",
-    personalQuote: "",
+      "I'm Mariana Ramos, 5th year biomedical student. I'm interested in molecular biology and neurosciences, areas in which I have a profound passion because of its capability to explain life's fundamental mechanisms and the function of the nervous system. My academic experience research stays focused in molecular biology and neurophysiology, where I've developed theorical abilities and have complemented them with laboratory practices. Also, I've enriched my formation with diverse courses, seminaries and workshops related to the previous mentioned areas. I like to share the knowledge I've been gaining, which is why I've participated as a workshop leader in scientific dissemination events aimed at different audiences, and I've provided academic consultancies to students on a high school and college level. My 3 main areas of interests are: microscopy, molecular biology and electrophysiology, because I consider that together they allow a comprehensive approach for the study of living beings.",
+    personalQuote: "It does not do to dwell on dreams and forget to live",
   },
   {
     avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -53,11 +55,11 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "Papantla, Veracruz",
     profileDescription:
-      'Estudiante de octavo semestre en la carrera de biotecnología, formandome actualmente con especialidad en biotecnología médica, llevo un año como voluntaria y realizando mi servicio social en el Centro de Detección Biomolecular, incorporado a la BUAP, adscrita como miembro activo en el laboratorio de patogenicidad, por lo que he adquirido distintas habilidades en creación de medios de cultivo, ensayo de biopelículas; así como también, manipulación, sembrado y aislamiento de cepas patógenas, especialmente E. Coli, Enterobacter y Klebsiella Pneumonae, además de adquirir conocimientos en técnicas de biología molecular tales como Reacción en Cadena de la Polimerasa (PCR), Ensayo de Inmunoadsorción Ligado a Enzima (ELISA) y Western Blot. En adición he trabajado en el proyecto "Estudio del Efecto de hormonas y neurotransmisores sobre la virulencia de bacterias patógenas y oportunistas" y "Potencial antimicrobiano en diversos extractos de plantas medicinales endémicas de México" en el mismo centro de investigación. Entre mis intereses personales se encuentra la investigación relacionada a la salud reproductiva, neuroendocrinología y manipulación embrionaria; por lo que actualmente me encuentro participando en proyectos en colaboración con el Instituto de Neuroetología en la unidad foránea por parte de la Universidad Nacional Autónoma de México con sede en la Universidad Veracruzana, campus Xalapa.',
-    personalQuote: "Autenticidad y escencia en todo lo que hagas",
+      '4th year biotechnology student, currently in the formation of medical biotechnology specialty, I have been a volunteer for a year and performing my social service at the Biomolecular Detection Center, assigned as an active member in the pathogenicity laboratory, in which I have acquired various abilities in the creation of culture media and biofilm assays; also manipulation and isolation of pathogenic strains, specially E. coli, Enterobacter and Klebsiella pneumonae, I have also learned molecular biology techniques such as PCR, ELISA and Western Blot. In addition, I have worked on two projects, entitled "Study of the effect of hormones and neurotransmitters over the virulence of pathogenic and opportunistic bacteria" and "Antimicrobial potential in various medicinal endemic plant extracts of Mexico" in the same investigation center. Among my personal interests are research related to reproductive health, neuroendocrinology and embrionary manipulation; which is why I am currently participating in projects in collaboration with the Institute of Neuroetology in the foreign unit by the Autonomous University of Mexico with headquarters in the Veracruz University, campus Xalapa',
+    personalQuote: "Authenticity and essence in everything you do",
   },
   {
-    avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+    avatar: AVPhoto,
     component: "Wet lab",
     fullName: "Alejandro Vargas Campos",
     degree: "Lic. en Biomedicina",
@@ -79,9 +81,9 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "Zacatlán, Puebla.",
     profileDescription:
-      "Soy estudiante de la Licenciatura en Medicina en la Benemérita Universidad Autónoma de Puebla (BUAP), guiada por la convicción de que la medicina es un lenguaje donde la ciencia, la empatía y el amor se entrelazan para transformar vidas. Mi pasión habita en la oncología, la ginecología y la biología sintética, disciplinas que me inspiran por su capacidad de sanar cuerpos, acompañar procesos y sembrar esperanza. Actualmente formo parte de la primera mesa directiva de ACOG BUAP, en el Comité de Proyectos, donde colaboro en iniciativas que buscan impactar positivamente a la comunidad, construyendo puentes entre el conocimiento y quienes más lo necesitan. Creo profundamente en el poder de la divulgación científica como un acto de amor y responsabilidad. Me motiva crear y compartir carteles, espacios donde las palabras y la ciencia se encuentran para ser accesibles, comprensibles y cercanas a todos. Mi caminar en la medicina se sostiene en la certeza de que el conocimiento pierde sentido si no se comparte, y que sanar no es solo curar, sino también acompañar, educar y abrazar desde el saber.",
+      "I'm a medical student at the Autonomous University of Puebla, guided by the conviction that medicine is the language where science, empathy and love are intertwined to formed lives. My passion habits in oncology, gynecology and synthetic biology, disciplines that inspire me for their capabilities of healing bodies, accompany processes and seed hope. I'm currently part of the first chair of the American College of Obstetricians and Gynecologists (ACOG) of my university, in the proyect committee, where I collaborate in initiatives that aim to impact positively on the community, building bridges between knowledge and those who need it. I firmly believe in the power of scientific dissemination as an act of love and responsability. It motivates me to create and share posters, spaces where words and science are found to be accesible, comprehensible and close to all. My path in medicine is sustained with the certainty that knowledge looses sense if it's not shared, and that healing is not only curing, but also accompanying, educating and hugging from the knowledge.",
     personalQuote:
-      "Elijo la medicina que escucha, la ciencia que abraza y el conocimiento que se comparte",
+      "I choose medicine that listens, science that embraces, and knowledge that is shared",
   },
   {
     avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -93,7 +95,7 @@ export const collaborators: Collaborator[] = [
     role: "Student",
     origin: "San Pedro Cholula, Puebla",
     profileDescription:
-      "Soy estudiante de octavo semestre de la Licenciatura en Biotecnología en la Benemérita Universidad Autónoma de Puebla. Mis intereses están dirigidos hacia la resolución de problemáticas ambientales y de salud humana, así como el papel de difusión de la ciencia a la sociedad. Durante mi trayectoria académica realicé un proyecto de educación ambiental dirigido a niñas y niños del lugar donde vivo con talleres y actividades para fomentar una cultura ambiental divertida y motivadora; asimismo, formé parte del capítulo Universitario COPARMEX BUAP para impulsar el emprendimiento en la Facultad de Ciencias Biológicas de BUAP. Actualmente soy participe de un proyecto que busca potenciar la producción del agave mezcalero de Puebla a través de la caracterización de microorganismos nativos, y también en el estudio del girasol como retenedor de metales pesados de suelos y aguas residuales. Creo completamente que la ciencia tiene mucho que aportar en la sociedad, pero también mucho que aprender para poder encontrar una solución verdadera y real ante las situaciones que se tienen",
-    personalQuote: "Solo fluye que te sorprenderá dónde llegas y quién encuentras",
+      "m a 4th year biotechnology student at the Autonomous University of Puebla. My interests are directed to the resolution of environmental and health problems, and the role of science dissemination to society. During my academic journey I did an environmental education project aimed to children in the community where I live, where it included workshops and activities to develop fun environmental culture, I was part of the Employers' Confederation of the Mexican Republic (CORPAMEX) student chapter to boost small businesses at the biological sciences faculty of my university. As of now I'm participating in a project that aims to boost the production of mezcal agave in Puebla through the characterization of native microorganisms, and I also study the sunflower as a ground and residual waters heavy metal retainer. I firmly believe that science has so much to offer society, but there's also much to learn to find a real solution to daily challenges.",
+    personalQuote: "Just flow — you’ll be surprised where you end up and who you meet",
   },
 ];
