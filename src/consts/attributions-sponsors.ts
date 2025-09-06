@@ -46,7 +46,7 @@ export const sponsors: Sponsor[] = [
   {
     name: "Academy",
     description:
-      "Institución enfocada en la enseñanza de idiomas, entre elloz dl francés, brindando cursos personalizados, clases en línea y preparación cultural para estudiantes interesados en aprender desde una perspectiva práctica y moderna.",
+      "Institución enfocada en la enseñanza de idiomas, entre ellos el francés, brindando cursos personalizados, clases en línea y preparación cultural para estudiantes interesados en aprender desde una perspectiva práctica y moderna.",
     logo: "https://res.cloudinary.com/dgmsevscb/image/upload/v1753853110/HANAMI_g0ejxm.png",
     url: "https://www.academy.com.mx/",
   },
