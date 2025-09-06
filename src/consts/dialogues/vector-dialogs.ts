@@ -111,7 +111,7 @@ export const vectorDialogues: DialogVector[] = [
   {
     id: 9,
     title: "",
-    subtitle: "5. Optimización del Uso de Codones",
+    subtitle: "5. Final Sequence Validation",
     text1: "Double-check the integrity of the entire reading frame in ApE. \nConfirm that the final sequence: \n1) is optimized for Pichia pastoris, 2) contains the selected restriction sites, 3) does not contain unwanted internal stop codons, and is ready for synthesis or cloning.",
     avatarSrc: tochtliHappy,
     avatarAltText: "Tochtli",
