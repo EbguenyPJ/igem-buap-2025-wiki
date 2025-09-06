@@ -17,6 +17,7 @@ type Step = {
 };
 
 type Recipe = {
+  section?: string;
   title: string;
   ingredients?: string[];
   steps: Step[];
@@ -51,7 +52,9 @@ export function Experiments() {
             overall expression.
           </p>
           <div className="mt-5">
-            <b><em>Advantages:</em></b>
+            <b>
+              <em>Advantages:</em>
+            </b>
             <ul className="ml-6 list-disc">
               <li>Rapid growth in methanol (doubling time ~46 h).</li>
               <li>High productivity in some heterologous systems.</li>
@@ -69,7 +72,9 @@ export function Experiments() {
             mutation).
           </p>
           <div className="mt-5">
-            <b><em>Phenotypic phenomena:</em></b>
+            <b>
+              <em>Phenotypic phenomena:</em>
+            </b>
             <ul className="ml-6 list-disc">
               <li>
                 Slow growth in methanol (doubling time ~18 h) → greater expression control, lower
@@ -92,6 +97,7 @@ export function Experiments() {
   // COOK BOOK
   const recipes: Recipe[] = [
     {
+      section: "Basic Agar",
       title: "YPD agar (yeast extract - peptone - dextrose) (1 liter)",
       ingredients: ["1% yeast extract – 10g", "2% peptone – 20g", "2% dextrose (glucose) – 20g"],
       steps: [
@@ -168,9 +174,9 @@ export function Experiments() {
         "0.004% histidine",
       ],
       steps: [
-        { text: "Dissolve 186 g of sorbitol in 700 mL of water and continue with step 2."},
+        { text: "Dissolve 186 g of sorbitol in 700 mL of water and continue with step 2." },
         { text: "Autoclave for 20 minutes on a liquid cycle." },
-        { text: "Cool and maintain the liquid medium in a 45°C water bath."},
+        { text: "Cool and maintain the liquid medium in a 45°C water bath." },
         {
           text: "Prepare, also at 45°C, a mixture of the following stock solutions:",
           substeps: [
@@ -229,24 +235,24 @@ export function Experiments() {
     {
       title: "RD and RDH Top Agar",
       steps: [
-        { text: "Dissolve 186 g of sorbitol in 700 mL of water and add 10 g of agar or agarose."},
-        { text: "Autoclave for 20 minutes on a liquid cycle."},
+        { text: "Dissolve 186 g of sorbitol in 700 mL of water and add 10 g of agar or agarose." },
+        { text: "Autoclave for 20 minutes on a liquid cycle." },
         {
           text: "Place the autoclaved solution in a 60°C water bath before adding the prewarmed stock solution mixture.",
           note: {
             text: "This prevents the medium from thickening too much to mix the reagents.",
-            type: "info"
+            type: "info",
           },
         },
         {
           text: "Prepare the prewarmed (45°C) mixture indicated in Step 4 of the RD and RDH liquid medium (see previous page) and add it to the sorbitol/agar solution.",
           note: {
             text: "If His⁺ transformants are selected, do not add histidine.",
-            type: "warning"
+            type: "warning",
           },
         },
-        { text: "After adding the solutions from Step 4, maintain the mixture at 45°C."},
-        { text: "During transformation, use this molten solution at 45°C."},
+        { text: "After adding the solutions from Step 4, maintain the mixture at 45°C." },
+        { text: "During transformation, use this molten solution at 45°C." },
         {
           text: "Store top agar at 4°C.",
           note: {
@@ -265,7 +271,7 @@ export function Experiments() {
         "1% glycerol (BMG) or 0.5% methanol (BMM)",
       ],
       steps: [
-        { text: "Autoclave 700 mL of water for 20 min (liquid cycle)."},
+        { text: "Autoclave 700 mL of water for 20 min (liquid cycle)." },
         {
           text: "Cool to room temperature, then add and mix:",
           substeps: [
@@ -279,7 +285,7 @@ export function Experiments() {
           text: "Store at 4°C.",
           note: {
             text: "Shelf life: approximately 2 months.",
-            type: "info"
+            type: "info",
           },
         },
       ],
@@ -295,8 +301,8 @@ export function Experiments() {
         "1% glycerol (BMGY) or 0.5% methanol (BMMY)",
       ],
       steps: [
-        { text: "Dissolve 10 g of yeast extract and 20 g of peptone in 700 mL of water."},
-        { text: "Autoclave for 20 min (liquid cycle)."},
+        { text: "Dissolve 10 g of yeast extract and 20 g of peptone in 700 mL of water." },
+        { text: "Autoclave for 20 min (liquid cycle)." },
         {
           text: "Cool to room temperature, then add:",
           substeps: [
@@ -319,14 +325,14 @@ export function Experiments() {
       title: "Minimal Medium with Dextrose / + Histidine (1 liter)",
       ingredients: ["1.34% YNB", "4 × 10⁻⁵% Biotin", "2% Dextrose"],
       steps: [
-        { text: "Autoclave 800 mL of water for 20 min (liquid cycle)."},
+        { text: "Autoclave 800 mL of water for 20 min (liquid cycle)." },
         {
           text: "Cool to ~60°C and add:",
           substeps: ["100 mL of 10X YNB", "2 mL of 500X Biotin", "100 mL of 10X Dextrose"],
         },
-        { text: "For MDH, add 10 mL of 100X Histidine."},
-        { text: "For plates, add 15 g of agar in step 1 and follow the rest of the procedure."},
-        { text: "Pour immediately if using plates."},
+        { text: "For MDH, add 10 mL of 100X Histidine." },
+        { text: "For plates, add 15 g of agar in step 1 and follow the rest of the procedure." },
+        { text: "Pour immediately if using plates." },
         {
           text: "Shelf life:",
           note: {
@@ -340,14 +346,14 @@ export function Experiments() {
       title: "Minimal Medium with Methanol / + Histidine (1 liter)",
       ingredients: ["1.34% YNB", "4 × 10⁻⁵% Biotin", "0.5% Methanol"],
       steps: [
-        { text: "Autoclave 800 mL of water for 20 min (liquid cycle)."},
+        { text: "Autoclave 800 mL of water for 20 min (liquid cycle)." },
         {
           text: "Cool to ~60°C and add:",
           substeps: ["100 mL of 10X YNB", "2 mL of 500X Biotin", "100 mL of 10X Methanol"],
         },
-        { text: "For MMH, add 10 mL of 100X Histidine."},
-        { text: "For plates, add 15 g of agar in step 1 and continue."},
-        { text: "Pour immediately if using plates."},
+        { text: "For MMH, add 10 mL of 100X Histidine." },
+        { text: "For plates, add 15 g of agar in step 1 and continue." },
+        { text: "Pour immediately if using plates." },
         {
           text: "Shelf life:",
           note: {
@@ -366,69 +372,68 @@ export function Experiments() {
         "5% glycerol",
       ],
       steps: [
-        { text: "Separately prepare the stock solution of protease inhibitors according to the manufacturer's instructions and store it appropriately."},
+        {
+          text: "Separately prepare the stock solution of protease inhibitors according to the manufacturer's instructions and store it appropriately.",
+        },
         {
           text: "For 1 liter, dissolve in 900 mL of deionized water:",
           substeps: ["6 g of monobasic sodium phosphate", "372 mg of EDTA", "50 mL of glycerol"],
         },
-        { text: "Adjust pH with NaOH to 7.4 and make up to 1 liter."},
-        { 
+        { text: "Adjust pH with NaOH to 7.4 and make up to 1 liter." },
+        {
           text: "Store at 4°C.",
           note: {
             text: "Add the protease inhibitors just before use.",
             type: "warning",
-          }
+          },
         },
       ],
     },
-  //////////
+    //////////
     {
+      section: "Competent Cells",
       title: "Solution I (WASH)",
       aditional: {
         text: "Used to wash cells after culture.",
         type: "info",
       },
-      ingredients: [
-        "10 mM Tris-HCl (pH 8.0)",
-        "1 mM EDTA",
-        "Sterile distilled water",
-      ],
+      ingredients: ["10 mM Tris-HCl (pH 8.0)", "1 mM EDTA", "Sterile distilled water"],
       steps: [
-        { text: "Tris base: 0.121 g (for 10 mM)"},
-        { text:"Disodium EDTA (Na₂EDTA·2H₂O): 0.037 g (for 1 mM)"},
-        { text: "Adjust pH to 8.0 with HCl"},
-        { text: "Adjust volume to 100 mL with distilled water"},
-        { text: "Sterilize by filtration (0.22 µm) or autoclave"},
-        { text: "Store at 4°C"},
-      ]
+        { text: "Tris base: 0.121 g (for 10 mM)" },
+        { text: "Disodium EDTA (Na₂EDTA·2H₂O): 0.037 g (for 1 mM)" },
+        { text: "Adjust pH to 8.0 with HCl" },
+        { text: "Adjust volume to 100 mL with distilled water" },
+        { text: "Sterilize by filtration (0.22 µm) or autoclave" },
+        { text: "Store at 4°C" },
+      ],
     },
     {
       title: "Solution III (Final Resuspension)",
       aditional: {
         text: "Use just before plating the transformed cells.",
-        type: "info"
+        type: "info",
       },
-      ingredients: [
-        "10 mM Tris-HCl (pH 7.5)",
-        "1 mM EDTA",
-        "Sterile distilled water",
-      ],
+      ingredients: ["10 mM Tris-HCl (pH 7.5)", "1 mM EDTA", "Sterile distilled water"],
       steps: [
-        { text: "Tris base: 0.121 g (for 10 mM)"},
-        { text: "EDTA: 0.037 g (for 1 mM)"},
-        { text: "Adjust pH to 7.5 with HCl"},
-        { text: "Make up to 100 mL with distilled water"},
-        { text: "Sterilize (filtration or autoclave)"},
-        { text: "Store at 4°C"},
+        { text: "Tris base: 0.121 g (for 10 mM)" },
+        { text: "EDTA: 0.037 g (for 1 mM)" },
+        { text: "Adjust pH to 7.5 with HCl" },
+        { text: "Make up to 100 mL with distilled water" },
+        { text: "Sterilize (filtration or autoclave)" },
+        { text: "Store at 4°C" },
       ],
     },
     {
       title: "LiCl Solution (Competition Preparation)",
       steps: [
-        { text: "1 M LiCl in distilled and deionized water. Sterilize by filtration. Dilute as needed with sterile water."},
-        { text: "50% PEG-3350 (polyethylene glycol) in distilled and deionized water. Sterilize by filtration. Store in a tightly capped bottle."},
-        { text: "Denatured and fragmented salmon sperm DNA at 2 mg/mL in TE Buffer, pH 8.0."},
-        { 
+        {
+          text: "1 M LiCl in distilled and deionized water. Sterilize by filtration. Dilute as needed with sterile water.",
+        },
+        {
+          text: "50% PEG-3350 (polyethylene glycol) in distilled and deionized water. Sterilize by filtration. Store in a tightly capped bottle.",
+        },
+        { text: "Denatured and fragmented salmon sperm DNA at 2 mg/mL in TE Buffer, pH 8.0." },
+        {
           text: "(10 mM Tris-HCl, pH 8.0, 1.0 mM EDTA). Store at –20°C.",
           note: {
             text: "For 100 ml - 1 M LiCl (M3 protocol of Kumar et al., 2020).",
@@ -442,11 +447,12 @@ export function Experiments() {
           items: [
             "100 mM LiCl → for mild treatments (Invitrogen)",
             "1 M LiCl → for optimized treatment (M3)",
-          ]
-        }
+          ],
+        },
       ],
     },
     {
+      section: "Preparation of Terrific Broth (E. coli culture medium)",
       title: "Formula per liter:",
       ingredients: [
         "Tryptone: 12g",
@@ -456,14 +462,16 @@ export function Experiments() {
         "Dicalcium phosphate (K₂HPO₄): ~12.54g",
       ],
       steps: [
-        { text: "Dissolve the dry ingredients (except the glycerol) in ~900mL of distilled water."},
-        { text: "Add the 4mL of glycerol."},
-        { text: "Make up with distilled water to a total volume of 1L."},
-        { text: "Sterilize by autoclaving at 121°C for 15 minutes."},
-        { text: "The expected final pH is around from 7.2±0.2 at 25°C."},
-      ]
-    },    
-  //////////  
+        {
+          text: "Dissolve the dry ingredients (except the glycerol) in ~900mL of distilled water.",
+        },
+        { text: "Add the 4mL of glycerol." },
+        { text: "Make up with distilled water to a total volume of 1L." },
+        { text: "Sterilize by autoclaving at 121°C for 15 minutes." },
+        { text: "The expected final pH is around from 7.2±0.2 at 25°C." },
+      ],
+    },
+    //////////
   ];
 
   // Helpers
@@ -492,7 +500,7 @@ export function Experiments() {
     };
   };
 
-    const getAditionalStyle = (type: "warning" | "info") => {
+  const getAditionalStyle = (type: "warning" | "info") => {
     if (type === "warning") {
       return {
         icon: <AlertTriangle className="h-5 w-5 text-yellow-500" />,
@@ -566,106 +574,98 @@ export function Experiments() {
             <em>PICHIA PASTORIS</em> COOK BOOK
           </h2>
         </section>
-        <div>
-          <h3 className="mb-4 text-2xl font-semibold text-primary">Basic Agar</h3>
-        </div>
+
         {recipes.map((recipe, rIndex) => (
-          <div key={rIndex} className="mb-8">
-            <div className="transform rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-all hover:scale-[1.01] hover:shadow-lg">
-              <p className="mb-3 text-lg font-semibold text-gray-800">{recipe.title}</p>
-              
-              {/* Aditional notes */}
-              {recipe.aditional && (
-                <div
-                  className={`mb-4 flex items-start gap-2 rounded-md border-l-4 p-3 ${
-                    getAditionalStyle(recipe.aditional.type).bg
-                  } ${getAditionalStyle(recipe.aditional.type).border}`}
-                >
-                  {getAditionalStyle(recipe.aditional.type).icon}
-                  <span className={`text-sm ${getAditionalStyle(recipe.aditional.type).text}`}>
-                    {recipe.aditional.text}
-                  </span>
-                </div>
-              )}
+          <>
+            <h3 className="mb-4 text-2xl font-semibold text-primary">{recipe.section}</h3>
+            <div key={rIndex} className="mb-8">
+              <div className="transform rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-all hover:scale-[1.01] hover:shadow-lg">
+                <p className="mb-3 text-lg font-semibold text-gray-800">{recipe.title}</p>
 
-              {/* Ingredientes */}
-              {recipe.ingredients && recipe.ingredients.length > 0 && (
-                <ul className="mb-6 list-inside list-disc space-y-1 text-gray-700">
-                  {recipe.ingredients.map((ing, i) => (
-                    <li key={i}>{ing}</li>
-                  ))}
-                </ul>
-              )}
-
-              {/* Extra info*/}
-              {recipe.extraContent && recipe.extraContent.length > 0 && (
-                <div className="mb-6 space-y-4">
-                  {recipe.extraContent.map((block, bIndex) => (
-                    <div key={bIndex}>
-                      {block.title && (
-                        <p className="mb-2 text-lg font-semibold text-gray-800">
-                          {block.title}
-                        </p>
-                      )}
-                      <ul className="list-inside list-disc space-y-1 text-gray-700">
-                        {block.items.map((item, i) => (
-                          <li key={i}>{item}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              )}
-
-              {/* Preparación */}
-              <p className="mb-4 text-lg font-semibold text-gray-800">Preparation</p>
-
-              <div className="space-y-4">
-                {recipe.steps.map((step, sIndex) => (
-                  <div key={sIndex} className="flex flex-col gap-2">
-                    {/* Paso numerado */}
-                    <div className="flex items-start gap-3">
-                      <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/85 font-bold text-white">
-                        {sIndex + 1}
-                      </div>
-                      <p className="text-gray-700">{step.text}</p>
-                    </div>
-                    {step.substeps && (
-                      <ul className="mt-0 ml-15 list-[lower-alpha]">
-                        {step.substeps.map((sub, j) => (
-                          <li key={j} className="text-gray-600">
-                            {sub}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-
-                    {/* Nota */}
-                    {step.note && (
-                      <div
-                        className={`ml-10 flex items-start gap-2 rounded-md border-l-4 p-3 ${
-                          getNoteStyle(step.note.type).bg
-                        } ${getNoteStyle(step.note.type).border}`}
-                      >
-                        {getNoteStyle(step.note.type).icon}
-                        <span className={`text-sm ${getNoteStyle(step.note.type).text}`}>
-                          {step.note.text}
-                        </span>
-                      </div>
-                    )}
+                {/* Aditional notes */}
+                {recipe.aditional && (
+                  <div
+                    className={`mb-4 flex items-start gap-2 rounded-md border-l-4 p-3 ${
+                      getAditionalStyle(recipe.aditional.type).bg
+                    } ${getAditionalStyle(recipe.aditional.type).border}`}
+                  >
+                    {getAditionalStyle(recipe.aditional.type).icon}
+                    <span className={`text-sm ${getAditionalStyle(recipe.aditional.type).text}`}>
+                      {recipe.aditional.text}
+                    </span>
                   </div>
-                ))}
-              </div>
+                )}
 
+                {/* Ingredientes */}
+                {recipe.ingredients && recipe.ingredients.length > 0 && (
+                  <ul className="mb-6 list-inside list-disc space-y-1 text-gray-700">
+                    {recipe.ingredients.map((ing, i) => (
+                      <li key={i}>{ing}</li>
+                    ))}
+                  </ul>
+                )}
+
+                {/* Extra info*/}
+                {recipe.extraContent && recipe.extraContent.length > 0 && (
+                  <div className="mb-6 space-y-4">
+                    {recipe.extraContent.map((block, bIndex) => (
+                      <div key={bIndex}>
+                        {block.title && (
+                          <p className="mb-2 text-lg font-semibold text-gray-800">{block.title}</p>
+                        )}
+                        <ul className="list-inside list-disc space-y-1 text-gray-700">
+                          {block.items.map((item, i) => (
+                            <li key={i}>{item}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {/* Preparación */}
+                <p className="mb-4 text-lg font-semibold text-gray-800">Preparation</p>
+
+                <div className="space-y-4">
+                  {recipe.steps.map((step, sIndex) => (
+                    <div key={sIndex} className="flex flex-col gap-2">
+                      {/* Paso numerado */}
+                      <div className="flex items-start gap-3">
+                        <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/85 font-bold text-white">
+                          {sIndex + 1}
+                        </div>
+                        <p className="text-gray-700">{step.text}</p>
+                      </div>
+                      {step.substeps && (
+                        <ul className="mt-0 ml-15 list-[lower-alpha]">
+                          {step.substeps.map((sub, index) => (
+                            <li key={index} className="text-gray-600">
+                              {sub}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+
+                      {/* Nota */}
+                      {step.note && (
+                        <div
+                          className={`ml-10 flex items-start gap-2 rounded-md border-l-4 p-3 ${
+                            getNoteStyle(step.note.type).bg
+                          } ${getNoteStyle(step.note.type).border}`}
+                        >
+                          {getNoteStyle(step.note.type).icon}
+                          <span className={`text-sm ${getNoteStyle(step.note.type).text}`}>
+                            {step.note.text}
+                          </span>
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
-          </div>
+          </>
         ))}
-        <div>
-          <h3 className="mb-4 text-2xl font-semibold text-primary">Competent Cells</h3>
-        </div>
-        <div>
-          <h3 className="mb-4 text-2xl font-semibold text-primary">Preparation of Terrific Broth (E. coli culture medium)</h3>
-        </div>
       </div>
     </div>
   );
