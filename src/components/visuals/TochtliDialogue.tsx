@@ -54,7 +54,7 @@ export function TochtliDialogue({
     <div
       ref={dialogRef}
       className={cn(
-        "-translate-x-20 gap-8 ease-in-out md:items-center md:gap-14 flex min-h-[calc(100vh-5rem)] w-full flex-col items-center justify-center opacity-0 transition-all duration-700",
+        "flex min-h-[calc(100vh-5rem)] w-full -translate-x-20 flex-col items-center justify-center gap-8 opacity-0 transition-all duration-700 ease-in-out md:items-center md:gap-14",
         {
           "translate-x-0 scale-100 rotate-0 opacity-100": isVisible,
           "translate-x-20 scale-95 rotate-3 opacity-0": !isVisible,
@@ -66,7 +66,7 @@ export function TochtliDialogue({
         // Dual avatar layout
         <div
           className={cn(
-            "gap-6 md:flex-row md:items-center md:justify-center md:gap-10 flex w-full flex-col items-center justify-center",
+            "flex w-full flex-col items-center justify-center gap-6 md:flex-row md:items-center md:justify-center md:gap-10",
             { "md:flex-row-reverse": changeDirection }
           )}
         >
@@ -74,7 +74,7 @@ export function TochtliDialogue({
           <TochtliAvatar
             imageSrc={avatarSrc}
             altText={avatarAltText}
-            className={cn("h-40 max-h-xs md:h-56 lg:h-64", {
+            className={cn("max-h-xs h-40 md:h-56 lg:h-64", {
               "rotate-y-180": changeDirection,
             })}
           />
@@ -82,7 +82,7 @@ export function TochtliDialogue({
 
           <SpeechBubble
             directions={directionsTail}
-            className="max-w-xs text-xs font-medium md:max-w-sm md:text-sm lg:text-base text-center text-pretty"
+            className="max-w-xs text-center text-xs font-medium text-pretty md:max-w-sm md:text-sm lg:text-base"
           >
             {text}
           </SpeechBubble>
@@ -92,7 +92,7 @@ export function TochtliDialogue({
             <TochtliAvatar
               imageSrc={avatar2Src}
               altText={avatar2AltText}
-              className={cn("h-40 max-h-xs md:h-56 lg:h-64", {
+              className={cn("max-h-xs h-40 md:h-56 lg:h-64", {
                 "rotate-y-180": !changeDirection,
               })}
             />
@@ -103,7 +103,7 @@ export function TochtliDialogue({
         // Single avatar: keep old markup and behavior
         <div
           className={cn(
-            "gap-8 md:flex-row md:gap-14 flex w-full flex-col items-center justify-center",
+            "flex w-full flex-col items-center justify-center gap-8 md:flex-row md:gap-14",
             {
               "md:flex-row-reverse": changeDirection,
             }
@@ -111,7 +111,7 @@ export function TochtliDialogue({
         >
           <SpeechBubble
             directions={directionsTail}
-            className="max-w-xs text-xs font-medium md:max-w-sm md:text-sm lg:text-base text-center text-pretty"
+            className="max-w-xs text-center text-xs font-medium text-pretty md:max-w-sm md:text-sm lg:text-base"
           >
             {text}
           </SpeechBubble>
