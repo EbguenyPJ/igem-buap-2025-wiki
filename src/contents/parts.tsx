@@ -67,10 +67,10 @@ export function Parts() {
   ];
 
   return (
-    <div className="max-w-6xl mx-auto mt-24">
+    <div className="max-w-6xl mx-auto mt-24 mb-20">
       <h1 className="font-Poppins mb-6 text-center text-4xl font-bold text-primary">Basic Parts</h1>
       
-      <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-md">
+      <div className="overflow-x-auto rounded-xl border-1 border-gray-200 shadow-md">
         <table className="w-full text-sm">
           {/* Encabezado con degradado */}
           <thead className="bg-gradient-to-r from-primary to-blue-900 text-white">
