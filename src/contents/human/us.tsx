@@ -1,4 +1,4 @@
-import { Heart, Target, Star } from "lucide-react";
+import { Heart, Target, Star, Scale, Leaf, Users, Gift } from "lucide-react";
 import { useEffect } from "react";
 
 const Us = () => {
@@ -29,7 +29,7 @@ const Us = () => {
   }, []);
 
   return (
-    <div className="font-nunito">
+    <div className="font-poppins">
       <header className="w-full">
         <div
           className="w-full"
@@ -50,48 +50,48 @@ const Us = () => {
             <div className="bg-white rounded-2xl p-6 md:p-10 mb-6 md:mb-10 shadow-2xl border border-gray-100">
               <div className="text-center mb-6 md:mb-10">
                 <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-[var(--primary)] rounded-full mb-4 md:mb-6 shadow-lg">
-                  <span className="text-2xl md:text-4xl">⚖️</span>
+                  <Scale className="w-8 h-8 md:w-12 md:h-12 text-white" />
                 </div>
-                <h2 className="text-2xl md:text-4xl font-unbounded font-semibold mb-3 md:mb-4 text-[var(--color-primary)]">Bioethics</h2>
-                <div className="w-24 md:w-32 h-1 bg-[var(--primary)] mx-auto mb-4 md:mb-6 rounded-full"></div>
-                <p className="text-base md:text-xl leading-relaxed font-poppins text-[var(--primary)]/90 max-w-3xl mx-auto">
+                <h2 className="text-2xl md:text-4xl font-unbounded font-semibold mb-3 md:mb-4 text-primary">Bioethics</h2>
+                <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-4 md:mb-6 rounded-full"></div>
+                <p className="text-base md:text-xl leading-relaxed font-poppins text-primary/90 max-w-3xl mx-auto">
                   The three values that define us are: Sustainability, solidarity and service
                 </p>
               </div>
 
               <div className="text-center mb-6 md:mb-8">
-                <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-[var(--color-primary)]">🧬 Work Ethics</h3>
+                <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary">🧬 Work Ethics</h3>
               </div>
 
                              {/* Three Core Values Cards */}
                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8">
                  <div className="group relative">
-                   <div className="absolute inset-0 bg-[var(--primary)] rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
-                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[var(--primary)]">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[var(--primary)] rounded-full mb-4 md:mb-6 mx-auto">
-                       <span className="text-2xl md:text-3xl">🌱</span>
+                   <div className="absolute inset-0 bg-primary rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-primary">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-primary rounded-full mb-4 md:mb-6 mx-auto">
+                       <Leaf className="w-6 h-6 md:w-8 md:h-8 text-white" />
                      </div>
-                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-[var(--primary)] text-center">Sustainability</h3>
+                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-primary text-center">Sustainability</h3>
                    </div>
                  </div>
                  
                  <div className="group relative">
-                   <div className="absolute inset-0 bg-[var(--primary)]/90 rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
-                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[var(--primary)]/90">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[var(--primary)]/90 rounded-full mb-4 md:mb-6 mx-auto">
-                       <span className="text-2xl md:text-3xl">🤝</span>
+                   <div className="absolute inset-0 bg-primary/90 rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-primary/90">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-primary/90 rounded-full mb-4 md:mb-6 mx-auto">
+                       <Users className="w-6 h-6 md:w-8 md:h-8 text-white" />
                      </div>
-                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-[var(--primary)]/90 text-center">Solidarity</h3>
+                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-primary/90 text-center">Solidarity</h3>
                    </div>
                  </div>
                  
                  <div className="group relative">
-                   <div className="absolute inset-0 bg-[var(--primary)]/80 rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
-                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-[var(--primary)]/80">
-                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-[var(--primary)]/80 rounded-full mb-4 md:mb-6 mx-auto">
-                       <span className="text-2xl md:text-3xl">💝</span>
+                   <div className="absolute inset-0 bg-primary/80 rounded-2xl opacity-0 group-hover:opacity-15 transition-opacity duration-300"></div>
+                   <div className="relative bg-gray-50 p-4 md:p-8 rounded-2xl hover:shadow-lg transition-all duration-300 border-l-4 border-primary/80">
+                     <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-primary/80 rounded-full mb-4 md:mb-6 mx-auto">
+                       <Gift className="w-6 h-6 md:w-8 md:h-8 text-white" />
                      </div>
-                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-[var(--primary)]/80 text-center">Service</h3>
+                     <h3 className="text-lg md:text-2xl font-unbounded font-semibold mb-3 md:mb-4 text-primary/80 text-center">Service</h3>
                    </div>
                  </div>
                </div>
@@ -104,17 +104,17 @@ const Us = () => {
                   <Target className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-[var(--primary)] mb-4 md:mb-6 border-b-2 border-[var(--primary)] pb-1">1. Fundamental Principles</h3>
+                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-4 md:mb-6 border-b-2 border-primary pb-1">1. Fundamental Principles</h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
-                      <div className="bg-[var(--background)] p-4 md:p-6 rounded-lg border-l-4 border-[var(--hp-container-border-strong)]">
-                        <h4 className="font-unbounded font-semibold text-[var(--primary)] mb-2 md:mb-3 text-sm md:text-base">Mission</h4>
-                        <p className="text-xs md:text-sm text-[var(--primary)] font-poppins leading-relaxed">
+                      <div className="bg-background p-4 md:p-6 rounded-lg border-l-4 border-primary">
+                        <h4 className="font-unbounded font-semibold text-primary mb-2 md:mb-3 text-sm md:text-base">Mission</h4>
+                        <p className="text-xs md:text-sm text-primary font-poppins leading-relaxed">
                           Synthesize a pulmonary surfactant to minimize monetary cost and make it accessible to the general population, while reducing environmental footprint and positively impacting public health.
                         </p>
                       </div>
-                      <div className="bg-[var(--hp-quote)]/60 p-4 md:p-6 rounded-lg border-l-4 border-[var(--primary)]/70">
-                        <h4 className="font-unbounded font-semibold text-[var(--primary)] mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
-                         <p className="text-xs md:text-sm text-[var(--primary)] font-poppins leading-relaxed">
+                      <div className="bg-primary/10 p-4 md:p-6 rounded-lg border-l-4 border-primary/70">
+                        <h4 className="font-unbounded font-semibold text-primary mb-2 md:mb-3 text-sm md:text-base">Vision</h4>
+                         <p className="text-xs md:text-sm text-primary font-poppins leading-relaxed">
                            Promote the creation of long-term research projects focused on innovation with social and environmental awareness to solve human health problems.
                          </p>
                        </div>
@@ -126,26 +126,26 @@ const Us = () => {
             {/* Applied Ethical Values */}
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
               <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                <div className="bg-[var(--primary)] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <div className="bg-primary text-white rounded-full p-2 mx-4 flex-shrink-0">
                   <Heart className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-[var(--primary)] mb-4 md:mb-6 border-b-2 border-[var(--primary)] pb-1">2. Applied Ethical Values</h3>
+                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-4 md:mb-6 border-b-2 border-primary pb-1">2. Applied Ethical Values</h3>
 
                     <div className="space-y-4 md:space-y-6">
                        {/* Sostenibilidad */}
-                       <div className="border-l-4 border-[var(--primary)] pl-4 md:pl-6">
-                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-[var(--primary)] mb-2 md:mb-3">A. Sustainability</h4>
-                         <ul className="space-y-2 text-[var(--primary)] font-poppins text-sm md:text-base">
+                       <div className="border-l-4 border-primary pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3">A. Sustainability</h4>
+                         <ul className="space-y-2 text-primary font-poppins text-sm md:text-base">
                            <li><strong>Sustainable design:</strong> Development of synthetic products with low-waste life cycles and reduced use of animal-derived resources.</li>
                            <li><strong>Regulatory compliance:</strong> Adherence to national and international environmental regulations.</li>
                          </ul>
                        </div>
 
                        {/* Solidaridad */}
-                       <div className="border-l-4 border-[var(--primary)]/90 pl-4 md:pl-6">
-                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-[var(--primary)] mb-2 md:mb-3">B. Solidarity</h4>
-                         <ul className="space-y-2 text-[var(--primary)]/90 font-poppins text-sm md:text-base">
+                       <div className="border-l-4 border-primary/90 pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3">B. Solidarity</h4>
+                         <ul className="space-y-2 text-primary/90 font-poppins text-sm md:text-base">
                            <li><strong>Scientific collaboration:</strong> Promote access to knowledge and cooperation among institutions, researchers, and communities globally.</li>
                            <li><strong>Internal equality:</strong> Ensure an inclusive, fair, and respectful work environment.</li>
                            <li><strong>Community engagement:</strong> Work with local communities to ensure objectives address plausible and ethical needs.</li>
@@ -155,9 +155,9 @@ const Us = () => {
                        </div>
 
                        {/* Servicio */}
-                       <div className="border-l-4 border-[var(--primary)]/80 pl-4 md:pl-6">
-                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-[var(--primary)] mb-2 md:mb-3">C. Service</h4>
-                         <ul className="space-y-2 text-[var(--primary)]/80 font-poppins text-sm md:text-base">
+                       <div className="border-l-4 border-primary/80 pl-4 md:pl-6">
+                         <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3">C. Service</h4>
+                         <ul className="space-y-2 text-primary/80 font-poppins text-sm md:text-base">
                            <li><strong>Common well-being:</strong> Our project clearly aims to improve health and quality of life.</li>
                            <li><strong>Transparency and accountability:</strong> Ethical and open reporting of activities, processes, and results.</li>
                          </ul>
@@ -170,13 +170,13 @@ const Us = () => {
             {/* Future Perspectives */}
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
               <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
-                <div className="bg-[var(--primary)] text-white rounded-full p-2 mx-4 flex-shrink-0">
+                <div className="bg-primary text-white rounded-full p-2 mx-4 flex-shrink-0">
                   <Star className="w-8 h-8" />
                 </div>
                 <div className="flex-1 text-center md:text-left">
-                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-[var(--color-primary)] mb-4 md:mb-6 border-b-2 border-[var(--primary)] pb-1">Future Perspectives</h3>
+                  <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-4 md:mb-6 border-b-2 border-primary pb-1">Future Perspectives</h3>
 
-                  <div className="space-y-4 md:space-y-6 text-[var(--primary)]/80 font-poppins">
+                  <div className="space-y-4 md:space-y-6 text-primary/80 font-poppins">
                     <p className="leading-relaxed text-sm md:text-base">
                       The use of synthetic pulmonary surfactant represents a significant advance with broad social, ethical, humanitarian, and political implications. Its availability can substantially improve the quality of life for people with conditions that predispose them to pulmonary fibrosis (Chronic Obstructive Pulmonary Disease, COPD) and reduce neonatal mortality from Neonatal Respiratory Distress Syndrome, by reducing pressure on health systems and facilitating patients’ reintegration into daily and work life.
                     </p>
