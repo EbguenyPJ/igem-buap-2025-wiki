@@ -1,26 +1,33 @@
-// src/contents/home.tsx
-
 import { TochtliDialogue } from "@/components/visuals/TochtliDialogue";
 import { WaveDivider } from "@/components/visuals/WaveDivider";
 import { homeDialogues } from "@/consts/dialogues/home-dialogs";
 import SurFactory from '@/assets/images/SurFactory.svg';
 import homeVideo from '@/assets/videos/IGEM_BUAP_HOME.mp4';
 
+import { useState, useEffect } from "react";
+import { AnimatePresence } from "framer-motion";
+import { ScrollTrigger } from "@/components/visuals/ScrollTrigger"; 
+
 export function Home() {
+  const [activeIndex, setActiveIndex] = useState(-1);
+  const [audioUnlocked, setAudioUnlocked] = useState(false);
+
+  useEffect(() => {
+    const unlockAudio = () => {
+      setAudioUnlocked(true);
+      document.removeEventListener("click", unlockAudio);
+    };
+    
+    document.addEventListener("click", unlockAudio);
+
+    return () => {
+      document.removeEventListener("click", unlockAudio);
+    };
+  }, []);
+
   return (
     <>
       <section className="home-banner">
-        
-        {/* Para renderizar un video desde alguna web */}
-        {/* <iframe
-          className="home-banner-video"
-          src="https://www.youtube.com/embed/KJY-Im7Oqjs?autoplay=1&mute=1&loop=1&playlist=KJY-Im7Oqjs&controls=0&showinfo=0"
-          title="YouTube video player"
-          frameBorder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        ></iframe> */}
-
         <video 
           autoPlay 
           loop 
@@ -33,7 +40,6 @@ export function Home() {
         </video>
 
         <div className="absolute top-0 left-0 h-full w-full bg-primary/70" />
-
 
         <div className="animation-container relative z-10">
           <img 
@@ -52,15 +58,28 @@ export function Home() {
         <WaveDivider />
       </section>
 
-      <section className="flex h-full flex-col items-center p-8">
-        <div className="bg-white/90 rounded-lg p-6 m-4 shadow-lg -mt-24 relative z-10">
-          <p className="text-lg text-gray-700 mb-4">
-            Testing if the page renders correctly. If you can see this, the React app is working!
-          </p>
+      <section className="relative w-full">
+        <div className="sticky top-0 flex h-screen items-center justify-center">
+          <AnimatePresence mode="wait">
+            {activeIndex !== -1 && (
+              <TochtliDialogue
+                key={activeIndex}
+                {...homeDialogues[activeIndex]}
+                audioUnlocked={audioUnlocked}
+              />
+            )}
+          </AnimatePresence>
         </div>
-        {homeDialogues.map(dialog => (
-          <TochtliDialogue key={dialog.id} {...dialog} />
-        ))}
+
+        <div className="relative -mt-[100vh]">
+          {homeDialogues.map((_, index) => (
+            <ScrollTrigger
+              key={index}
+              index={index}
+              setActiveIndex={setActiveIndex}
+            />
+          ))}
+        </div>
       </section>
     </>
   );

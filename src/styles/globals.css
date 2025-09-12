@@ -78,6 +78,7 @@
 
   /* Custom Properties */
   --igem-card-bg: #edf5ff;
+  --primary-rgb: 41, 43, 96;
 }
 
 .dark {
@@ -123,10 +124,49 @@
   }
 }
 
+/*
 
+.animated-border-container {
+  padding: 1rem;
+  border-radius: 1.5rem;
+  background: transparent;
+  position: relative;
+  overflow: hidden;
+}
 
+.animated-border-glow {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(100% + 200px);
+  height: calc(100% + 200px);
+  z-index: -2;
+  transform: translate(-50%, -50%);
+  
 
+  background: conic-gradient(
+    from 180deg at 50% 50%,
+    transparent 0%,
+    #4F46E5 30%,
+    transparent 60%
+  );
+  
+  animation: spin-border 2s linear infinite;
+}
 
+@keyframes spin-border {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.animated-border-container > div:first-of-type {
+  border-radius: calc(1.5rem - 2px); 
+  margin: 1px;
+}*/
 
 .home-banner {
   width: 100%;
@@ -153,19 +193,42 @@
 
 
 
-
-
-
-
-
-
-
 .animation-container {
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1.5rem;
+}
+
+
+.interactive-avatar:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.5));
+}
+
+.talavera-texture::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  
+
+  background-image: url('/talavera-background.jpg');
+  background-size: cover;
+  
+  opacity: 0.15;
+  filter: grayscale(100%);
+  background-blend-mode: overlay;
+  
+  border-radius: inherit; 
+  z-index: -1;
+}
+
+.animate-border-pulse {
+  animation: pulse-border-glow 2.5s ease-in-out infinite;
 }
 
 
@@ -191,7 +254,6 @@
   }
 }
 
-
 @keyframes slide-in-from-left {
   0% {
     opacity: 0;
@@ -211,6 +273,18 @@
   100% {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+@keyframes pulse-border-glow {
+  0% {
+    box-shadow: 0 0 0px 0px rgba(var(--primary-rgb), 0);
+  }
+  50% {
+    box-shadow: 0 0 12px 3px rgba(var(--primary-rgb), 0.4);
+  }
+  100% {
+    box-shadow: 0 0 0px 0px rgba(var(--primary-rgb), 0);
   }
 }
 
