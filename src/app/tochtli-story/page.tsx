@@ -54,7 +54,7 @@ export default function TochtliStoryPage() {
       {/* Header */}
       <header className="bg-white/95 backdrop-blur-md border-b border-[#B8C8E8]/20 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <Link href="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
+          <Link to="/" className="flex items-center space-x-3 hover:opacity-80 transition-opacity">
             <ArrowLeft className="w-6 h-6 text-[#292B60]" />
             <span className="text-[#292B60] font-semibold">Volver al inicio</span>
           </Link>
@@ -179,7 +179,7 @@ export default function TochtliStoryPage() {
                     Y así, Tochtli se convirtió en el guardián del aliento del mundo, recordándonos que desde la más
                     pequeña madriguera puede surgir una idea capaz de cambiar vidas.
                   </p>
-                  <Link href="/">
+                  <Link to="/">
                     <Button className="bg-white text-[#292B60] hover:bg-white/90 px-8 py-3 rounded-full">
                       <Home className="w-5 h-5 mr-2" />
                       Volver al inicio

@@ -11,7 +11,7 @@ export function MemberCard({ name, avatarUrl, personalQuote, academicProfile, ..
           <TochtliAvatar
             imageSrc={tochtliWithPichia}
             altText="Tochtli With Pichia"
-            className="absolute bottom-0 left-[-36px] w-20 h-auto object-contain pointer-events-none select-none"
+            className="pointer-events-none absolute bottom-0 left-[-36px] h-auto w-20 object-contain select-none"
           />
           <img
             src={avatarUrl}

@@ -17,7 +17,7 @@ export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) 
                 className="h-full w-full overflow-hidden rounded-md object-cover"
               />
               <TochtliAvatar
-                className="absolute bottom-0 left-[-42px] sm:left-[-42px] md:left-[-42px] w-20 h-auto object-contain transition-transform duration-300 ease-in-out hover:scale-105"
+                className="absolute bottom-0 left-[-42px] h-auto w-20 object-contain transition-transform duration-300 ease-in-out hover:scale-105 sm:left-[-42px] md:left-[-42px]"
                 imageSrc={tochtliIntroducing}
                 altText="Tochtli Introducing"
               />
