@@ -102,7 +102,7 @@ export default function HomePage() {
           >
             <div className="mb-8 flex justify-center">
               <div className="relative">
-                <Image
+                <img
                   src="/igem-buap-logo.png"
                   alt="iGEM BUAP Logo"
                   width={200}
