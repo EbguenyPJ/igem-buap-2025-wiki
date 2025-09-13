@@ -1,5 +1,13 @@
 import { Team } from "@/types/team";
 
+// Dry Lab Photos
+import enyGuzmanPhoto from "@/assets/images/photos/dry-lab/ENYA_GUZMAN.png";
+import jullettHerreraPhoto from "@/assets/images/photos/dry-lab/JULLETT_HERRERA.png";
+import tonantzinMorenoPhoto from "@/assets/images/photos/dry-lab/TONANTZIN_MORENO.png";
+import emmanuelAyalaPhoto from "@/assets/images/photos/dry-lab/EMMANUEL_AYALA.png";
+import mariaJuarezPhoto from "@/assets/images/photos/dry-lab/MARIA_JUAREZ.png";
+import adrianAlvarezPhoto from "@/assets/images/photos/dry-lab/ADRIAN_ALVAREZ.png";
+
 export const TEAMS_MEMBERS: Team[] = [
   {
     name: "Human Practices",
@@ -183,7 +191,7 @@ export const TEAMS_MEMBERS: Team[] = [
     logoUrl: "https://res.cloudinary.com/dgmsevscb/image/upload/v1754524174/dry-lab_urppzd.png",
     members: [
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: enyGuzmanPhoto,
         name: "Enya Paola Guzmán Rosas",
         career: "Lic en Biomedicina",
         linkedinUrl:
@@ -209,7 +217,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Sic Parvis Magna.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: jullettHerreraPhoto,
         name: "Julett Herrera Hernández",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/julett-herrera-hernández-892221328",
@@ -222,7 +230,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "Where the art of medicine is loved, there is also love for humanity. — Hippocrates",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: tonantzinMorenoPhoto,
         name: "Tonantzin Fernanda Moreno Lara",
         career: "Lic en Biomedicina",
         linkedinUrl: "www.linkedin.com/in/tonantzinf-moreno-lara-1473272b3",
@@ -234,7 +242,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Life is a series of decisions.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: emmanuelAyalaPhoto,
         name: "Emmanuel Alejandro Ayala Miranda",
         career: "Lic. en Fisica",
         linkedinUrl: "www.linkedin.com/in/emmanuel-ayala-5145572a0",
@@ -246,7 +254,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Live a life you will remember.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: mariaJuarezPhoto,
         name: "María Guadalupe Juárez Hernández",
         career: "Lic. en Biotecnología",
         linkedinUrl: "www.linkedin.com/in/mar-juárez-hernandez-891943345",
@@ -256,6 +264,18 @@ export const TEAMS_MEMBERS: Team[] = [
         academicProfile:
           "I've completed many courses on technology based research tools, statistical interpretation and mathematical modeling. As such, I aspire to contribute significantly to research projects that generate a positive social impact, a goal I have reinforced through my volunteering experiences.",
         personalQuote: "You only need a strong will and a clear purpose. – Kureo Mado",
+      },
+      {
+        avatarUrl: adrianAlvarezPhoto,
+        name: "Adrián Jesús Álvarez Camacho",
+        career: "Lic. en Medicina",
+        linkedinUrl: "https://www.linkedin.com/in/adrian-jesus-alvarez-camacho-9b99881b8/",
+        email: "adrian.alvarez@alumno.buap.mx",
+        role: "Student",
+        location: "Puebla, Puebla.",
+        academicProfile:
+          "I'm part of the Dry Lab team, working on the wiki and vector design. I'm interested in oncology and emerging therapies.",
+        personalQuote: "Pendient...",
       },
     ],
   },
