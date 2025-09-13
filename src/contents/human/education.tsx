@@ -44,7 +44,32 @@ const Education = () => {
           </div>
         </div>
       </header>
+
       <div className="w-full px-24 py-8 bg-white">
+        <div className="bg-gradient-to-tl from-primary/15 to-white rounded-3xl p-8 border border-primary/30">
+          <div className="text-center mb-8">
+            <h3 className="text-3xl font-unbounded font-semibold mb-4 text-primary">Interview with an expert</h3>
+            <p className="text-lg max-w-3xl mx-auto leading-relaxed">
+              Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla
+            </p>
+          </div>
+          
+          <div className="relative max-w-4xl mx-auto">
+            <div className="aspect-video bg-white rounded-2xl shadow-2xl border border-primary/30 overflow-hidden">
+              <iframe
+                className="w-full h-full rounded-2xl"
+                src="https://www.youtube.com/embed/Ergl_G-sBe0"
+                title="Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla"
+                frameBorder="0"
+                allowFullScreen
+                sandbox="allow-same-origin allow-scripts allow-popups"
+              >
+                Your browser does not support the embedded video element.
+              </iframe>
+            </div>
+          </div>
+        </div>
+
         <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 mt-4 md:mt-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
 
         <p className="text-sm md:text-lg text-primary mb-4 leading-relaxed font-poppins">
