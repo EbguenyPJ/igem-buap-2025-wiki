@@ -1,5 +1,4 @@
 import { IGemBUAPLogo } from "@/components/shared/IGemBUAPLogo";
-import { SurFactoryLogo } from "@/components/shared/SurFactoryLogo";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -55,35 +54,41 @@ export function Navbar() {
   });
 
   return (
-    <header className="fixed z-10 w-full border-b border-gray-200 bg-white">
-      <nav className="mx-auto w-full max-w-7xl p-4">
-        <div className="flex items-center justify-between">
-          <div className="flex items-center justify-between gap-x-3">
+<header className="fixed z-10 w-full border-b border-gray-200 bg-white/95 backdrop-blur-md">
+      <nav className="mx-auto w-full max-w-7xl px-4">
+        {/* Usamos CSS Grid para un centrado perfecto */}
+        <div className="grid h-20 grid-cols-3 items-center">
+          {/* Columna Izquierda: Logo */}
+          <div className="justify-self-start">
             <IGemBUAPLogo />
-            <SurFactoryLogo />
           </div>
-          {/* Desktop */}
-          <div className="hidden lg:block">
+
+          {/* Columna Central: Navegación Desktop */}
+          <div className="hidden justify-self-center lg:block">
             <NavigationMenu viewport={false}>
               <NavigationMenuList>{navItems}</NavigationMenuList>
             </NavigationMenu>
           </div>
-          <button
-            type="button"
-            aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
-            aria-expanded={mobileOpen}
-            aria-controls="mobile-nav"
-            onClick={() => setMobileOpen(o => !o)}
-            className="inline-flex size-10 items-center justify-center rounded-md border border-transparent text-gray-700 transition-colors hover:bg-gray-100 focus:bg-gray-100 focus:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50 lg:hidden"
-          >
-            {mobileOpen ? <X className="size-5" /> : <Menu className="size-5" />}
-          </button>
+
+          {/* Columna Derecha: Botón Menú Móvil */}
+          <div className="justify-self-end lg:hidden">
+            <button
+              type="button"
+              aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-nav"
+              onClick={() => setMobileOpen(o => !o)}
+              className="inline-flex size-10 items-center justify-center rounded-md border border-transparent text-gray-700 transition-colors hover:bg-gray-100 focus:bg-gray-100 focus:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            >
+              {mobileOpen ? <X className="size-5" /> : <Menu className="size-5" />}
+            </button>
+          </div>
         </div>
 
-        {/* Mobile Panel */}
+        {/* Panel Móvil (sin cambios) */}
         <div
           id="mobile-nav"
-          className={`overflow-hidden transition-[max-height,opacity] duration-300 md:hidden ${
+          className={`overflow-hidden transition-[max-height,opacity] duration-300 lg:hidden ${
             mobileOpen ? "max-h-[80vh] opacity-100" : "max-h-0 opacity-0"
           }`}
         >

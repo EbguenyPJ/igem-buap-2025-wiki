@@ -12,4 +12,7 @@ export interface Dialog {
     desktop: Direction;
   };
   changeDirection: boolean;
+  isScientific?: boolean;
+  audioSrc?: string;
+  audioUnlocked?: boolean; 
 }

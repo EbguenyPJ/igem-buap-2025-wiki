@@ -53,8 +53,6 @@ const App = () => {
         </Routes>
       </div>
 
-      {/* Footer */}
-      {/* MUST mention license AND have a link to team wiki's repository on gitlab.igem.org */}
       <Footer />
     </div>
   );
