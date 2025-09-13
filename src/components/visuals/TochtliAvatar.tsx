@@ -1,8 +1,8 @@
 import { cn } from "@/lib/utils";
 
 interface AvatarProps {
-  imageSrc: string;
-  altText: string;
+  imageSrc?: string;
+  altText?: string;
   className?: string;
   isScientific?: boolean;
 }
