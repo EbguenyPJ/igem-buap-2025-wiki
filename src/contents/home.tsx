@@ -2,7 +2,8 @@ import { TochtliDialogue } from "@/components/visuals/TochtliDialogue";
 import { WaveDivider } from "@/components/visuals/WaveDivider";
 import { homeDialogues } from "@/consts/dialogues/home-dialogs";
 import SurFactory from '@/assets/images/SurFactory.svg';
-import homeVideo from '@/assets/videos/IGEM_BUAP_HOME.mp4';
+// The local video import is no longer needed
+// import homeVideo from '@/assets/videos/IGEM_BUAP_HOME.mp4'; 
 
 import { useState, useEffect } from "react";
 import { AnimatePresence } from "framer-motion";
@@ -28,16 +29,15 @@ export function Home() {
   return (
     <>
       <section className="home-banner">
-        <video 
-          autoPlay 
-          loop 
-          muted 
-          playsInline 
+        {/* Replaced the <video> tag with an <iframe> for the YouTube video */}
+        <iframe
           className="home-banner-video"
-        >
-          <source src={homeVideo} type="video/mp4" />
-          Tu navegador no soporta el tag de video.
-        </video>
+          src="https://www.youtube.com/embed/_9AxbtTxhWo?autoplay=1&mute=1&loop=1&playlist=_9AxbtTxhWo&controls=0&showinfo=0"
+          title="YouTube video player"
+          frameBorder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+        ></iframe>
 
         <div className="absolute top-0 left-0 h-full w-full bg-primary/70" />
 
