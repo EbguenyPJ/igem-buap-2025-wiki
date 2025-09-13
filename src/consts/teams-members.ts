@@ -15,8 +15,21 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Team Leader",
         location: "San Martín Texmelucan, Puebla",
         academicProfile:
-          "Soy estudiante de noveno semestre de licenciatura en Medicina. Me encuentro participando actualmente en un curso de carteles con enfoque en oncología organizado por la ASCO- OSIG-BUAP, por lo que he desarrolado conocimientos sobre investigación y metodología basicos. He tenido la oportunidad de asistir al 2º Congreso de Oncología para el Médico de Primer ContactoDr. Jorge George Sánchez. Tengo profundo interés en campos como la genética humana, medicina genómica, pediatría, psiquiatría y biología molecular. Por ultimo, poseo cerca de 7 años de experiencia en ilustracion digital, manejando softwares como Paint Tool Sai, ClipStudio y Medibang. Me considero una persona creativa y proactiva, con facilidad para trabajar en equipo.",
-        personalQuote: "Disfruta el camino",
+          "I have seven years of experience in digital illustration, with proficiency in software such as Paint Tool Sai, Clip Studio and Medibang. I am a proactive and creative individual, with a strong aptitude for teamwork",
+        personalQuote: "Enjoy the journey",
+      },
+      {
+        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        name: "Leilani Morales Serrano",
+        career: "Lic.en Medicina",
+        linkedinUrl: "www.linkedin.com/in/lei-serrano-953b11362",
+        email: "leilani.moraless@alumno.buap.mx",
+        role: "Team Leader Substitute",
+        location: "Puebla, Puebla.",
+        academicProfile:
+          'A 3rd-year medical student with a background in the International Baccalaureate and the "Diploma Programme", where early research skills were developed. Passionate about medical genetics, neuroscience, and psychiatric genomics. Committed to continuous learning, scientific congress participation, and human-centered care that values empathy, knowledge-sharing, and holistic patient understanding.',
+        personalQuote:
+          "Every moment has its time, and everything that is desired under the sky has its hour.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -27,9 +40,9 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Zacatlán, Puebla.",
         academicProfile:
-          "Soy estudiante de la Licenciatura en Medicina en la Benemérita Universidad Autónoma de Puebla (BUAP), guiada por la convicción de que la medicina es un lenguaje donde la ciencia, la empatía y el amor se entrelazan para transformar vidas. Mi pasión habita en la oncología, la ginecología y la biología sintética, disciplinas que me inspiran por su capacidad de sanar cuerpos, acompañar procesos y sembrar esperanza. Actualmente formo parte de la primera mesa directiva de ACOG BUAP, en el Comité de Proyectos, donde colaboro en iniciativas que buscan impactar positivamente a la comunidad, construyendo puentes entre el conocimiento y quienes más lo necesitan.Creo profundamente en el poder de la divulgación científica como un acto de amor y responsabilidad. Me motiva crear y compartir carteles, espacios donde las palabras y la ciencia se encuentran para ser accesibles, comprensibles y cercanas a todos. Mi caminar en la medicina se sostiene en la certeza de que el conocimiento pierde sentido si no se comparte, y que sanar no es solo curar, sino también acompañar, educar y abrazar desde el saber.",
+          "I'm currently a member of the project committee of the first executive board of the American College of Obstetricians and Gynecologists (ACOG) student chapter at my university. I firmly believe in the power of scientific dissemination as an act of love and responsibility, and that knowledge looses its purpose if it's not shared. I am certain that healing goes beyond curing a patient; it involves accompanying them, educating them, and approaching their care with empathy.",
         personalQuote:
-          "Elijo la medicina que escucha, la ciencia que abraza y el conocimiento que se comparte",
+          "I choose medicine that listens, science that embraces, and knowledge that is shared.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -40,8 +53,8 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "San Pedro Cholula, Puebla",
         academicProfile:
-          "Soy estudiante de octavo semestre de la Licenciatura en Biotecnología en la Benemérita Universidad Autónoma de Puebla. Mis intereses están dirigidos hacia la resolución de problemáticas ambientales y de salud humana, así como el papel de difusión de la ciencia a la sociedad.Durante mi trayectoria académica realicé un proyecto de educación ambiental dirigido a niñas y niños del lugar donde vivo con talleres y actividades para fomentar una cultura ambiental divertida y motivadora; asimismo, formé parte del capítulo Universitario COPARMEX BUAP para impulsar el emprendimiento en la Facultad de Ciencias Biológicas de BUAP.Actualmente soy participe de  un proyecto que busca potenciar la producción del agave mezcalero de Puebla a través de la caracterización de microorganismos nativos, y también en el estudio del girasol como retenedor de metales pesados de suelos y aguas residuales.Creo completamente que la ciencia tiene mucho que aportar en la sociedad, pero también mucho que aprender para poder encontrar una solución verdadera y real ante las situaciones que se tienen",
-        personalQuote: "Solo fluye que te sorprenderá dónde llegas y quién encuentras",
+          "I have experience leading community focused projects, from environmental education to supporting small businesses as part of the Employers' Confederation of the Mexican Republic (CORPAMEX) student chapter. My current project aims to boost the production of mezcal agave through the characterization of native microorganisms, and studying sunflowers to retain heavy metals. I firmly believe that science can be leveraged to find practical solutions to societal challenges.",
+        personalQuote: "Just flow — you'll be surprised where you end up and who you meet.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -53,8 +66,8 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Veracruz, Ver",
         academicProfile:
-          "Soy estudiante de tercer semestre en la licenciatura de biotecnología, tengo una carrera técnica en programación, donde me desempeñe como lider de equipo en cada proyecto semestral para la creación de una página web, app móvil y uso de bases de datos, esto me permitio aprender como planear un proyecto desde 0 para la creación de un prototipo tomando en cuenta las necesidades del usuario y diseñar la app pensando en lo mejor para el. Siento gran afinidad por temas ambientales y su relación con la salud humana, he sido voluntaria en una organización medioambiental donde aprendí mucho sobre la contaminación, legislación ambiental, cambio climatico, entre otros temas relacionados, esto me hizo pensar que la solución clave a estas problematicas esta en la educación y concientización social. Estás experiencias han hecho que sienta principal interes en áreas de investigación como biorremediación, sintesis de compuestos organicos y biotecnología morada, ya que me gustaria integrar estos componentes con la biotecnología roja y realizar investigación para analizar las causas de factores ambientales que estén dañando la salud humana.",
-        personalQuote: "Respira, un paso a la vez",
+          "I have volunteered with an environmental organization, in which the experienced made me believe that the key to solving today's climate challenges lies in education and social consciousness. I'm interested in exploring bioremediation for its potential integration into red biotechnology, and I also want to research the environmental factors that are degrading human health.",
+        personalQuote: "Breathe, one step at a time.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
@@ -65,12 +78,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "San Andres Cholula. Pue.",
         academicProfile:
-          'Soy estudiante del 4to semestre en la licenciatura en Biomedicina. Me encuentro sumamente interesado en el área de investigación y en el desarrollo de mis conocimientos y habilidades en el área de Microbiología. Tengo una atención muy grande en las enfermedades infecciosas emergentes, reemergentes e infecciones zoonóticas, los factures de virulencia con los que cuentan y su patogenia. Me he desarrollado en múltiples talleres como lo son "Talleres de ciencia para Jóvenes en Campeche, Guanajuato y el INAOE". Actualmente formo parte de la Mesa directiva de IEEE EMBS BUAP. Tuve una Participación destacada en el SynBio Bootcamp & Hackatón donde pude mejorar mis conocimientos en Biología Molecular y Biología sintética.',
+          "I currently serve on the executive board for the Engineering in Medicine and Biology Society (EMBS) student chapter at my university, and I had a renowned participation in the SynBio Bootcamp & Hackathon. I'm greatly interested in research, specifically in the field of infectious diseases.",
         personalQuote: "What do you look like, when you're nude?",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Yoadid Altamirano Angeles",
         career: "Lic. en Biomedicina",
         linkedinUrl: "www.linkedin.com/in/yoadid-altamirano-ageles-6b834135b",
@@ -78,13 +90,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "student",
         location: "Hidalgo",
         academicProfile:
-          "Tuve la oportunidad de estudiar la carrera técnica de Laboratorista Clínico, por lo que tengo conocimiento en la técnica de toma de muestra sanguínea y el análisis de muestras corporales (orina, heces y sangre). Mi perfil también incluye la introducción a áreas como parasitología y bacteriología. He tenido la experiencia de participar en un concurso de protocolos, en el área de productos para la salud, por lo que he desarrollado ciertas habilidades en la redacción de este tipo de proyectos. Por mi experiencia, sé trabajar en equipo de una manera organizada, así como la resolución de problemas. Mi interés en la investigación se inclina a las áreas de inmunología, microbiología y oncología.",
-        personalQuote: "Nada es por siempre",
+          "I studied a technical career as a clinical laboratorist and have experience participating in a protocol competition within the health products sector. My research interests are focused on immunology, microbiology and oncology.",
+        personalQuote: "Nothing lasts forever.",
       },
-
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "María Fernanda López Ramírez",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -93,9 +103,21 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Cuautlancingo, Puebla",
         academicProfile:
-          "Soy estuduante de 3er semestre de la Licenciatura en Biotecnología en BUAP.  Estoy muy interesada en seguir desarrollando mis habilidades en investigación y en práctica en laboratorio, me interesa mucho todo lo que tenga que ver con epidemiología, en particular la extracción de ADN viral para la creación de vacunas.                           Otras de mis áreas de interés está en toxicología, particularmente en su intersección con la farmacología. Considero fundamental comprender los efectos adversos de compuestos químicos y fármacos tanto a nivel individual como poblacional, así como su implicancia en la salud pública. Me motiva participar en proyectos internacionales donde pueda integrar enfoques toxicológicos con datos eipidemiológicos, contribuyendo así a una visión más amplia y global sobre la seguridad de los medicamentos y prevención de riesgos sanitarios. En cuanto a mi formación académica, cuento con una certificación internacional por parte del IB en áreas como fisiopatología básica, rutas metabólicas, ejercicio práctico del Helath Coach y Coaching.",
-        personalQuote:
-          "A veces soy capaz de pensar en seis imposibilidades antes de empezar el día",
+          "I hold an international certification that specializes in basic pathophysiology, metabolic pathways, and health coaching. I believe it's essential to understand the adverse effects of chemical compounds and drugs as well as their impact on public health.",
+        personalQuote: "Sometimes I can believe six impossible things before breakfast.",
+      },
+      {
+        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        name: "César Antonio Cházari Ortega",
+        career: "Lic. en Biomedicina",
+        linkedinUrl:
+          "https://www.linkedin.com/in/c%C3%A9sar-chazari-ortega-5b068930a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+        email: "chazaricesar44@gmail.com",
+        role: "Student",
+        location: "Puebla, Puebla",
+        academicProfile:
+          "A 4th semester Biomedical Science student passionate about microbiology, physiology, and laboratory work. Keen on understanding infections and their pathophysiology, with a strong interest in biochemistry and cell biology. Actively involved in the EMBS board and has completed training in bacterial transformation, further fueling enthusiasm for clinical lab techniques.",
+        personalQuote: "Everything has a solution, except death.",
       },
     ],
   },
@@ -105,7 +127,6 @@ export const TEAMS_MEMBERS: Team[] = [
     members: [
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Aide Michelle Cuellar Huerta",
         career: "Lic. en Medicina",
         linkedinUrl: "https://www.linkedin.com/in/aide-michelle-cuellar-huerta-698b99150/",
@@ -113,12 +134,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Team Leader",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy estudiante universitaria con experiencia en investigación nacional e internacional. Participé en una estancia académica en la Universidad Libre de Barranquilla, Colombia, donde colaboré en un proyecto actualmente en proceso de publicación. Actualmente, formo parte del equipo del Laboratorio Central de Investigación, lo cual me ha permitido fortalecer habilidades metodológicas y de análisis científico. Además, soy miembro activo de la organización Psychsign, enfocada en la promoción de la salud mental, donde he participado en la planeación y ejecución de congresos especializados. Mis principales áreas de interés son: la neuropsicología clínica, la investigación en psicofisiología y el área microbiológica. Mi objetivo es contribuir al desarrollo de proyectos interdisciplinarios que generen evidencia científica de valor.",
-        personalQuote: "El poder para hacer tus sueños realidad está dentro de ti",
+          "I'm part of the Central Investigation Laboratory team at the Faculty of Medicine at my uni, and an active member of Psychsign. My aim is to contribute to the development of interdisciplinary projects that generate evidence of scientific value.",
+        personalQuote: "The power to make your dreams come true is within you.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Vanessa López Navarro",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/vanessa-l-navarro-902a73224",
@@ -126,12 +146,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Puebla.",
         academicProfile:
-          "Estudiante de sexto semestre de la Licenciatura en Medicina en la Benemérita Universidad Autónoma de Puebla (BUAP), con un profundo interés en las áreas de patología clínica, oncología y biología celular. Formo parte del Laboratorio Central de Investigación de la Facultad de Medicina, donde me desempeño como voluntaria con el objetivo de fortalecer mis competencias en metodología científica e investigación biomédica. He participado en congresos y concursos de carteles científicos, lo que ha enriquecido mi formación integral y consolidado mi compromiso con la investigación como herramienta clave para el avance médico.",
-        personalQuote: '"Estamos hechos de la misma materia que los sueños…"',
+          "I have participated in the organization of scientific dissemination events and initiatives focused on the scientific empowerment of women. I have also volunteered in research projects on antibacterial activity and intestinal microbiota. Currently, my main academic interest is the study of chronic degenerative diseases related to metabolism and the inflammatory process.",
+        personalQuote: "To live the good life and to give the good life.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Lidia Gómez Patiño",
         career: "Lic. en Ingenieria Mecánica y Eléctrica",
         linkedinUrl:
@@ -140,40 +159,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy estudiante de cuarto semestre de la Licenciatura en Ingeniería Mecánica y Eléctrica, con un fuerte interés tanto en los fundamentos teóricos como en la aplicación práctica de la eléctrica. He tenido participación en competencias prácticas universitarias dentro de la Facultad de Ingeniería BUAP, donde he obtenido victorias que reflejan mi capacidad técnica y pensamiento innovador. Actualmente, formo parte de un proyecto de investigación que iniciará en el semestre de otoño 2025, enfocado en la predicción de alótropos de silicio mediante algoritmos genéticos, combinando simulación computacional con ciencia de materiales.  Mi interés académico se centra en la ciencia de materiales avanzados, especialmente en el diseño y descubrimiento de nuevas estructuras atómicas, así como en las aplicaciones interdisciplinarias de la biología sintética. Busco contribuir a investigaciones que integren modelado computacional, ingeniería y biología para desarrollar soluciones innovadoras.",
-        personalQuote:
-          '"La vida no es un problema a ser resuelto sino una realidad que debe ser experimentada"',
+          "I'm a 5th-semester Mechanical and Electrical Engineering student focused on electrical and automation. My technical contributions include developing the mathematical model and creatively solving problems with lab equipment, skills honed through victories in university competitions. I also apply my digital design skills to the team's visual identity, having designed our mascot and a large portion of our website.",
+        personalQuote: "Life is not a problem to be solved but a reality to be experienced.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
-        name: "Leilani Morales Serrano",
-        career: "Lic.en Medicina",
-        linkedinUrl: "www.linkedin.com/in/lei-serrano-953b11362",
-        email: "leilani.moraless@alumno.buap.mx",
-        role: "Student",
-        location: "Puebla, Puebla.",
-        academicProfile:
-          "Soy estudiante de sexto semestre de la licenciatura en Medicina, con acreditación del Programa del Diploma y formación en el Bachillerato Internacional, en donde tuve mi primer acercamiento a la metodología investigativa. Si bien tengo múltiples intereses, destacan entre ellos la comprensión de los complejos mecanismos del cuerpo humano, la genética médica y las neurociencias. Cuento con formación complementaria en genómica psiquiátrica y exploración neurológica, además de asistencia a congresos médicos y científicos como parte de mi formación continua, motivada por conocer avances recientes y ampliar mis perspectivas, además, he desarrollado habilidades en metodología de investigación desde mi etapa en el IB, las cuales sigo fortaleciendo. Creo firmemente que la verdadera medicina se construye compartiendo el saber, que el conocimiento adquiere un propósito mayor cuando contribuye al crecimiento colectivo, y que en la práctica médica es fundamental ver al paciente como un individuo completo, sin perder la calidez humana.",
-        personalQuote:
-          "Todo tiene su tiempo, y todo lo que se quiere debajo del cielo tiene su hora.",
-      },
-      {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
-        name: "Norma Andrea Ventura García",
-        career: "Lic. en Biotecnoloía",
-        linkedinUrl: "www.linkedin.com/in/norma-andrea-ventura-garcía-a3b71935b",
-        email: "norma.venturag@alumno.buap.mx",
-        role: "Advisor",
-        location: "Puebla, Puebla",
-        academicProfile:
-          'Estudiante de la licenciatura en Biotecnología con experiencia dando clases de ciencias naturales, hice voluntariado en laboratorio de microbiología celular donde aprendí las buenas prácticas de trabajo en laboratorio, en conjunto con compañeras de la licenciatura publicamos el artículo de divulgación científica " perspectivas e impacto en la salud del consumo de los alimentos funcionales y nutracéuticos en México", tengo experiencia laboral en el área de producción de alimentos y control de calidad, me interesa seguir mi formación académica enfocada en la industria alimentaria y la divulgación científica.',
-        personalQuote: '"Si mañana ya no existo, quiero poder decir por lo menos lo conseguí"',
-      },
-      {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Yarely Cruz España",
         career: "Lic. en Biomedicina",
         linkedinUrl:
@@ -182,9 +172,9 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Oaxaca",
         academicProfile:
-          "Estudiante de primer semestre de la licenciatura en biomedicina. A lo largo de mi vida académica he participado en proyectos relacionados con el área de logística, los cuales me han permitido adquirir una visión integral sobre la gestión eficiente de recursos, procesos y cadenas de suministro, esto me ha permitido reconocer la importancia de la logística como un componente clave para la competitividad y sostenibilidad de cualquier organización. Mi interés en la investigación se basa en neurociencias biomedicas, estudio de respuestas inmunes ante patógenos, oncología y medicina regenerativa.",
+          "I have participated in logistics related projects, which provided me a comprehensive understanding of the field as a key component of any organization's sustainability and resource management.",
         personalQuote:
-          "If you're happy doing what you're doing, then nobody can tell you you're not successful",
+          "If you're happy doing what you're doing, then nobody can tell you you're not successful.",
       },
     ],
   },
@@ -194,7 +184,6 @@ export const TEAMS_MEMBERS: Team[] = [
     members: [
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Enya Paola Guzmán Rosas",
         career: "Lic en Biomedicina",
         linkedinUrl:
@@ -203,12 +192,12 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Team Leader",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy una apasionada de la divulgación científica y la investigación interdisciplinaria. Mi experiencia en EMBS BUAP y WIE BUAP me ha permitido desarrollar habilidades en la comunicación científica y la colaboración multidisciplinaria. Actualmente, estoy avanzando en mi carrera en biomedicina y me fascinan las neurociencias y la bioinformática, áreas que me permiten explorar la intersección entre la biología, la tecnología y la medicina.Busco impulsar el avance del conocimiento científico y su aplicación práctica. Creo en la importancia de la colaboración y el intercambio de ideas entre diferentes disciplinas para abordar los desafíos más complejos. Estoy comprometida con la difusión del conocimiento científico y la inspiración de futuras generaciones de investigadores y profesionales. Mi objetivo es seguir creciendo en este campo y contribuir al avance de la ciencia y la tecnología de manera significativa.",
-        personalQuote: "",
+          "I'm a member of both the Engineering in Medicine and Biology Society (EMBS) and Women in Engineering (WIE) student chapters. I aim to promote scientific knowledge and its practical application, and I'm committed with scientific dissemination and inspiring the future generation of researchers and professionals.",
+        personalQuote:
+          "Giving up a momentary pleasure to build something greater is not missing out on anything.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Megan del Valle Tineo González",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/megan-tineo-gonzález-0041972b8",
@@ -216,12 +205,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Venezuela",
         academicProfile:
-          "Como estudiante de Biomedicina me genera curiosidad la complejidad de los sistemas biológicos. Mi trayectoria académica se ha basado en preguntar el por qué de las cosas y querer saber de todo un poco, lo que me ha llevado al aprendizaje de distintas áreas, entre ellas, la bioinformática, microbiología, y oncología, en donde realicé una estancia de investigación sobre líneas celulares aplicadas a leucemia. Mas allá de un laboratorio, me apasiona compartir el conocimiento: actualmente me desempeño como instructora de inmunología y formo parte de la mesa directiva de un capítulo estudiantil que empezó con intereses en nanomedicina. En el futuro, me gustaría continuar investigando sobre las áreas de fisiología, inmunología y nanomedicina.",
-        personalQuote: "Sic Parvis Magna",
+          "I actively participate in community engagement initiatives, currently serving as a lab instructor and as a member of the chair of the Engineering in Medicine and Biology Society (EMBS) at my university.",
+        personalQuote: "Sic Parvis Magna.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Julett Herrera Hernández",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/julett-herrera-hernández-892221328",
@@ -229,13 +217,12 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy estudiante de Medicina con sólida experiencia en investigación clínica y comunicación científica, y una afinidad constante por profundizar en investigación biomédica y biotecnológica para complementar la práctica médica. Formo parte de la mesa directiva de ASCO OSIG BUAP, donde propongo iniciativas de Diseño y Difusión que acercan la oncología de vanguardia a la comunidad académica. He colaborado en estudios sobre enfermedades digestivas, respiratorias y oncológicas. También he participado en presentaciones de carteles científicos en congresos nacionales. Manejo herramientas de bioinformática, software estadístico y gestores bibliográficos, lo que me permite integrar datos de diversas fuentes y presentarlos con rigor y claridad. Además, cuento con capacitación certificada en genómica, microbiota y buenas prácticas de laboratorio, competencias que refuerzan mi capacidad para interpretar literatura biomédica y proponer enfoques innovadores. Mis líneas de investigación de mayor interés son: oncología traslacional, orientada a descubrir biomarcadores pronóstico-predictivos y desarrollar terapias dirigidas; medicina regenerativa y terapias celulares, y gastroenterología funcional con medicina de precisión, centrada en la interacción microbiota-inflamación-metabolismo para optimizar estrategias diagnósticas y preventivas. Mi propósito es transformar el conocimiento científico en intervenciones que mejoren de manera tangible la salud de los pacientes.",
+          "I'm a member of the executive board for the American Society of Clinical Oncology (ASCO) student chapter at my university. I'm also proficient in bioinformatic tools, statistical software and citation managers. My purpose is to transform scientific knowledge into interventions that tangibly imrpove patients' health.",
         personalQuote:
-          '"Donde se ama el arte de la medicina, se ama también a la humanidad." — Hipócrates',
+          "Where the art of medicine is loved, there is also love for humanity. — Hippocrates",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Tonantzin Fernanda Moreno Lara",
         career: "Lic en Biomedicina",
         linkedinUrl: "www.linkedin.com/in/tonantzinf-moreno-lara-1473272b3",
@@ -243,12 +230,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy estudiante de licenciatura en Biomedicina. A lo largo de mi formación académica me ha interesado el enfoque multidisciplinario de las áreas STEM, mismas que he explorado a través de voluntariados en laboratorios y proyectos de investigación, además de instruirme en lenguajes de programación. Actualmente, soy miembro fundador y vicepresidenta del capítulo estudiantil EMBS, donde gestiono actividades divulgativas, difusión del conocimiento aunado a planeación de eventos. Mis intereses principales son las neurociencias, fisiología e ingeniería de tejidos, ya que, su investigación impacta en la calidad de vida de las personas y contribuyen a la construcción de afirmaciones epistémicas.",
-        personalQuote: '"La vida es una serie de decisiones"',
+          "I've explored the passion of STEM through experience in research labs and projects, as well as by learning various programming languages. I am a founding member and Vice President of the Engineering in Medicine and Biology Society (EMBS) student chapter at my university.",
+        personalQuote: "Life is a series of decisions.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Emmanuel Alejandro Ayala Miranda",
         career: "Lic. en Fisica",
         linkedinUrl: "www.linkedin.com/in/emmanuel-ayala-5145572a0",
@@ -256,12 +242,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Toluca, Edo. Mexico",
         academicProfile:
-          "Soy estudiante de la licenciatura en Fisica con interés en la divulgación científica y la investigacion biologica asi como su relacion con la fisica. A lo largo de mi formacion he tenido la oportunidad de desarrollar varios proyectos en el area de la fisica teorica y aplicada. Mi perfil académico se ha desarrollado en tres principales áreas de investigación: modelado matemático de sistemas físicos, física atómica y sus interacciones bajo condiciones extremas, y divulgación científica, con énfasis en la creación de contenidos accesibles que conecten la ciencia con la sociedad y como medio para comunicar el valor de la investigación fundamental y su impacto interdisciplinario.Cuento con experiencia en el desarrollo de modelos computacionales y el uso de herramientas de programación para simular procesos físicos, lo que me ha permitido abordar problemas desde una perspectiva cuantitativa y predictiva.",
-        personalQuote: '"Live a life you will remember"',
+          "My academic profile can be described in 3 main research areas: mathematical modeling of physical systems, atomic physics and its interaction under extreme conditions, and scientific dissemination. I also have experience in developing computational modeles and using programming tools to simulate physical processes.",
+        personalQuote: "Live a life you will remember.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "María Guadalupe Juárez Hernández",
         career: "Lic. en Biotecnología",
         linkedinUrl: "www.linkedin.com/in/mar-juárez-hernandez-891943345",
@@ -269,8 +254,8 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy estudiante de la licenciatura en Biotecnología, interesada en la innovación científica abordada desde una perspectiva multidisciplinaria. Durante mi trayectoria académica y personal, he desarrollado un profundo interés por la divulgación científica y la ciencia de vanguardia; lo que me ha llevado a participar en proyectos de investigación y concursos de biología. Complementando mi formación, he realizado distintos cursos para usar herramientas tecnológicas de investigación, interpretación estadística y modelado matemático. Así mismo, aspiro a contribuir significativamente en proyectos de investigación que generen un impacto social positivo, lo cual he reforzado en experiencias de voluntariado. Actualmente, mis tres áreas de investigación de mayor interés son: terapias regenerativas, el desarrollo de anticuerpos monoclonales de nueva generación, y el análisis de ciencias ómicas junto con el uso de Inteligencia Artificial y Machine Learning para predicciones clínicas.",
-        personalQuote: '"Solo necesitas una voluntad fuerte y un propósito claro."– Kureo Mado',
+          "I've completed many courses on technology based research tools, statistical interpretation and mathematical modeling. As such, I aspire to contribute significantly to research projects that generate a positive social impact, a goal I have reinforced through my volunteering experiences.",
+        personalQuote: "You only need a strong will and a clear purpose. – Kureo Mado",
       },
     ],
   },
@@ -280,7 +265,6 @@ export const TEAMS_MEMBERS: Team[] = [
     members: [
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Angel Yered Rodríguez Rojas",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/yered-rodr%C3%ADguez-rojas-4970b2290/",
@@ -288,12 +272,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Team Leader",
         location: "Puebla, Pue.",
         academicProfile:
-          "Soy un estudiante afín a la investigación en Oncología, Virología y Neuropsicología, áreas donde desempeño mis conocimientos en Biomedicina para abordar desafíos complejos en salud.Creo en que el futuro del aprendizaje, la enseñanza y el desarrollo dependen y dependerán de nuestra capacidad como seres humanos para desdibujar las líneas entre disciplinas: la interdisciplinariedad científica.A través de mi rol en el equipo iGEM-BUAP, lidero iniciativas metodológicas y experimentales que integran Biología Sintética y Neumología, creando soluciones innovadoras que potencian la investigación traslacional, y el desarrollo de estrategias terapéuticas óptimas y alternativas.Mi interés y trabajo en Oncología se centra en el estudio de virus oncológicos, como el VPH y el VHC, empleando técnicas de Molecular Docking y Biología Molecular para explorar los mecanismos de transformación celular, y diseñar nuevas estrategias de intervención terapéutica.En Virología, investigo las propiedades funcionales y estructurales de la RNA polimerasa del SARS-CoV-2, una labor desarrollada en el Centro de Investigación Biomédica de Oriente (CIBIOR).Me mueve el orgullo de mi familia, la calidez de mi pareja, el bienestar de las personas, y los recuerdos del mundo; me mueven la fe, la humanidad y la esperanza en un mejor futuro para todas y todos nosotros.",
-        personalQuote: '"Si me preguntan qué es el amor, hablaré de ustedes".',
+          "In my role on this team, I lead initiatives that integrate synthetic biology and pneumology to advance traslational research and develop optimized therapeutic strategies. My research also spans oncology and virology. I am driven by the pride of my family and by the hope of creating a better future to improving people's well-being.",
+        personalQuote: "If I'm asked what love is, I will speak of you all.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Valeria Helena Loza Gaspar",
         career: "Lic en Biotecnología",
         linkedinUrl: "https://www.linkedin.com/in/valeria-helena-loza-gaspar-746a8a356/",
@@ -301,12 +284,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "He participado como voluntaria en 3 proyectos de investigación del área agroalimentos: 1.Desarrollo de un bioherbicida para sustituir el glifosfato. 2.Purificación de una proteina presente en la semilla de amaranto (Amaranthus hypochondracus). 3.Aislamiento, evaluación y determinación de la actividad inulinolítica de cepas aisladas de agave. Estos proyectos me ayudaron a desarrollar habilidades como preparación de medios de cultivos sólidos y líquidos, siembra y purificación de cepas bacterianas, criopreservación de microorganismos, tinciones, extracción y purificación de proteínas, precipitación de compuestos con solventes orgánicos, cuantificación de proteinas, extracción y purificación de ADN, electroforesis, PCR y el manejo de NCBI, Mendeley y Rstudio.",
-        personalQuote: "Empezar de nuevo, con más poder",
+          "I've participated as a volunteer in three research projects in the agri-food sector: 1. Development of a bioherbicide to substitute glyphosate. 2.Purification of a protein present in the amaranth seed (Amaranthus hypochondracus). 3. Isolation, evaluation and determination of the inulinolytic activity of isolated agave strains.",
+        personalQuote: "Start again, with more strength.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Pilar Andrea Villalobos Ariza",
         career: "Lic en Biotecnología",
         linkedinUrl:
@@ -315,12 +297,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Realice una estancia  de un año como voluntaria en el laboratorio de de Microbiología Molecular y Celular, por lo que considero que domino las tecnicas basicas de micrbiologia como la prepración de medios de cultivo, sembrado por estriado, esterilización, transformación, y el preparado de las soluciones pertinentes para que se lleven a cabo; asi como tecnicas de biologia molecular como extracción de ADN, ARN y electroforesis. De igual manera en el verano delfin que realice, aprendi a hacer la toma de muestra via oral, nasofaringea y sanguínea (usando el método Vacutainer), asi como hacer uso del equipo de qPCR, mediciones en el nanodrop, analisis de los resultados usando programas como SPSS y software para el analisis de poblaciones y los polimorfismos. Tomando en cuenta lo anterior, las areas que son de mi interes son biologia molecular aplicada en medicina (preferentemente deportiva), microbiologia e ingenieria genetica.",
-        personalQuote: '"No son nuestras habilidades lo que nos define, sino nuestras decisiones"',
+          "During a one year academic stay as a volunteer in a cellular and molecular microbiology lab, I gained experience in basic microbiology techniques. My areas of interest are molecular biology applied to medicine, microbiology and genetic engineering.",
+        personalQuote: "It is not our abilities that define us, but our decisions.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Lya Itzel Torres Sánchez",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -329,12 +310,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "Estudiante de octavo semestre en la licenciatura en biotecnología. He tenido la oportunidad de trabajar en investigaciones de derivados esteroidales con potencial actividad antimicrobiana, antifúngica y anticancerígena, por lo que considero que domino bien las técnicas básicas de microbiología y de cultivo celular eucariota; así como poder aprender y aplicar técnicas de biología molecular avanzada en el análisis y experimentación con microvesículas bacterianas como potenciales agentes vacunales. En resumen, me apasiona la investigación biomédica en el área de oncología, microbiología médica e ingeniería genética.",
-        personalQuote: "To live for the hope of it all",
+          "I've worked on research about steroidal derivatives with potential antimicrobial, antifungal, and anticancer activity, which provided me with experience in basic microbiology techniques. I'm passionate for biomedical research applied to oncology, medical microbiology and genetic engineering.",
+        personalQuote: "To live for the hope of it all.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Diana Rosalba Sánchez Hernández",
         career: "Lic. en Biología",
         linkedinUrl:
@@ -343,38 +323,22 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Advisor",
         location: "CDMX",
         academicProfile:
-          "Soy estudiante de Biología con un fuerte interes en el trabajo de laboratorio y sobre todo en la generación de ciencia aplicada. A lo largo de mi formacion he participado en proyectos de laboratorio y estancias que me han permitido adquirir habilidades en técnicas de parasitología,  biología molecular y celular. Además, cuento con experiencia en el manejo bases de datos y repositorios  de secuencias genéticas, así como el uso de herramientas esecializadas como SnapGene y R Studio. Actualmente me encuentro en proceso de formación en el área de ingenería genética, me interesa el diseño y construcción de vectores, para su aplicación en terapia génica. Aspiro a contribuir a la medicina del futuro desde el conocmiento y precisión del presente.",
+          "I am experienced in managing genetic sequence databases, and the use of specialized tools such as SnapGene and RStudio. I'm interested in the design and construction of vectors for their application in gene therapy. Furthermore, I aspire to contribute to the future of medicine by leveraging the knowledge and precision of today's science.",
         personalQuote: "Lust for life.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
-        name: "César Antonio Cházari Ortega",
-        career: "Lic. en Biomedicina",
-        linkedinUrl:
-          "https://www.linkedin.com/in/c%C3%A9sar-chazari-ortega-5b068930a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        email: "chazaricesar44@gmail.com",
-        role: "Student",
-        location: "Puebla, Puebla",
-        academicProfile:
-          'Soy estudiante de 4° semestre de la licenciatura en Biomedicina. Estoy interesado en todo aquello que tenga que ver con el área de laboratorio y prácticas, que involucren la participación directa o indirecta en los procesos necesarios para un experimento. Las áreas de la microbiología, como medio de práctica de laboratorio, las tengo en alta estimación, quisiera aprender técnicas que puedan ser aplicadas en situaciones clínicas. Me interesan las áreas de microbiología y fisiología. Soy un estudiante con amor a la bioquímica y a la biología celular. Dentro las áreas de Microbiología y Fisiología, las infecciones por microorganismos y la fisiopatología que estas pueden generar, me son "fáciles" o disfruto más estudiar. Actualmente formo parte de la Mesa directiva de EMBS. Estuve en un curso de Transformación bacteriana, donde adquirí más interés en los procesos de laboratorio.',
-        personalQuote: "Todo tiene solución, menos la muerte",
-      },
-      {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Lucina del Carmen Tecuapetla Medina",
         career: "Lic. Biotecnologia",
         email: "lucinatecuapetlamedina@gmail.com",
         role: "Student",
         location: "Minatitlán, Ver",
         academicProfile:
-          "He tenido la oportunidad de tener una formación multidisciplinaria. Gran parte de mi carrera he trabajado con Biotecnologia Vegetal, evaluación de promotores de crecimiento y sus derivados estetoidales en busca de mejorar la agricultura en mí país. También tengo intereses en la biología Molecular que me ha llamado a trabajar con microvesicus bacterianas como potencial agente vacunal. También estoy en camino de aprender técnicas avanzadas de reproducción asistida.",
-        personalQuote: "",
+          "My academic journey has focused on plant biotechnology, specifically on evaluating growth promoters and their steroidal derivatives with the goal of improving agriculture in my country. My interest in molecular biology has allowed to work with bacterial microvesicles as a potential vaccine agent.",
+        personalQuote: "We may not win every battle, but we should always do our best.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "David Osorio Francisco",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/david-osorio-francisco-4b73402b9/",
@@ -382,12 +346,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Tlapacoyan, Ver.",
         academicProfile:
-          "Creo en la comunidad y que solo la comunidad puede salvar al individuo, por lo que condeno la generación de conocimiento solo para unos cuantos o que no tenga ninguna aplicación práctica para beneficio de las personas. Amo el trabajo el laboratorio y dedico mis días a seguir mejorando mis técnicas y entendimiento, sobre todo aquello acerca de las enfermedades fibrosantes de pulmón y enfermedades basadas en deficiencia de Surfactante pulmonar, en lo que más trabajo actualmente en el Laboratorio de Medicina Experimental de la Facultad de Medicina BUAP.",
-        personalQuote: "Mientras uno esté vivo, uno debe amar lo más que pueda.",
+          "I love lab work and I dedicate my days to refine my techniques at the Experimental Medicine Laboratory at the Faculty of Medicine of my uni, driven by the belief that scientific progress must be accessible and have a tangible, positive impact on people's lives.",
+        personalQuote: "As long as one is alive, one must love as much as possible.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Mariana Ramos Ramirez",
         career: "Lic. en biomedicina",
         linkedinUrl:
@@ -396,12 +359,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, puebla.",
         academicProfile:
-          "Soy Mariana Ramos, estudiante de noveno semestre de la carrera de Biomedicina. Estoy especialmente interesada en las áreas de biología molecular y neurociencias, campos que me apasionan profundamente por su capacidad de explicar los mecanismos fundamentales de la vida y del funcionamiento del sistema nervioso. Mi experiencia académica abarca estancias de investigación enfocadas en biología molecular y neurofisiología, donde he podido desarrollar habilidades teóricas y las he complementado con prácticas en el laboratorio. Además, he enriquecido mi formación con diversos cursos, seminarios y talleres relacionados con estas áreas. Me gusta mucho compartir el conocimiento que voy adquiriendo, por lo que he participado como tallerista en eventos de divulgación científica dirigidos a distintos públicos, y he brindado asesorías académicas a estudiantes de nivel preparatoria y universitario. Mis tres principales áreas de interés científico son: la biología molecular, la electrofisiología y la microscopía, ya que considero que juntas permiten un abordaje integral para el estudio de los seres vivos",
-        personalQuote: "",
+          "I am passionate about sharing the knowledge I've gained, which is why I've participated as a workshop leader in scientific dissemination events for diverse audiences and provided academic mentorships to students. My three main areas of interest are microscopy, molecular biology and electrophysiology, as I believe that together they allow a comprehensive approach to studying living organisms.",
+        personalQuote: "It does not do to dwell on dreams and forget to live.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Ariadna Aurora Rodríguez Santiago",
         career: "Lic. en biotecnología",
         linkedinUrl:
@@ -410,12 +372,11 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Papantla, Veracruz",
         academicProfile:
-          'Estudiante de octavo semestre en la carrera de biotecnología, formandome actualmente con especialidad en biotecnología médica, llevo un año como voluntaria y realizando mi servicio social en el Centro de Detección Biomolecular, incorporado a la BUAP, adscrita como miembro activo en el laboratorio de patogenicidad, por lo que he adquirido distintas habilidades en creación de medios de cultivo, ensayo de biopelículas; así como también, manipulación, sembrado y aislamiento de cepas patógenas, especialmente E. Coli, Enterobacter y Klebsiella Pneumonae, además de adquirir conocimientos en técnicas de biología molecular tales como Reacción en Cadena de la Polimerasa (PCR), Ensayo de Inmunoadsorción Ligado a Enzima (ELISA) y Western Blot. En adición he trabajado en el proyecto "Estudio del Efecto de hormonas y neurotransmisores sobre la virulencia de bacterias patógenas y oportunistas" y "Potencial antimicrobiano en diversos extractos de plantas medicinales endémicas de México" en el mismo centro de investigación. Entre mis intereses personales se encuentra la investigación relacionada a la salud reproductiva, neuroendocrinología y manipulación embrionaria; por lo que actualmente me encuentro participando en proyectos en colaboración con el Instituto de Neuroetología en la unidad foránea por parte de la Universidad Nacional Autónoma de México con sede en la Universidad Veracruzana, campus Xalapa.',
-        personalQuote: "Autenticidad y escencia en todo lo que hagas",
+          "I've worked on two projects at the Biomolecular Detection Center: a study on the effect of hormones and neurotransmitters on the virulence of pathogenic and opportunistic bacteria, and an investigation into the antimicrobial potential of various endemic plants of Mexico. My personal research interests include reproductive health, neuroendocrinology and embrionary manipulation.",
+        personalQuote: "Authenticity and essence in everything you do.",
       },
       {
         avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-
         name: "Alejandro Vargas Campos",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/alejandro-vargas-campos",
@@ -423,8 +384,8 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Student",
         location: "Puebla, Pue.",
         academicProfile:
-          "estudiante de 1er semestre de biomedicina, que siempre ha sido consciete de los riesgos, las limitantes y los desafíos a los que se enfrenta el sector de la salúd. Con una profunda curiosidad por el cuerpo humano, sus mecanismos y como ayudarlo a mejorar su eficiencia. Participante en foros sobre la salud, la calidad de vida y el genoma humano a partir de las enfermedades y las reacciónes internas y con el ambiente, mutaciones y modificaciones. Siempre he sido una persona curiosa, con la dicha y la maldición de no terminar algo hasta que mi curiosidad sea saciada. A lo largo de mi corta vida, he podido descubrir que la ciencia no está hecha para solo ser replicada, sino también para ser cuestionada, negada y refutada, depende de cada uno que tanto anhelo hay para ayudar a la gente al tomar, en mi caso, mi responsabilidad como futuro biomedico.",
-        personalQuote: "todo es temporal",
+          "I've participated in forums about different topics, including health, quality of life, and the human genome in relation to illnesses, environmental reactions, mutations and modifications.Throughout my life journey, I've believed that the purpose of science is not just to be replicated, but also to be questioned, tested and refuted, I sustain this conviction with my responsability as a future professional.",
+        personalQuote: "Everything is temporary.",
       },
     ],
   },
