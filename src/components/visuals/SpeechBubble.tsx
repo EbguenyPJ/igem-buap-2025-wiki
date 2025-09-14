@@ -10,9 +10,11 @@ interface SpeechBubbleProps {
     desktop: Direction;
   };
   className?: string;
+  isVisible?: boolean; 
 }
 
-export function SpeechBubble({ children, directions, className }: SpeechBubbleProps) {
+export function SpeechBubble({ children, directions, className, isVisible }: SpeechBubbleProps) {
+  
   const tailBase =
     "absolute w-5 h-5 rotate-45 border inherit z-[-1] border-slate-300/60 bg-white/90 shadow dark:border-white/20 dark:bg-white/10";
 
@@ -27,7 +29,9 @@ export function SpeechBubble({ children, directions, className }: SpeechBubblePr
     <div
       className={cn(
         "relative isolate rounded-3xl border border-slate-300/60 bg-white/90 px-6 py-4 text-slate-900 shadow-lg backdrop-blur-sm dark:border-white/20 dark:bg-white/10 dark:text-slate-100",
-        "leading-snug",
+        "talavera-texture",
+        "transition-shadow duration-500",
+        { "animate-border-pulse": isVisible }, 
         className
       )}
       role="note"
@@ -36,7 +40,6 @@ export function SpeechBubble({ children, directions, className }: SpeechBubblePr
         aria-hidden="true"
         className={cn(tailBase, positions[directions.mobile], "sm:hidden")}
       />
-
       <span
         aria-hidden="true"
         className={cn(tailBase, positions[directions.desktop], "hidden sm:block")}
