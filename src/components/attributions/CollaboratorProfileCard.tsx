@@ -33,12 +33,12 @@ export function CollaboratorProfileCard({
         <Badge variant="colaborator" className="self-center">
           {degree}
         </Badge>
-        
+
         <div className="flex max-h-0 flex-col justify-center gap-y-4 overflow-hidden transition-all duration-500 ease-in-out group-hover:max-h-96">
           <p className="px-6 text-justify text-xs leading-relaxed text-muted-foreground">
-         {profileDescription}
-</p>
-</div>
+            {profileDescription}
+          </p>
+        </div>
 
         <a
           href={`mailto:${institutionalEmail}`}
