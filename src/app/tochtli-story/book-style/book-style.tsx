@@ -1,13 +1,13 @@
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { BookOpen, ArrowLeft, ArrowRight, Home } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { useState } from "react"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { BookOpen, ArrowLeft, ArrowRight, Home } from "lucide-react"
+import { useNavigate } from "react-router-dom"
 
 export default function TochtliBookPage() {
-  const navigate = useNavigate();
-  const [currentPage, setCurrentPage] = useState(0);
-  const [isFlipping, setIsFlipping] = useState(false);
+  const navigate = useNavigate()
+  const [currentPage, setCurrentPage] = useState(0)
+  const [isFlipping, setIsFlipping] = useState(false)
 
   const pages = [
     {
@@ -45,52 +45,52 @@ export default function TochtliBookPage() {
       illustration: "🌍💙",
       bgPattern: "stars",
     },
-  ];
+  ]
 
   const flipPage = (direction: "next" | "prev") => {
-    setIsFlipping(true);
+    setIsFlipping(true)
     setTimeout(() => {
       if (direction === "next" && currentPage < pages.length - 1) {
-        setCurrentPage(currentPage + 1);
+        setCurrentPage(currentPage + 1)
       } else if (direction === "prev" && currentPage > 0) {
-        setCurrentPage(currentPage - 1);
+        setCurrentPage(currentPage - 1)
       }
-      setIsFlipping(false);
-    }, 300);
-  };
+      setIsFlipping(false)
+    }, 300)
+  }
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-red-50 p-4">
       {/* Header */}
-      <header className="mb-8 text-center">
+      <header className="text-center mb-8">
         <button
           onClick={() => navigate("/")}
-          className="mb-4 inline-flex items-center space-x-2 text-[#292B60] transition-opacity hover:opacity-80"
+          className="inline-flex items-center space-x-2 text-[#292B60] hover:opacity-80 transition-opacity mb-4"
         >
-          <ArrowLeft className="h-5 w-5" />
+          <ArrowLeft className="w-5 h-5" />
           <span>Volver</span>
         </button>
-        <h1 className="mb-2 text-4xl font-bold text-[#292B60]">📖 La Historia de Tochtli</h1>
+        <h1 className="text-4xl font-bold text-[#292B60] mb-2">📖 La Historia de Tochtli</h1>
         <p className="text-[#292B60]/70">Un cuento sobre ciencia, tradición y esperanza</p>
       </header>
 
       {/* Book */}
-      <div className="mx-auto max-w-4xl">
+      <div className="max-w-4xl mx-auto">
         <div className="relative">
           {/* Book Cover/Shadow */}
-          <div className="absolute inset-0 rotate-1 transform rounded-2xl bg-[#292B60] opacity-20"></div>
+          <div className="absolute inset-0 bg-[#292B60] rounded-2xl transform rotate-1 opacity-20"></div>
 
           {/* Main Book */}
           <Card
-            className={`relative rounded-2xl border-4 border-[#292B60] bg-white shadow-2xl transition-transform duration-300 ${isFlipping ? "scale-95" : "scale-100"}`}
+            className={`relative bg-white border-4 border-[#292B60] rounded-2xl shadow-2xl transition-transform duration-300 ${isFlipping ? "scale-95" : "scale-100"}`}
           >
             <CardContent className="p-0">
-              <div className="grid min-h-[600px] md:grid-cols-2">
+              <div className="grid md:grid-cols-2 min-h-[600px]">
                 {/* Left Page */}
-                <div className="border-r-2 border-[#292B60]/20 bg-gradient-to-br from-white to-[#FFFAF5] p-8">
-                  <div className="flex h-full flex-col justify-center">
-                    <div className="mb-8 text-center">
-                      <div className="mb-4 text-8xl">{pages[currentPage].illustration}</div>
+                <div className="p-8 border-r-2 border-[#292B60]/20 bg-gradient-to-br from-white to-[#FFFAF5]">
+                  <div className="h-full flex flex-col justify-center">
+                    <div className="text-center mb-8">
+                      <div className="text-8xl mb-4">{pages[currentPage].illustration}</div>
                     </div>
                     <div className="text-center">
                       <span className="text-sm text-[#292B60]/60">Página {currentPage + 1}</span>
@@ -99,17 +99,17 @@ export default function TochtliBookPage() {
                 </div>
 
                 {/* Right Page */}
-                <div className="bg-gradient-to-br from-[#FFFAF5] to-white p-8">
-                  <div className="flex h-full flex-col">
-                    <h2 className="mb-6 border-b-2 border-[#B8C8E8] pb-4 text-center text-3xl font-bold text-[#292B60]">
+                <div className="p-8 bg-gradient-to-br from-[#FFFAF5] to-white">
+                  <div className="h-full flex flex-col">
+                    <h2 className="text-3xl font-bold text-[#292B60] mb-6 text-center border-b-2 border-[#B8C8E8] pb-4">
                       {pages[currentPage].title}
                     </h2>
-                    <div className="flex flex-1 items-center">
-                      <p className="text-justify text-lg leading-relaxed text-[#292B60]">
+                    <div className="flex-1 flex items-center">
+                      <p className="text-lg text-[#292B60] leading-relaxed text-justify">
                         {pages[currentPage].content}
                       </p>
                     </div>
-                    <div className="mt-4 text-center">
+                    <div className="text-center mt-4">
                       <span className="text-sm text-[#292B60]/60">Página {currentPage + 2}</span>
                     </div>
                   </div>
@@ -120,22 +120,22 @@ export default function TochtliBookPage() {
         </div>
 
         {/* Book Navigation */}
-        <div className="mt-8 flex items-center justify-between">
+        <div className="flex items-center justify-between mt-8">
           <Button
             onClick={() => flipPage("prev")}
             disabled={currentPage === 0}
-            className="rounded-full bg-[#292B60] px-6 py-3 text-white hover:bg-[#292B60]/90 disabled:opacity-50"
+            className="bg-[#292B60] hover:bg-[#292B60]/90 text-white px-6 py-3 rounded-full disabled:opacity-50"
           >
-            <ArrowLeft className="mr-2 h-5 w-5" />
+            <ArrowLeft className="w-5 h-5 mr-2" />
             Página anterior
           </Button>
 
           <div className="text-center">
-            <div className="mb-2 flex space-x-2">
+            <div className="flex space-x-2 mb-2">
               {pages.map((_, index) => (
                 <div
                   key={index}
-                  className={`h-8 w-3 rounded transition-all ${
+                  className={`w-3 h-8 rounded transition-all ${
                     index === currentPage ? "bg-[#292B60]" : "bg-[#B8C8E8]"
                   }`}
                 />
@@ -149,10 +149,10 @@ export default function TochtliBookPage() {
           <Button
             onClick={() => flipPage("next")}
             disabled={currentPage === pages.length - 1}
-            className="rounded-full bg-[#292B60] px-6 py-3 text-white hover:bg-[#292B60]/90 disabled:opacity-50"
+            className="bg-[#292B60] hover:bg-[#292B60]/90 text-white px-6 py-3 rounded-full disabled:opacity-50"
           >
             Página siguiente
-            <ArrowRight className="ml-2 h-5 w-5" />
+            <ArrowRight className="w-5 h-5 ml-2" />
           </Button>
         </div>
 
@@ -161,16 +161,14 @@ export default function TochtliBookPage() {
           <div className="mt-12 text-center">
             <Card className="bg-gradient-to-r from-[#292B60] to-[#B8C8E8] text-white">
               <CardContent className="p-8">
-                <BookOpen className="mx-auto mb-4 h-16 w-16" />
-                <h3 className="mb-4 text-2xl font-bold">Fin de la Historia</h3>
-                <p className="mb-6 text-lg">
-                  Gracias por acompañar a Tochtli en su aventura. ¿Te gustó la historia?
-                </p>
-                <Button
+                <BookOpen className="w-16 h-16 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold mb-4">Fin de la Historia</h3>
+                <p className="text-lg mb-6">Gracias por acompañar a Tochtli en su aventura. ¿Te gustó la historia?</p>
+                <Button 
                   onClick={() => navigate("/")}
-                  className="rounded-full bg-white px-8 py-3 text-[#292B60] hover:bg-white/90"
+                  className="bg-white text-[#292B60] hover:bg-white/90 px-8 py-3 rounded-full"
                 >
-                  <Home className="mr-2 h-5 w-5" />
+                  <Home className="w-5 h-5 mr-2" />
                   Volver al inicio
                 </Button>
               </CardContent>
@@ -179,5 +177,5 @@ export default function TochtliBookPage() {
         )}
       </div>
     </div>
-  );
+  )
 }

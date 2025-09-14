@@ -1,18 +1,18 @@
 import { Collaborator } from "@/types/collaborator";
-import MGPhoto from "@/assets/images/photos/MG_collaborators.jpg";
-import EAPhoto from "@/assets/images/photos/EA_collaborator.jpg"
-import AVPhoto from "@/assets/images/photos/AV_collaborator.jpg"
-import AVCPhoto from "@/assets/images/photos/AVC_collaborator.jpg"
-import MNPhoto from "@/assets/images/photos/MN_collaborator.jpeg"
+import MJPhoto from "@/assets/images/photos/MJ_collaborator.png";
+import EAPhoto from "@/assets/images/photos/EA_collaborator.png"
+import AVPhoto from "@/assets/images/photos/AV_collaborator.png"
+import MCPhoto from "@/assets/images/photos/MC_collaborator.jpg"
 import MRPhoto from "@/assets/images/photos/MR_collaborator.jpg"
-import LHPhoto from "@/assets/images/photos/LH_collaborator.jpg"
+import LHPhoto from "@/assets/images/photos/LH_collaborator.png"
+import ARPhoto from "@/assets/images/photos/AR_collaborator.jpg"
 
 export const collaborators: Collaborator[] = [
   {
     avatar: EAPhoto,
     component: "Dry Lab",
     fullName: "Emmanuel Alejandro Ayala Miranda",
-    degree: "Lic. en Fisica",
+    degree: "Physics Degree",
     linkedIn: "https://www.linkedin.com/in/emmanuel-ayala-5145572a0",
     institutionalEmail: "am202319591@alm.buap.mx",
     role: "Student",
@@ -22,10 +22,10 @@ export const collaborators: Collaborator[] = [
     personalQuote: "Live a life you will remember",
   },
   {
-    avatar: MGPhoto,
+    avatar: MJPhoto,
     component: "Dry Lab",
     fullName: "María Guadalupe Juárez Hernández",
-    degree: "Lic. en Biotecnología",
+    degree: "Biotechnology Degree",
     linkedIn: "https://www.linkedin.com/in/mar-juárez-hernandez-891943345",
     institutionalEmail: "jh202436019@alm.buap.mx",
     role: "Student",
@@ -38,7 +38,7 @@ export const collaborators: Collaborator[] = [
     avatar: MRPhoto,
     component: "Wet lab",
     fullName: "Mariana Ramos Ramirez",
-    degree: "Lic. en biomedicina",
+    degree: "Biomedicine Degree",
     linkedIn:
       "https://www.linkedin.com/in/mariana-ramos-ab5465264?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
     institutionalEmail: "mariana.ramosram@alumno.buap.mx",
@@ -49,10 +49,10 @@ export const collaborators: Collaborator[] = [
     personalQuote: "It does not do to dwell on dreams and forget to live",
   },
   {
-    avatar: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+    avatar: ARPhoto,
     component: "Wet lab",
     fullName: "Ariadna Aurora Rodríguez Santiago",
-    degree: "Lic. en biotecnología",
+    degree: "Biotechnology Degree",
     linkedIn:
       "https://www.linkedin.com/in/ariadna-aurora-rodr%C3%ADguez-santiago-9126632a7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
     institutionalEmail: "ariadna.rodriguezsan@alumno.buap.mx",
@@ -66,7 +66,7 @@ export const collaborators: Collaborator[] = [
     avatar: AVPhoto,
     component: "Wet lab",
     fullName: "Alejandro Vargas Campos",
-    degree: "Lic. en Biomedicina",
+    degree: "Biomedicine Degree",
     linkedIn: "https://www.linkedin.com/in/alejandro-vargas-campos",
     institutionalEmail: "vc202462582@alm.buap.mx",
     role: "Student",
@@ -79,7 +79,7 @@ export const collaborators: Collaborator[] = [
     avatar: LHPhoto,
     component: "Human Practices",
     fullName: "Leslie Monserrat Hernández Hernández",
-    degree: "Lic. en Medicina",
+    degree: "Medicine Degree",
     linkedIn: "https://www.linkedin.com/in/leslie-hernández-hernández-47340b362",
     institutionalEmail: "leslie.hernandezher@alumno.buap.mx",
     role: "Student",
@@ -90,10 +90,10 @@ export const collaborators: Collaborator[] = [
       "I choose medicine that listens, science that embraces, and knowledge that is shared",
   },
   {
-    avatar: MNPhoto,
+    avatar: MCPhoto,
     component: "Human Practices",
     fullName: "Mónica Alexa Cuautle Martínez",
-    degree: "Lic. en Biotecnología",
+    degree: "Biotechnology Degree",
     linkedIn: "https://www.linkedin.com/in/mónica-cuautle-12b46a28b-mtz",
     institutionalEmail: "monica.cuautlem@alumno.buap.mx",
     role: "Student",
@@ -101,18 +101,5 @@ export const collaborators: Collaborator[] = [
     profileDescription:
       "I have experience leading community focused projects, from environmental education to supporting small businesses as part of the Employers' Confederation of the Mexican Republic (CORPAMEX) student chapter. My current project aims to boost the production of mezcal agave through the characterization of native microorganisms, and studying sunflowers to retain heavy metals. I firmly believe that science can be leveraged to find practical solutions to societal challenges.",
     personalQuote: "Just flow — you’ll be surprised where you end up and who you meet",
-  },
-    {
-    avatar: AVCPhoto,
-    component: "Dry Lab",
-    fullName: "Adrián Jesús Alvarez Camacho",
-    degree: "Lic. en Medicina",
-    linkedIn: "https://www.linkedin.com/in/adrian-jesus-alvarez-camacho-9b99881b8/",
-    institutionalEmail: "adrian.alvarez@alumno.buap.mx",
-    role: "Student",
-    origin: "Puebla, Pue.",
-    profileDescription:
-      "estudiante de 1er semestre de biomedicina, que siempre ha sido consciete de los riesgos, las limitantes y los desafíos a los que se enfrenta el sector de la salúd. Con una profunda curiosidad por el cuerpo humano, sus mecanismos y como ayudarlo a mejorar su eficiencia. Participante en foros sobre la salud, la calidad de vida y el genoma humano a partir de las enfermedades y las reacciónes internas y con el ambiente, mutaciones y modificaciones. Siempre he sido una persona curiosa, con la dicha y la maldición de no terminar algo hasta que mi curiosidad sea saciada. A lo largo de mi corta vida, he podido descubrir que la ciencia no está hecha para solo ser replicada, sino también para ser cuestionada, negada y refutada, depende de cada uno que tanto anhelo hay para ayudar a la gente al tomar, en mi caso, mi responsabilidad como futuro biomedico.",
-    personalQuote: "todo es temporal",
   },
 ];
