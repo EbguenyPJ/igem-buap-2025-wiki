@@ -1,11 +1,11 @@
 import { Collaborator } from "@/types/collaborator";
 import MJPhoto from "@/assets/images/photos/MJ_collaborator.png";
-import EAPhoto from "@/assets/images/photos/EA_collaborator.png"
-import AVPhoto from "@/assets/images/photos/AV_collaborator.png"
-import MCPhoto from "@/assets/images/photos/MC_collaborator.jpg"
-import MRPhoto from "@/assets/images/photos/MR_collaborator.jpg"
-import LHPhoto from "@/assets/images/photos/LH_collaborator.png"
-import ARPhoto from "@/assets/images/photos/AR_collaborator.jpg"
+import EAPhoto from "@/assets/images/photos/EA_collaborator.png";
+import AVPhoto from "@/assets/images/photos/AV_collaborator.png";
+import MCPhoto from "@/assets/images/photos/MC_collaborator.jpg";
+import MRPhoto from "@/assets/images/photos/MR_collaborator.jpg";
+import LHPhoto from "@/assets/images/photos/LH_collaborator.png";
+import ARPhoto from "@/assets/images/photos/AR_collaborator.jpg";
 
 export const collaborators: Collaborator[] = [
   {

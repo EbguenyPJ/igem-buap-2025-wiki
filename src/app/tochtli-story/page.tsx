@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { ArrowLeft, ArrowRight, Home, Volume2, VolumeX } from "lucide-react"
 import { Link } from "react-router-dom"
+import iGemLogo from "@/assets/images/hp-images/igem-buap-logo.png"
 
 export default function TochtliStoryPage() {
   const [currentPanel, setCurrentPanel] = useState(0)
@@ -60,7 +61,7 @@ export default function TochtliStoryPage() {
           </Link>
 
           <div className="flex items-center space-x-3">
-            <img src="./igem-buap-logo.png" alt="iGEM BUAP Logo" width={40} height={40} />
+            <img src={iGemLogo} alt="iGEM BUAP Logo" width={40} height={40} />
             <h1 className="text-2xl font-bold text-[#292B60]">La Historia de Tochtli</h1>
           </div>
 

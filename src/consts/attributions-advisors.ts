@@ -1,12 +1,12 @@
 import { Advisor } from "@/types/advisor";
-import BTPhoto from "@/assets/images/photos/BT_advisor.jpeg"
-import JVPhoto from "@/assets/images/photos/JV_advisor.jpeg"
-import JZPhoto from "@/assets/images/photos/JZ_avisor.jpeg"
-import KAPhoto from "@/assets/images/photos/KA_advisor.jpeg"
-import JMPhoto from "@/assets/images/photos/JM_advisor.jpeg"
-import BVPhoto from "@/assets/images/photos/BV_advisor.jpeg"
-import EVPhoto from "@/assets/images/photos/EV_advisor.jpg"
-import EFPhoto from "@/assets/images/photos/EF_advisor.jpg"
+import BTPhoto from "@/assets/images/photos/BT_advisor.jpeg";
+import JVPhoto from "@/assets/images/photos/JV_advisor.jpeg";
+import JZPhoto from "@/assets/images/photos/JZ_avisor.jpeg";
+import KAPhoto from "@/assets/images/photos/KA_advisor.jpeg";
+import JMPhoto from "@/assets/images/photos/JM_advisor.jpeg";
+import BVPhoto from "@/assets/images/photos/BV_advisor.jpeg";
+import EVPhoto from "@/assets/images/photos/EV_advisor.jpg";
+import EFPhoto from "@/assets/images/photos/EF_advisor.jpg";
 
 export const advisors: Advisor[] = [
   {
