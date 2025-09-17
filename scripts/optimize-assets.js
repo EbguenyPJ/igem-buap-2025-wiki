@@ -23,7 +23,36 @@ const problematicFiles = [
   'src/assets/images/avatar/tochtli-adn.png',
   'src/assets/images/photos/LH_collaborator.png',
   'src/assets/images/other-files/SP-C_CompleteCDS.png',
-  'src/assets/images/photos/dry-lab/ADRIAN_ALVAREZ.png'
+  'src/assets/images/photos/dry-lab/ADRIAN_ALVAREZ.png',
+  // Archivos grandes adicionales identificados en el build
+  'src/assets/images/photos/collaborators/MR_collaborator.jpg',
+  'src/assets/images/photos/collaborators/MJ_collaborator.png',
+  'src/assets/images/photos/collaborators/EA_collaborator.png',
+  'src/assets/images/photos/collaborators/AV_collaborator.png',
+  'src/assets/images/avatar/tochtli-doubt.png',
+  'src/assets/images/avatar/tochtli-with-pichia.png',
+  'src/assets/images/photos/collaborators/AR_collaborator.jpg',
+  'src/assets/images/photos/collaborators/MC_collaborator.jpg',
+  'src/assets/images/avatar/tochtli-with-his-laptop.png',
+  'src/assets/images/avatar/tochtli-reading-book.png',
+  'src/assets/images/avatar/tochtli-introducing.png',
+  'src/assets/images/other-files/SurFactory.svg',
+  'src/assets/images/photos/advisors/BV_advisor.jpeg',
+  'src/assets/images/other-files/brand-guidelines.png',
+  'src/assets/images/avatar/tochtli-DRbNdklU.png',
+  'src/assets/images/avatar/tochtli-happy.png',
+  'src/assets/images/other-files/optimized-sequence.png',
+  'src/assets/images/other-files/pichiapastoris-capa.png',
+  'src/assets/images/photos/advisors/EV_advisor.jpg',
+  'src/assets/images/other-files/alveolos.png',
+  'src/assets/images/photos/advisors/KA_advisor.jpeg',
+  'src/assets/images/other-files/pulmones.png',
+  'src/assets/images/avatar/tochtli-grateful.png',
+  'src/assets/images/other-files/igem-buap-logo.png',
+  'src/assets/images/other-files/SP-A.png',
+  'src/assets/images/other-files/SP-B.png',
+  'src/assets/images/other-files/SP-C.png',
+  'src/assets/images/other-files/optimized-1.png'
 ];
 
 // Archivos de audio grandes
@@ -77,7 +106,7 @@ function optimizeAssets() {
       const stats = fs.statSync(filePath);
       const sizeKB = Math.round(stats.size / 1024);
       
-      if (sizeKB > 400) {
+      if (sizeKB > 200) {
         console.log(`📸 Optimizando imagen: ${path.basename(filePath)} (${sizeKB}KB)`);
         createPlaceholderImage(filePath);
         optimizedCount++;
@@ -91,7 +120,7 @@ function optimizeAssets() {
       const stats = fs.statSync(filePath);
       const sizeKB = Math.round(stats.size / 1024);
       
-      if (sizeKB > 150) {
+      if (sizeKB > 100) {
         console.log(`🎵 Optimizando audio: ${path.basename(filePath)} (${sizeKB}KB)`);
         createPlaceholderAudio(filePath);
         optimizedCount++;

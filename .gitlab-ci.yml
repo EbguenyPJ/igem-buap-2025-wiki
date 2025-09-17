@@ -19,10 +19,45 @@ pages:
     - find public -name "*.map" -delete  # Remove source maps to reduce size
     - rm -f public/BUAP1.png public/BUAP2.png  # Remove large files to reduce artifact size
     # Remove very large files to reduce artifact size (GitLab has 100MB limit)
-    - find public -name "*.png" -size +500k -delete
-    - find public -name "*.jpg" -size +500k -delete
-    - find public -name "*.jpeg" -size +500k -delete
-    - find public -name "*.mp3" -size +200k -delete
+    - find public -name "*.png" -size +300k -delete
+    - find public -name "*.jpg" -size +300k -delete
+    - find public -name "*.jpeg" -size +300k -delete
+    - find public -name "*.mp3" -size +100k -delete
+    - find public -name "*.pdf" -size +100k -delete
+    - find public -name "*.svg" -size +200k -delete
+    # Remove specific large files that are causing issues
+    - rm -f public/assets/MR_collaborator-*.jpg
+    - rm -f public/assets/MJ_collaborator-*.png
+    - rm -f public/assets/EA_collaborator-*.png
+    - rm -f public/assets/AV_collaborator-*.png
+    - rm -f public/assets/tochtli-doubt-*.png
+    - rm -f public/assets/tochtli-with-pichia-*.png
+    - rm -f public/assets/AR_collaborator-*.jpg
+    - rm -f public/assets/MC_collaborator-*.jpg
+    - rm -f public/assets/tochtli-with-his-laptop-*.png
+    - rm -f public/assets/tochtli-reading-book-*.png
+    - rm -f public/assets/tochtli-introducing-*.png
+    - rm -f public/assets/SurFactory-*.svg
+    - rm -f public/assets/BV_advisor-*.jpeg
+    - rm -f public/brand-guidelines.png
+    - rm -f public/assets/tochtli-DRbNdklU-*.png
+    - rm -f public/assets/tochtli-happy-*.png
+    - rm -f public/assets/optimized-sequence-*.png
+    - rm -f public/assets/pichiapastoris-capa-*.png
+    - rm -f public/assets/EV_advisor-*.jpg
+    - rm -f public/assets/alveolos-*.png
+    - rm -f public/assets/KA_advisor-*.jpeg
+    - rm -f public/assets/pulmones-*.png
+    - rm -f public/assets/tochtli-grateful-*.png
+    - rm -f public/assets/TochtliSpeech3-*.mp3
+    - rm -f public/igem-buap-logo.png
+    - rm -f public/assets/SP-A-*.png
+    - rm -f public/assets/SP-B-*.png
+    - rm -f public/assets/TochtliSpeech6-*.mp3
+    - rm -f public/assets/SP-C-*.png
+    - rm -f public/assets/TochtliSpeech5-*.mp3
+    - rm -f public/assets/test-*.pdf
+    - rm -f public/assets/optimized-1-*.png
     # Show final artifact size
     - echo "Artifact size after cleanup:"
     - du -sh public/
