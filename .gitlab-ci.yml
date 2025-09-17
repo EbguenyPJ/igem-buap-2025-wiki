@@ -40,6 +40,7 @@ pages:
     - rm -f public/assets/SurFactory-*.svg
     - rm -f public/assets/BV_advisor-*.jpeg
     - rm -f public/brand-guidelines.png
+    # - rm -f public/talavera-background.jpg  # Comentado: este archivo se usa como fondo en la página principal
     - rm -f public/assets/tochtli-DRbNdklU-*.png
     - rm -f public/assets/tochtli-happy-*.png
     - rm -f public/assets/optimized-sequence-*.png
@@ -50,7 +51,7 @@ pages:
     - rm -f public/assets/pulmones-*.png
     - rm -f public/assets/tochtli-grateful-*.png
     - rm -f public/assets/TochtliSpeech3-*.mp3
-    - rm -f public/igem-buap-logo.png
+    # - rm -f public/igem-buap-logo.png  # Comentado: este archivo es necesario para el logo principal
     - rm -f public/assets/SP-A-*.png
     - rm -f public/assets/SP-B-*.png
     - rm -f public/assets/TochtliSpeech6-*.mp3

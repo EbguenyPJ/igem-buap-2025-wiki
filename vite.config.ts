@@ -7,7 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 // https://vitejs.dev/config/
 export default () => {
   const env = loadEnv("dev", process.cwd());
-  const teamName = env.VITE_TEAM_NAME || "team-slug";
+  const teamName = env.VITE_TEAM_NAME || "buap-puebla";
   return defineConfig({
     base: `/${stringToSlug(teamName)}/`,
     plugins: [react(), tailwindcss()],

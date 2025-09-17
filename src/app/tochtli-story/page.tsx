@@ -60,7 +60,7 @@ export default function TochtliStoryPage() {
           </Link>
 
           <div className="flex items-center space-x-3">
-            <img src="/igem-buap-logo.png" alt="iGEM BUAP Logo" width={40} height={40} />
+            <img src="./igem-buap-logo.png" alt="iGEM BUAP Logo" width={40} height={40} />
             <h1 className="text-2xl font-bold text-[#292B60]">La Historia de Tochtli</h1>
           </div>
 

@@ -1,3 +1,3 @@
 export function IGemLogo() {
-  return <img src="./iGem-buap.webp" alt="iGem BUAP Logo" className="h-16" />;
+  return <img src="./igem-buap-logo.png" alt="iGem BUAP Logo" className="h-16" />;
 }
