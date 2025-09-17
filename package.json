@@ -5,10 +5,12 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "build:optimized": "node scripts/optimize-assets.js && vite build",
     "dev": "vite",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "optimize": "node scripts/optimize-assets.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",

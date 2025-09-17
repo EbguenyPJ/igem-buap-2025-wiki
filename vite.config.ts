@@ -16,5 +16,20 @@ export default () => {
         "@": path.resolve(__dirname, "./src"),
       },
     },
+    build: {
+      // Optimize chunk size
+      rollupOptions: {
+        output: {
+          manualChunks: {
+            vendor: ['react', 'react-dom'],
+            ui: ['@radix-ui/react-dialog', '@radix-ui/react-dropdown-menu', '@radix-ui/react-tabs'],
+          },
+        },
+      },
+      // Increase chunk size warning limit
+      chunkSizeWarningLimit: 1000,
+      // Optimize assets
+      assetsInlineLimit: 4096, // Inline assets smaller than 4kb
+    },
   });
 };

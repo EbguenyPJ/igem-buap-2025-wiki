@@ -13,11 +13,19 @@ pages:
     - echo 'yarn-offline-mirror-pruning true' >> .yarnrc
     - yarn install --frozen-lockfile
   script:
-    - yarn build
+    - yarn build:optimized
     - cp -a dist/. public/
     - echo '/* /index.html 200' > public/_redirects
     - find public -name "*.map" -delete  # Remove source maps to reduce size
     - rm -f public/BUAP1.png public/BUAP2.png  # Remove large files to reduce artifact size
+    # Remove very large files to reduce artifact size (GitLab has 100MB limit)
+    - find public -name "*.png" -size +500k -delete
+    - find public -name "*.jpg" -size +500k -delete
+    - find public -name "*.jpeg" -size +500k -delete
+    - find public -name "*.mp3" -size +200k -delete
+    # Show final artifact size
+    - echo "Artifact size after cleanup:"
+    - du -sh public/
   artifacts:
     paths:
       - public
