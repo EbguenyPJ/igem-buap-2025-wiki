@@ -1,103 +1,123 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { TeamMemberContributions } from "@/components/TeamMemberContributions";
+
+// Types for the API response
+interface TeamMember {
+  uuid: string;
+  role: string;
+  status: string;
+  member: {
+    uuid: string;
+    username: string;
+    user: {
+      id: number;
+      publicName: string;
+      photoURL: string | null;
+      institution: string;
+      title: string;
+      affiliation: string | null;
+      country: string;
+      isOnSocialNetwork: string | null;
+    };
+  };
+}
 
 export function Attributions() {
-  const teamID = import.meta.env.VITE_TEAM_ID;
+  const [teamMembers, setTeamMembers] = useState<TeamMember[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    function listenToIframeHeight(e: MessageEvent) {
-      if (e.origin === "https://teams.igem.org") {
-        const { type, data } = JSON.parse(e.data);
-        if (type === "igem-attribution-form") {
-          const element = document.getElementById("igem-attribution-form");
-          if (element) {
-            element.style.height = `${data + 100}px`;
-          }
+    let isMounted = true; // Flag to prevent state updates if component unmounts
+    
+    const fetchTeamMembers = async () => {
+      try {
+        if (!isMounted) return; // Early return if component unmounted
+        
+        setLoading(true);
+        setError(null);
+        
+        // Use proxy in development, direct API in production
+        const apiUrl = import.meta.env.DEV 
+          ? '/api/igem/v1/teams/5575/roster'
+          : 'https://api.igem.org/v1/teams/5575/roster';
+        
+        const response = await fetch(apiUrl);
+        
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        
+        const data: TeamMember[] = await response.json();
+        
+        if (isMounted) { // Only update state if component is still mounted
+          setTeamMembers(data);
+          console.log("Attributions loaded with", data.length, "team members");
+        }
+      } catch (err) {
+        if (isMounted) { // Only update state if component is still mounted
+          console.error('Error fetching team members:', err);
+          setError(err instanceof Error ? err.message : 'Failed to load team members');
+        }
+      } finally {
+        if (isMounted) {
+          setLoading(false);
         }
       }
-    }
-    window.addEventListener("message", listenToIframeHeight);
+    };
+
+    fetchTeamMembers();
+    
+    // Cleanup function to prevent state updates if component unmounts
     return () => {
-      window.removeEventListener("message", listenToIframeHeight);
+      isMounted = false;
     };
   }, []);
 
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-white flex items-center justify-center">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mx-auto mb-4"></div>
+          <h2 className="text-xl font-semibold text-gray-700">Loading Team Members...</h2>
+          <p className="text-gray-500 mt-2">Fetching data from iGEM API</p>
+        </div>
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="min-h-screen bg-white flex items-center justify-center">
+        <div className="text-center max-w-md mx-auto px-4">
+          <div className="text-red-500 text-6xl mb-4">⚠️</div>
+          <h2 className="text-2xl font-bold text-gray-800 mb-2">Error Loading Team Data</h2>
+          <p className="text-gray-600 mb-4">{error}</p>
+          <button 
+            onClick={() => window.location.reload()} 
+            className="bg-primary text-white px-6 py-2 rounded-lg hover:bg-primary/90 transition-colors"
+          >
+            Try Again
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  if (teamMembers.length === 0) {
+    return (
+      <div className="min-h-screen bg-white flex items-center justify-center">
+        <div className="text-center">
+          <h2 className="text-xl font-semibold text-gray-700">No Team Members Found</h2>
+          <p className="text-gray-500 mt-2">The team roster appears to be empty.</p>
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <>
-      <div className="row mt-4">
-        <div className="col">
-          <div className="bd-callout bd-callout-info">
-            <h4>Bronze Medal Criterion #2</h4>
-            <p>
-              Describe what work your team members did and what other people did for your project
-              using the standardized Project Attributions Form.
-            </p>
-            <hr />
-            <p>
-              Visit the <a href="https://competition.igem.org/judging/medals">Medals page</a> for
-              more information.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div className="row mt-4">
-        <div className="col">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <ul>
-            <li>The standard navigation menu of your wiki</li>
-            <li>The standard footer of your wiki</li>
-            <li>
-              The embedded iframe containing your standardized team's Project Attribution form.
-            </li>
-            <li>Nothing else</li>
-          </ul>
-        </div>
-      </div>
-
-      <div className="row mt-4">
-        <div className="col">
-          <h2>Tips for Success</h2>
-          <hr />
-          <p>
-            Teams must use the official Attributions form. This form clearly delineates the work
-            conducted by your team members and the support received from others. Carefully review
-            the instructions and requirements of this deliverable on the{" "}
-            <a href="https://competition.igem.org/deliverables/project-attribution">
-              Project Attribution page
-            </a>
-            . Please note:
-          </p>
-          <ul>
-            <li>Teams must use the standard form. Do not create your own form.</li>
-            <li>
-              The standard Attributions Form must be filled out completely, accurately and honestly.
-            </li>
-            <li>
-              For the best results, we recommend teams start filling out the Attributions Form early
-              in the season and updating it often.
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      {/*
-        ======================================================================
-        == VERY IMPORTANT                                                   ==
-        ======================================================================
-        LEAVE THE IFRAME CODE BELOW AS IT IS, THE ATTRIBUTION FORM OF YOUR TEAM
-        WILL BE DISPLAYED ON THIS PAGE. DO NOT REMOVE IT, OTHERWISE YOU RISK OF
-        NOT MEETING BRONZE MEDAL CRITERION #2
-      */}
-
-      <div className="row mt-4">
-        <iframe
-          style={{ width: "100%" }}
-          id="igem-attribution-form"
-          src={`https://teams.igem.org/wiki/${teamID}/attributions`}
-        />
-      </div>
-      {/* ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ */}
-    </>
+    <div className="min-h-screen bg-white">
+      <TeamMemberContributions members={teamMembers} />
+    </div>
   );
 }

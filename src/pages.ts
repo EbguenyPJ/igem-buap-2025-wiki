@@ -1,6 +1,5 @@
 import {
-  Advisors,
-  Collaborators,
+  Attributions,
   Description,
   DryLab,
   Education,
@@ -14,7 +13,6 @@ import {
   Overview,
   Parts,
   Project,
-  Sponsors,
   Us,
   WetLab,
 } from "@/contents";
@@ -30,29 +28,10 @@ export const pages: (Page | Folder)[] = [
   },
   {
     name: "Attributions",
-    folder: [
-      {
-        name: "Advisors",
-        title: "Principal Researchers",
-        path: "/advisors",
-        component: Advisors,
-        lead: "This page is dedicated to introducing the individuals who made our iGEM project possible. Here, you'll find information about our team members, instructors, and advisors.",
-      },
-      {
-        name: "Collaborators",
-        title: "Collaborators",
-        path: "/collaborators",
-        component: Collaborators,
-        lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
-      },
-      {
-        name: "Sponsors",
-        title: "Sponsors",
-        path: "/sponsors",
-        component: Sponsors,
-        lead: "Accurate attribution is essential in the iGEM Competition. It ensures that the judges can properly assess your team's contributions and recognize the support provided by external collaborators. This page is dedicated to fulfilling the Attributions requirement for judging.",
-      },
-    ],
+    title: "Attributions",
+    path: "/attributions",
+    component: Attributions,
+    lead: "Hola attributions",
   },
   {
     name: "Team",
