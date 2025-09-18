@@ -145,14 +145,25 @@ export function Attributions() {
         setLoading(true);
         setError(null);
         
-        // Fetch both attribution form and roster data using local proxy
-        const attributionUrl = '/api/igem/v1/teams/5575/team-submissions/attribution-form';
-        const rosterUrl = '/api/igem/v1/teams/5575/roster';
+        // Fetch both attribution form and roster data
+        // Use proxy in development, direct API in production
+        const isDevelopment = import.meta.env.DEV;
+        const baseUrl = isDevelopment ? '/api/igem' : 'https://api.igem.org';
+        const attributionUrl = `${baseUrl}/v1/teams/5575/team-submissions/attribution-form`;
+        const rosterUrl = `${baseUrl}/v1/teams/5575/roster`;
         
+        // Prepare fetch options for production (CORS headers)
+        const fetchOptions = isDevelopment ? {} : {
+          headers: {
+            'Accept': 'application/json',
+            'User-Agent': 'iGEM-BUAP-Puebla/1.0'
+          }
+        };
+
         // Fetch both APIs in parallel
         const [attributionResponse, rosterResponse] = await Promise.all([
-          fetch(attributionUrl),
-          fetch(rosterUrl)
+          fetch(attributionUrl, fetchOptions),
+          fetch(rosterUrl, fetchOptions)
         ]);
         
         if (!attributionResponse.ok || !rosterResponse.ok) {
