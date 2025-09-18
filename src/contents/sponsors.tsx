@@ -1,4 +1,4 @@
-import tochtliGratefulAvatar from "@/assets/images/avatar/tochtli-grateful.png";
+const tochtliGratefulAvatar = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-grateful.webp";
 import { SponsorCard } from "@/components/attributions/SponsorCard";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 import { sponsors } from "@/consts/attributions-sponsors";

@@ -1,6 +1,6 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { BookOpen, Users, Trophy } from "lucide-react";
-import tochtliImg from "@/assets/images/hp-images/tochtli.png";
+const tochtliImg = "https://static.igem.wiki/teams/5575/wikisresource/tochtli.webp";
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 

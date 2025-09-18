@@ -1,12 +1,12 @@
 import { Team } from "@/types/team";
 
-// Dry Lab Photos
-import enyGuzmanPhoto from "@/assets/images/photos/dry-lab/ENYA_GUZMAN.png";
-import jullettHerreraPhoto from "@/assets/images/photos/dry-lab/JULLETT_HERRERA.png";
-import tonantzinMorenoPhoto from "@/assets/images/photos/dry-lab/TONANTZIN_MORENO.png";
-import emmanuelAyalaPhoto from "@/assets/images/photos/dry-lab/EMMANUEL_AYALA.png";
-import mariaJuarezPhoto from "@/assets/images/photos/dry-lab/MARIA_JUAREZ.png";
-import adrianAlvarezPhoto from "@/assets/images/photos/dry-lab/ADRIAN_ALVAREZ.png";
+// Dry Lab Photos - replaced with iGEM URLs
+const enyGuzmanPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/enya-guzman.webp";
+const jullettHerreraPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/jullett-herrera.webp";
+const tonantzinMorenoPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/tonantzin-moreno.webp";
+const emmanuelAyalaPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/emmanuel-ayala.webp";
+const mariaJuarezPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/maria-juarez.webp";
+const adrianAlvarezPhoto = "https://static.igem.wiki/teams/5575/wikisresource/teamdl/adrian-alvarez.webp";
 
 export const TEAMS_MEMBERS: Team[] = [
   {
@@ -15,7 +15,7 @@ export const TEAMS_MEMBERS: Team[] = [
       "https://res.cloudinary.com/dgmsevscb/image/upload/v1754524174/human-practices_p8nw8e.png",
     members: [
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/mariana-hernandez.webp",
         name: "Mariana Hernandez Cruz",
         career: "Lic. en Medicina",
         linkedinUrl: "https://www.linkedin.com/in/mari-hdez-320520317/",
@@ -27,7 +27,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Enjoy the journey",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/leilani-morales.webp",
         name: "Leilani Morales Serrano",
         career: "Lic.en Medicina",
         linkedinUrl: "www.linkedin.com/in/lei-serrano-953b11362",
@@ -40,7 +40,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "Every moment has its time, and everything that is desired under the sky has its hour.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/leslie.webp",
         name: "Leslie Monserrat Hernández Hernández",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/leslie-hernández-hernández-47340b362",
@@ -53,7 +53,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "I choose medicine that listens, science that embraces, and knowledge that is shared.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/monica-alexa.webp",
         name: "Mónica Alexa Cuautle Martínez",
         career: "Lic. en Biotecnología",
         linkedinUrl: "https://www.linkedin.com/in/mónica-cuautle-12b46a28b-mtz",
@@ -65,7 +65,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Just flow — you'll be surprised where you end up and who you meet.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/laura.webp",
         name: "Laura Jazmín Hernández Aguirre",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -78,7 +78,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Breathe, one step at a time.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/julio-cesar.webp",
         name: "Julio Cesar Bello Aguilar",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/julio-cesar-bello-aguilar-676662330",
@@ -90,7 +90,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "What do you look like, when you're nude?",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/yoadid-altamirano.webp",
         name: "Yoadid Altamirano Angeles",
         career: "Lic. en Biomedicina",
         linkedinUrl: "www.linkedin.com/in/yoadid-altamirano-ageles-6b834135b",
@@ -102,7 +102,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Nothing lasts forever.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/maria-fernanda.webp",
         name: "María Fernanda López Ramírez",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -114,19 +114,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "I hold an international certification that specializes in basic pathophysiology, metabolic pathways, and health coaching. I believe it's essential to understand the adverse effects of chemical compounds and drugs as well as their impact on public health.",
         personalQuote: "Sometimes I can believe six impossible things before breakfast.",
       },
-      {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
-        name: "César Antonio Cházari Ortega",
-        career: "Lic. en Biomedicina",
-        linkedinUrl:
-          "https://www.linkedin.com/in/c%C3%A9sar-chazari-ortega-5b068930a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
-        email: "chazaricesar44@gmail.com",
-        role: "Student",
-        location: "Puebla, Puebla",
-        academicProfile:
-          "A 4th semester Biomedical Science student passionate about microbiology, physiology, and laboratory work. Keen on understanding infections and their pathophysiology, with a strong interest in biochemistry and cell biology. Actively involved in the EMBS board and has completed training in bacterial transformation, further fueling enthusiasm for clinical lab techniques.",
-        personalQuote: "Everything has a solution, except death.",
-      },
+      
     ],
   },
   {
@@ -134,7 +122,7 @@ export const TEAMS_MEMBERS: Team[] = [
     logoUrl: "https://res.cloudinary.com/dgmsevscb/image/upload/v1754524174/project_tkm8yv.png",
     members: [
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamproject/aide-michelle.webp",
         name: "Aide Michelle Cuellar Huerta",
         career: "Lic. en Medicina",
         linkedinUrl: "https://www.linkedin.com/in/aide-michelle-cuellar-huerta-698b99150/",
@@ -146,7 +134,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "The power to make your dreams come true is within you.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamproject/vanessa-lopez.webp",
         name: "Vanessa López Navarro",
         career: "Lic. en Medicina",
         linkedinUrl: "www.linkedin.com/in/vanessa-l-navarro-902a73224",
@@ -158,7 +146,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "To live the good life and to give the good life.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamproject/lidia-gomez.webp",
         name: "Lidia Gómez Patiño",
         career: "Lic. en Ingenieria Mecánica y Eléctrica",
         linkedinUrl:
@@ -171,7 +159,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Life is not a problem to be solved but a reality to be experienced.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamproject/yarely.webp",
         name: "Yarely Cruz España",
         career: "Lic. en Biomedicina",
         linkedinUrl:
@@ -205,7 +193,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "Giving up a momentary pleasure to build something greater is not missing out on anything.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamdl/megan-tineo.webp",
         name: "Megan del Valle Tineo González",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/megan-tineo-gonzález-0041972b8",
@@ -284,7 +272,7 @@ export const TEAMS_MEMBERS: Team[] = [
     logoUrl: "https://res.cloudinary.com/dgmsevscb/image/upload/v1754524175/wet-lab_dip9co.png",
     members: [
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/yered-rojas.webp",
         name: "Angel Yered Rodríguez Rojas",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/yered-rodr%C3%ADguez-rojas-4970b2290/",
@@ -296,7 +284,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "If I'm asked what love is, I will speak of you all.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/valeria-loza.webp",
         name: "Valeria Helena Loza Gaspar",
         career: "Lic en Biotecnología",
         linkedinUrl: "https://www.linkedin.com/in/valeria-helena-loza-gaspar-746a8a356/",
@@ -308,7 +296,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Start again, with more strength.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/pilar.webp",
         name: "Pilar Andrea Villalobos Ariza",
         career: "Lic en Biotecnología",
         linkedinUrl:
@@ -321,7 +309,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "It is not our abilities that define us, but our decisions.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/lya-torres.webp",
         name: "Lya Itzel Torres Sánchez",
         career: "Lic. en Biotecnología",
         linkedinUrl:
@@ -334,7 +322,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "To live for the hope of it all.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/diana-rosalba.webp",
         name: "Diana Rosalba Sánchez Hernández",
         career: "Lic. en Biología",
         linkedinUrl:
@@ -347,7 +335,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Lust for life.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/lucina-tecuapetla.webp",
         name: "Lucina del Carmen Tecuapetla Medina",
         career: "Lic. Biotecnologia",
         email: "lucinatecuapetlamedina@gmail.com",
@@ -370,7 +358,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "As long as one is alive, one must love as much as possible.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/mariana-ramos.webp",
         name: "Mariana Ramos Ramirez",
         career: "Lic. en biomedicina",
         linkedinUrl:
@@ -383,7 +371,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "It does not do to dwell on dreams and forget to live.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/ariadna.webp",
         name: "Ariadna Aurora Rodríguez Santiago",
         career: "Lic. en biotecnología",
         linkedinUrl:
@@ -396,7 +384,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "Authenticity and essence in everything you do.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/alejandro-vargas.webp",
         name: "Alejandro Vargas Campos",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/alejandro-vargas-campos",

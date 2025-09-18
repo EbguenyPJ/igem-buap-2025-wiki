@@ -1,12 +1,13 @@
-import tochtliHappyAvatar from "@/assets/images/avatar/tochtli-happy.png";
-import tochtliDeflatingBalloon from "@/assets/images/avatar/tochtli-deflating-balloon.png";
-import tochtliInflatingBallon from "@/assets/images/avatar/tochtli-inflating-balloon.png";
-import pulmones from "@/assets/images/draws/pulmones.png";
-import alveolos from "@/assets/images/draws/alveolos.png";
-import tochtliADN from "@/assets/images/avatar/tochtli-adn.png";
-import pichiaPastoris from "@/assets/images/draws/pichiapastoris-capa.png";
-import tochtliWithHisLaptop from "@/assets/images/avatar/tochtli-with-his-laptop.png";
-import tochtliWithPichia from "@/assets/images/avatar/tochtli-with-pichia.png";
+// HOME section images replaced with iGEM URLs
+const tochtliHappyAvatar = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-happy.webp";
+const tochtliDeflatingBalloon = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-deflating-balloon.webp";
+const tochtliInflatingBallon = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-inflating-balloon.webp";
+const pulmones = "https://static.igem.wiki/teams/5575/wikisresource/pulmones.webp";
+const alveolos = "https://static.igem.wiki/teams/5575/wikisresource/alveolos.webp";
+const tochtliADN = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-adn.webp";
+const pichiaPastoris = "https://static.igem.wiki/teams/5575/wikisresource/pichiapastoris-capa.webp";
+const tochtliWithHisLaptop = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-his-laptop.webp";
+const tochtliWithPichia = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-pichia.webp";
 
 import tochtliSpeech1 from "@/assets/audios/TochtliSpeech1.mp3";
 import tochtliSpeech2 from "@/assets/audios/TochtliSpeech2.mp3";

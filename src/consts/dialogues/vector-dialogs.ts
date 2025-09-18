@@ -1,17 +1,18 @@
-import tochtliDoubt from "@/assets/images/avatar/tochtli-doubt.png";
-import tochtliSmart from "@/assets/images/avatar/tochtli-smart.png";
-import tochtliADN from "@/assets/images/avatar/tochtli-adn.png";
-import tochtliWithHisLaptop from "@/assets/images/avatar/tochtli-with-his-laptop.png";
-import tochtliWithHisBook from "@/assets/images/avatar/tochtli-reading-book.png";
-import SPC_CDS from "@/assets/images/other-files/SP-C_CompleteCDS.png";
-import tochtliHappy from "@/assets/images/avatar/tochtli-happy.png";
-import aminoacidTraduction from "@/assets/images/other-files/aminoacid-traduction.png";
-import optimizedSequence from "@/assets/images/other-files/optimized-sequence.png";
-import optimizedSequence1 from "@/assets/images/other-files/optimized-1.png";
-import optimizedSequence2 from "@/assets/images/other-files/optimized-2.png";
-import SP_A from "@/assets/images/other-files/SP-A.png";
-import SP_B from "@/assets/images/other-files/SP-B.png";
-import SP_C from "@/assets/images/other-files/SP-C.png";
+// Design/Vector images replaced with iGEM URLs
+const tochtliDoubt = "https://static.igem.wiki/teams/5575/wikisresource/designvector/tochtli-doubt.webp";
+const tochtliSmart = "https://static.igem.wiki/teams/5575/wikisresource/designvector/tochtli-smart.webp";
+const tochtliADN = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-adn.webp";
+const tochtliWithHisLaptop = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-his-laptop.webp";
+const tochtliWithHisBook = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-reading-book.webp";
+const SPC_CDS = "https://static.igem.wiki/teams/5575/wikisresource/designvector/sp-c-complete-cds.webp";
+const tochtliHappy = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-happy.webp";
+const aminoacidTraduction = "https://static.igem.wiki/teams/5575/wikisresource/designvector/aminoacid-traduction.webp";
+const optimizedSequence = "https://static.igem.wiki/teams/5575/wikisresource/designvector/optimized-sequence.webp";
+const optimizedSequence1 = "https://static.igem.wiki/teams/5575/wikisresource/designvector/optimized-1.webp";
+const optimizedSequence2 = "https://static.igem.wiki/teams/5575/wikisresource/designvector/optimized-2.webp";
+const SP_A = "https://static.igem.wiki/teams/5575/wikisresource/designvector/sp-a.webp";
+const SP_B = "https://static.igem.wiki/teams/5575/wikisresource/designvector/sp-b.webp";
+const SP_C = "https://static.igem.wiki/teams/5575/wikisresource/designvector/sp-c.webp";
 
 
 

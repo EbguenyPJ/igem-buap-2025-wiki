@@ -1,7 +1,7 @@
 import { Member } from "@/types/member";
 import { Badge } from "@/components/ui/badge";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
-import tochtliWithPichia from "@/assets/images/avatar/tochtli-with-pichia.png";
+const tochtliWithPichia = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-pichia.webp";
 
 export function MemberCard({ name, avatarUrl, personalQuote, academicProfile, ...rest }: Member) {
   return (

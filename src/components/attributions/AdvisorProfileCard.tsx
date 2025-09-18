@@ -2,7 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Advisor } from "@/types/advisor";
 import { MailIcon } from "lucide-react";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
-import tochtliIntroducing from "@/assets/images/avatar/tochtli-introducing.png";
+const tochtliIntroducing = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-introducing.webp";
 
 export function AdvisorProfileCard({ name, semblance, avatar, email }: Advisor) {
   return (

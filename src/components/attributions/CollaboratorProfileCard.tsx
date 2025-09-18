@@ -2,7 +2,7 @@ import { Badge } from "@/components/ui/badge";
 import { Collaborator } from "@/types/collaborator";
 import { MailIcon } from "lucide-react";
 
-import tochtliWithPichia from "@/assets/images/avatar/tochtli-with-pichia.png";
+const tochtliWithPichia = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-pichia.webp";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 
 export function CollaboratorProfileCard({
