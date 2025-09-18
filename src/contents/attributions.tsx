@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { TeamMemberContributions } from "@/components/TeamMemberContributions";
+import { ExternalContributions } from "@/components/ExternalContributions";
+import { Timeline } from "@/components/Timeline";
 
-// Types for the deliverables API response
-interface DeliverablesResponse {
+// Types for the attribution API response (new structure)
+interface AttributionResponse {
   uuid: string;
   shortUUID: string;
   type: string;
@@ -11,7 +13,7 @@ interface DeliverablesResponse {
   created: string;
   value: {
     external: ExternalContributor[];
-    timeline: any;
+    timeline: TimelineData;
     teamMembers: TeamMemberContribution[];
   };
   lastEditedBy: string;
@@ -27,6 +29,21 @@ interface ExternalContributor {
   relationshipToTeam: string;
 }
 
+interface TimelineItem {
+  end: string;
+  start: string;
+  total: number;
+  actualTotal: number;
+}
+
+interface TimelineData {
+  wiki: TimelineItem;
+  dryLab: TimelineItem;
+  wetLab: TimelineItem;
+  recruit: TimelineItem;
+  development: TimelineItem;
+}
+
 interface TeamMemberContribution {
   tasks: string[];
   specificTasks: string;
@@ -38,6 +55,8 @@ interface TeamMember {
   uuid: string;
   role: string;
   status: string;
+  tasks?: string[];
+  specificTasks?: string;
   member: {
     uuid: string;
     username: string;
@@ -54,10 +73,7 @@ interface TeamMember {
   };
 }
 
-// Function to generate profile photo URL from UUID
-const generateProfilePhotoUrl = (uuid: string): string => {
-  return `https://static.igem.org/websites/accounts/profile/${uuid}/1741723047744`;
-};
+
 
 // Function to convert attribution data to team member format using roster data
 const convertAttributionToTeamMemberWithRoster = (
@@ -74,7 +90,7 @@ const convertAttributionToTeamMemberWithRoster = (
       user: {
         id: rosterMember?.member?.user?.id || 0,
         publicName: rosterMember?.member?.user?.publicName || 'Unknown Member',
-        photoURL: rosterMember?.member?.user?.photoURL || generateProfilePhotoUrl(contribution.teamRosterUUID),
+        photoURL: rosterMember?.member?.user?.photoURL || null,
         institution: rosterMember?.member?.user?.institution || 'Benemérita Universidad Autónoma de Puebla',
         title: rosterMember?.member?.user?.title || 'Student',
         affiliation: rosterMember?.member?.user?.affiliation || 'student',
@@ -82,6 +98,9 @@ const convertAttributionToTeamMemberWithRoster = (
         isOnSocialNetwork: rosterMember?.member?.user?.isOnSocialNetwork || null,
       },
     },
+    // Add tasks and specific tasks from attribution
+    tasks: contribution.tasks,
+    specificTasks: contribution.specificTasks,
   };
 };
 
@@ -111,6 +130,8 @@ const sortTeamMembersByHierarchy = (members: TeamMember[]): TeamMember[] => {
 
 export function Attributions() {
   const [teamMembers, setTeamMembers] = useState<TeamMember[]>([]);
+  const [externalContributors, setExternalContributors] = useState<ExternalContributor[]>([]);
+  const [timeline, setTimeline] = useState<TimelineData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -124,10 +145,9 @@ export function Attributions() {
         setLoading(true);
         setError(null);
         
-        // Fetch both attribution form and roster data
+        // Fetch both attribution form and roster data using local proxy
         const attributionUrl = '/api/igem/v1/teams/5575/team-submissions/attribution-form';
-        
-        const rosterUrl = '/api/igem/v1/teams/5575/roster'
+        const rosterUrl = '/api/igem/v1/teams/5575/roster';
         
         // Fetch both APIs in parallel
         const [attributionResponse, rosterResponse] = await Promise.all([
@@ -139,20 +159,22 @@ export function Attributions() {
           throw new Error(`HTTP error! Attribution: ${attributionResponse.status}, Roster: ${rosterResponse.status}`);
         }
         
-        const [attributionData, rosterData]: [DeliverablesResponse[], any[]] = await Promise.all([
+        const [attributionData, rosterData]: [AttributionResponse[], any[]] = await Promise.all([
           attributionResponse.json(),
           rosterResponse.json()
         ]);
         
         if (isMounted) { // Only update state if component is still mounted
-          // Debug: Log the data structures
-          console.log("Deliverables API Response:", attributionData);
-          console.log("Roster API Response:", rosterData);
           
-          // The deliverables API returns an array with attribution form data
+          // The attribution API returns an array with a single object
           // Check if attribution data has the expected structure
-          if (!Array.isArray(attributionData) || !attributionData[0] || !attributionData[0].value || !attributionData[0].value.teamMembers) {
-            throw new Error("Invalid deliverables API response structure");
+          if (!attributionData || !Array.isArray(attributionData) || attributionData.length === 0) {
+            throw new Error("Invalid attribution API response structure - expected array");
+          }
+          
+          const attributionForm = attributionData[0]; // Get the first (and only) object
+          if (!attributionForm || !attributionForm.value || !attributionForm.value.teamMembers) {
+            throw new Error("Invalid attribution form structure");
           }
           
           // Create a map of roster members by UUID for quick lookup
@@ -161,19 +183,39 @@ export function Attributions() {
             rosterMap.set(member.uuid, member);
           });
           
-          // Get team members from the deliverables form (first item in array)
-          const teamMemberContributions = attributionData[0].value.teamMembers;
+          // Get team members from the attribution form
+          const teamMemberContributions = attributionForm.value.teamMembers;
           
-          // Convert attribution data to team member format, enriched with roster data
-          const convertedMembers: TeamMember[] = teamMemberContributions.map((contribution: TeamMemberContribution) => {
+          // Get external contributors from the attribution form
+          const externalContributions = attributionForm.value.external || [];
+          
+          // Get timeline data from the attribution form
+          const timelineData = attributionForm.value.timeline;
+          
+          // First, create members from attribution data (those with specific contributions)
+          const attributionMembers: TeamMember[] = teamMemberContributions.map((contribution: TeamMemberContribution) => {
             const rosterMember = rosterMap.get(contribution.teamRosterUUID);
             return convertAttributionToTeamMemberWithRoster(contribution, rosterMember);
           });
           
+          // Only use members who have attribution data - no hardcoded fallbacks
+          // This ensures we only show real data from the API
+          const convertedMembers = attributionMembers;
+          
+          // Log warning if some roster members don't have attribution data
+          const attributionUUIDs = new Set(teamMemberContributions.map(c => c.teamRosterUUID));
+          const missingMembers = rosterData.filter((rosterMember: any) => !attributionUUIDs.has(rosterMember.uuid));
+          
+          if (missingMembers.length > 0) {
+            console.warn(`Warning: ${missingMembers.length} roster members don't have attribution data:`, 
+              missingMembers.map(m => m.member.user.publicName));
+          }
+          
           // Sort team members by hierarchy before setting state
           const sortedData = sortTeamMembersByHierarchy(convertedMembers);
           setTeamMembers(sortedData);
-          console.log("Attributions loaded with", sortedData.length, "team members");
+          setExternalContributors(externalContributions);
+          setTimeline(timelineData);
         }
       } catch (err) {
         if (isMounted) { // Only update state if component is still mounted
@@ -239,6 +281,8 @@ export function Attributions() {
   return (
     <div className="min-h-screen bg-white">
       <TeamMemberContributions members={teamMembers} />
+      <ExternalContributions contributors={externalContributors} />
+      {timeline && <Timeline timeline={timeline} />}
     </div>
   );
 }

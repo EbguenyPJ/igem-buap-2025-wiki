@@ -16,6 +16,20 @@ export default () => {
         "@": path.resolve(__dirname, "./src"),
       },
     },
+    server: {
+      proxy: {
+        '/api/igem': {
+          target: 'https://api.igem.org',
+          changeOrigin: true,
+          rewrite: (path) => path.replace(/^\/api\/igem/, ''),
+          secure: true,
+          headers: {
+            'Accept': 'application/json',
+            'User-Agent': 'iGEM-BUAP-Puebla/1.0'
+          }
+        }
+      }
+    },
     build: {
       // Optimize chunk size
       rollupOptions: {

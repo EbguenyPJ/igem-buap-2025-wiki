@@ -5,6 +5,8 @@ interface TeamMember {
   uuid: string;
   role: string;
   status: string;
+  tasks?: string[];
+  specificTasks?: string;
   member: {
     uuid: string;
     username: string;
@@ -34,55 +36,20 @@ const roleDisplayNames: Record<string, string> = {
   'student': 'STUDENT',
 };
 
-// Task mapping based on roles
-const getTasksByRole = (role: string): string[] => {
-  switch (role) {
-    case 'primary-pi':
-      return ['Analysis', 'Conceptualization', 'Investigation', 'Background Research', 'Fundraising', 'Project Administration', 'Safety', 'Writing'];
-    case 'secondary-pi':
-      return ['Analysis', 'Conceptualization', 'Investigation', 'Fundraising', 'Project Administration'];
-    case 'advisor':
-      return ['Analysis', 'Conceptualization', 'Investigation', 'Fundraising', 'Project Administration'];
-    case 'student-leader':
-      return ['Analysis', 'Conceptualization', 'Investigation', 'Project Administration', 'Team Coordination'];
-    case 'student':
-      return ['Analysis', 'Investigation', 'Data Collection', 'Documentation'];
-    default:
-      return ['Analysis', 'Investigation'];
-  }
-};
-
-// Specific tasks descriptions based on roles and member info
-const getSpecificTasks = (member: TeamMember): string => {
-  const { role, member: memberData } = member;
-  const { publicName, title, institution } = memberData.user;
-  
-  switch (role) {
-    case 'primary-pi':
-      return `Dr. ${publicName} serves as the Principal Investigator, providing overall project leadership and coordination. Their responsibilities include overseeing the research direction, facilitating collaboration agreements, creating educational development opportunities, and conducting weekly reviews of team progress with feedback and milestone achievement.`;
-    
-    case 'secondary-pi':
-      return `Dr. ${publicName} contributes as Secondary Principal Investigator, providing essential support in project management and research oversight. Their expertise in ${title.toLowerCase()} at ${institution} brings valuable perspective to experimental design and project administration.`;
-    
-    case 'advisor':
-      return `${publicName} serves as an advisor, providing constructive feedback on experimental designs, helping with system selection for conceptualization, and offering vital expertise in laboratory activities. Their advice and contributions are crucial for project objectives and team effectiveness.`;
-    
-    case 'student-leader':
-      return `${publicName} leads student initiatives and coordinates team activities. As a student leader, they facilitate communication between team members, organize project tasks, and ensure effective collaboration across different project areas.`;
-    
-    case 'student':
-      return `${publicName} contributes as a student member, participating in data collection, analysis, and documentation. Their work supports the overall project objectives through hands-on involvement in research activities and project development.`;
-    
-    default:
-      return `${publicName} contributes to the project through various research and development activities, supporting the team's overall objectives and goals.`;
-  }
+// Function to capitalize and format task names
+const formatTaskName = (task: string): string => {
+  return task.split('-').map(word => 
+    word.charAt(0).toUpperCase() + word.slice(1)
+  ).join(' ');
 };
 
 const TeamMemberCard: React.FC<{ member: TeamMember }> = ({ member }) => {
   const { publicName, photoURL } = member.member.user;
   const roleDisplay = roleDisplayNames[member.role] || member.role.toUpperCase();
-  const tasks = getTasksByRole(member.role);
-  const specificTasks = getSpecificTasks(member);
+  
+  // Use real data from API - no hardcoded fallbacks
+  const tasks = member.tasks ? member.tasks.map(formatTaskName) : [];
+  const specificTasks = member.specificTasks || '';
 
   return (
     <div className="bg-gray-50 rounded-lg p-6 shadow-sm border border-gray-200">
@@ -96,11 +63,7 @@ const TeamMemberCard: React.FC<{ member: TeamMember }> = ({ member }) => {
               className="w-full h-full rounded-full object-cover"
             />
           ) : (
-            <div className="w-full h-full rounded-full bg-gray-400 flex items-center justify-center">
-              <span className="text-gray-600 text-lg font-semibold">
-                {publicName.split(' ').map(n => n[0]).join('').slice(0, 2)}
-              </span>
-            </div>
+            <div className="w-full h-full rounded-full bg-gray-400"></div>
           )}
         </div>
         <div className="flex-1 min-w-0">
@@ -109,17 +72,21 @@ const TeamMemberCard: React.FC<{ member: TeamMember }> = ({ member }) => {
         </div>
       </div>
 
-      {/* Tasks Section */}
-      <div className="mb-4">
-        <h4 className="text-sm font-bold text-gray-900 mb-2">Tasks:</h4>
-        <p className="text-sm text-gray-700">{tasks.join(', ')}</p>
-      </div>
+      {/* Tasks Section - Only show if tasks exist */}
+      {tasks.length > 0 && (
+        <div className="mb-4">
+          <h4 className="text-sm font-bold text-gray-900 mb-2">Tasks:</h4>
+          <p className="text-sm text-gray-700">{tasks.join(', ')}</p>
+        </div>
+      )}
 
-      {/* Specific Tasks Section */}
-      <div>
-        <h4 className="text-sm font-bold text-gray-900 mb-2">Specific tasks:</h4>
-        <p className="text-sm text-gray-700 leading-relaxed">{specificTasks}</p>
-      </div>
+      {/* Specific Tasks Section - Only show if specificTasks exist */}
+      {specificTasks && (
+        <div>
+          <h4 className="text-sm font-bold text-gray-900 mb-2">Specific tasks:</h4>
+          <p className="text-sm text-gray-700 leading-relaxed">{specificTasks}</p>
+        </div>
+      )}
     </div>
   );
 };
