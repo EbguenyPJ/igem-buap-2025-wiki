@@ -1,7 +1,39 @@
 import { useEffect, useState } from "react";
 import { TeamMemberContributions } from "@/components/TeamMemberContributions";
 
-// Types for the API response
+// Types for the deliverables API response
+interface DeliverablesResponse {
+  uuid: string;
+  shortUUID: string;
+  type: string;
+  teamID: number;
+  competitionUUID: string;
+  created: string;
+  value: {
+    external: ExternalContributor[];
+    timeline: any;
+    teamMembers: TeamMemberContribution[];
+  };
+  lastEditedBy: string;
+  updated: string;
+  status: string;
+}
+
+interface ExternalContributor {
+  name: string;
+  tasks: string[];
+  specificTasks: string;
+  institutionType: string;
+  relationshipToTeam: string;
+}
+
+interface TeamMemberContribution {
+  tasks: string[];
+  specificTasks: string;
+  teamRosterUUID: string;
+}
+
+// Legacy interface for compatibility with existing components
 interface TeamMember {
   uuid: string;
   role: string;
@@ -22,6 +54,61 @@ interface TeamMember {
   };
 }
 
+// Function to generate profile photo URL from UUID
+const generateProfilePhotoUrl = (uuid: string): string => {
+  return `https://static.igem.org/websites/accounts/profile/${uuid}/1741723047744`;
+};
+
+// Function to convert attribution data to team member format using roster data
+const convertAttributionToTeamMemberWithRoster = (
+  contribution: TeamMemberContribution, 
+  rosterMember: any
+): TeamMember => {
+  return {
+    uuid: contribution.teamRosterUUID,
+    role: rosterMember?.role || 'student', // Use actual role from roster
+    status: rosterMember?.status || 'accepted',
+    member: {
+      uuid: contribution.teamRosterUUID,
+      username: rosterMember?.member?.username || '',
+      user: {
+        id: rosterMember?.member?.user?.id || 0,
+        publicName: rosterMember?.member?.user?.publicName || 'Unknown Member',
+        photoURL: rosterMember?.member?.user?.photoURL || generateProfilePhotoUrl(contribution.teamRosterUUID),
+        institution: rosterMember?.member?.user?.institution || 'Benemérita Universidad Autónoma de Puebla',
+        title: rosterMember?.member?.user?.title || 'Student',
+        affiliation: rosterMember?.member?.user?.affiliation || 'student',
+        country: rosterMember?.member?.user?.country || 'MEX',
+        isOnSocialNetwork: rosterMember?.member?.user?.isOnSocialNetwork || null,
+      },
+    },
+  };
+};
+
+
+// Function to sort team members by hierarchy
+const sortTeamMembersByHierarchy = (members: TeamMember[]): TeamMember[] => {
+  const roleOrder = {
+    'primary-pi': 1,
+    'secondary-pi': 2,
+    'advisor': 3,
+    'student-leader': 4,
+    'student': 5
+  };
+
+  return members.sort((a, b) => {
+    const aOrder = roleOrder[a.role as keyof typeof roleOrder] || 999;
+    const bOrder = roleOrder[b.role as keyof typeof roleOrder] || 999;
+    
+    // If roles are the same, sort alphabetically by name
+    if (aOrder === bOrder) {
+      return a.member.user.publicName.localeCompare(b.member.user.publicName);
+    }
+    
+    return aOrder - bOrder;
+  });
+};
+
 export function Attributions() {
   const [teamMembers, setTeamMembers] = useState<TeamMember[]>([]);
   const [loading, setLoading] = useState(true);
@@ -37,22 +124,56 @@ export function Attributions() {
         setLoading(true);
         setError(null);
         
-        // Use proxy in development, direct API in production
-        const apiUrl = import.meta.env.DEV 
-          ? '/api/igem/v1/teams/5575/roster'
-          : 'https://api.igem.org/v1/teams/5575/roster';
+        // Fetch both attribution form and roster data
+        const attributionUrl = '/api/igem/v1/teams/5575/team-submissions/attribution-form';
         
-        const response = await fetch(apiUrl);
+        const rosterUrl = '/api/igem/v1/teams/5575/roster'
         
-        if (!response.ok) {
-          throw new Error(`HTTP error! status: ${response.status}`);
+        // Fetch both APIs in parallel
+        const [attributionResponse, rosterResponse] = await Promise.all([
+          fetch(attributionUrl),
+          fetch(rosterUrl)
+        ]);
+        
+        if (!attributionResponse.ok || !rosterResponse.ok) {
+          throw new Error(`HTTP error! Attribution: ${attributionResponse.status}, Roster: ${rosterResponse.status}`);
         }
         
-        const data: TeamMember[] = await response.json();
+        const [attributionData, rosterData]: [DeliverablesResponse[], any[]] = await Promise.all([
+          attributionResponse.json(),
+          rosterResponse.json()
+        ]);
         
         if (isMounted) { // Only update state if component is still mounted
-          setTeamMembers(data);
-          console.log("Attributions loaded with", data.length, "team members");
+          // Debug: Log the data structures
+          console.log("Deliverables API Response:", attributionData);
+          console.log("Roster API Response:", rosterData);
+          
+          // The deliverables API returns an array with attribution form data
+          // Check if attribution data has the expected structure
+          if (!Array.isArray(attributionData) || !attributionData[0] || !attributionData[0].value || !attributionData[0].value.teamMembers) {
+            throw new Error("Invalid deliverables API response structure");
+          }
+          
+          // Create a map of roster members by UUID for quick lookup
+          const rosterMap = new Map();
+          rosterData.forEach((member: any) => {
+            rosterMap.set(member.uuid, member);
+          });
+          
+          // Get team members from the deliverables form (first item in array)
+          const teamMemberContributions = attributionData[0].value.teamMembers;
+          
+          // Convert attribution data to team member format, enriched with roster data
+          const convertedMembers: TeamMember[] = teamMemberContributions.map((contribution: TeamMemberContribution) => {
+            const rosterMember = rosterMap.get(contribution.teamRosterUUID);
+            return convertAttributionToTeamMemberWithRoster(contribution, rosterMember);
+          });
+          
+          // Sort team members by hierarchy before setting state
+          const sortedData = sortTeamMembersByHierarchy(convertedMembers);
+          setTeamMembers(sortedData);
+          console.log("Attributions loaded with", sortedData.length, "team members");
         }
       } catch (err) {
         if (isMounted) { // Only update state if component is still mounted

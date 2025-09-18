@@ -58,7 +58,7 @@ const Education = () => {
             <div className="aspect-video bg-white rounded-2xl shadow-2xl border border-primary/30 overflow-hidden">
               <iframe
                 className="w-full h-full rounded-2xl"
-                src="https://www.youtube.com/embed/Ergl_G-sBe0"
+                src="https://www.youtube.com/embed/A3ZbLjDKfH0"
                 title="Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla"
                 frameBorder="0"
                 allowFullScreen

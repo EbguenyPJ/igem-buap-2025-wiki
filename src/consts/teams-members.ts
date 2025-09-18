@@ -346,7 +346,7 @@ export const TEAMS_MEMBERS: Team[] = [
         personalQuote: "We may not win every battle, but we should always do our best.",
       },
       {
-        avatarUrl: "https://ucarecdn.com/73a13aff-774b-43f2-ba92-78bbe2a8bc08/-/preview/664x1000/",
+        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/david-osorio.webp",
         name: "David Osorio Francisco",
         career: "Lic. en Biomedicina",
         linkedinUrl: "https://www.linkedin.com/in/david-osorio-francisco-4b73402b9/",
