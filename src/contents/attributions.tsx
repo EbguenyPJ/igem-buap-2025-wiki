@@ -146,34 +146,54 @@ export function Attributions() {
         setError(null);
         
         // Fetch both attribution form and roster data
-        // Use proxy in development, direct API in production
+        // Try direct API first, fallback to proxy if CORS fails
         const isDevelopment = import.meta.env.DEV;
-        const baseUrl = isDevelopment ? '/api/igem' : 'https://api.igem.org';
-        const attributionUrl = `${baseUrl}/v1/teams/5575/team-submissions/attribution-form`;
-        const rosterUrl = `${baseUrl}/v1/teams/5575/roster`;
         
-        // Prepare fetch options for production (CORS headers)
-        const fetchOptions = isDevelopment ? {} : {
-          headers: {
-            'Accept': 'application/json',
-            'User-Agent': 'iGEM-BUAP-Puebla/1.0'
-          }
-        };
+        let attributionUrl: string;
+        let rosterUrl: string;
+        
+        if (isDevelopment) {
+          // Development: use Vite proxy
+          attributionUrl = '/api/igem/v1/teams/5575/team-submissions/attribution-form';
+          rosterUrl = '/api/igem/v1/teams/5575/roster';
+        } else {
+          // Production: use allorigins.win proxy to avoid CORS issues
+          const baseApiUrl = 'https://api.igem.org';
+          attributionUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(baseApiUrl + '/v1/teams/5575/team-submissions/attribution-form')}`;
+          rosterUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(baseApiUrl + '/v1/teams/5575/roster')}`;
+        }
 
         // Fetch both APIs in parallel
         const [attributionResponse, rosterResponse] = await Promise.all([
-          fetch(attributionUrl, fetchOptions),
-          fetch(rosterUrl, fetchOptions)
+          fetch(attributionUrl),
+          fetch(rosterUrl)
         ]);
         
         if (!attributionResponse.ok || !rosterResponse.ok) {
           throw new Error(`HTTP error! Attribution: ${attributionResponse.status}, Roster: ${rosterResponse.status}`);
         }
         
-        const [attributionData, rosterData]: [AttributionResponse[], any[]] = await Promise.all([
-          attributionResponse.json(),
-          rosterResponse.json()
-        ]);
+        // Parse responses differently based on environment
+        let attributionData: AttributionResponse[];
+        let rosterData: any[];
+        
+        if (isDevelopment) {
+          // Development: direct JSON parsing
+          [attributionData, rosterData] = await Promise.all([
+            attributionResponse.json(),
+            rosterResponse.json()
+          ]);
+        } else {
+          // Production: parse allorigins.win response format
+          const [attributionWrapper, rosterWrapper] = await Promise.all([
+            attributionResponse.json(),
+            rosterResponse.json()
+          ]);
+          
+          // allorigins.win returns { contents: "actual_json_string" }
+          attributionData = JSON.parse(attributionWrapper.contents);
+          rosterData = JSON.parse(rosterWrapper.contents);
+        }
         
         if (isMounted) { // Only update state if component is still mounted
           
