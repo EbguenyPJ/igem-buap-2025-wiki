@@ -1,5 +1,4 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { cvJuan } from "@/assets/pdf";
+import NotebookDocumentation from '../components/notebook/NotebookDocumentation';
 
 export function Notebook() {
   return (
@@ -8,18 +7,7 @@ export function Notebook() {
         Notebook
       </h1>
 
-      {/* PDF viewer */}
-      <Card className="border border-gray-200 rounded-2xl overflow-hidden">
-        <CardContent className="p-4 bg-gradient-to-b from-gray-50 to-white">
-          <div className="w-full h-[80vh] flex justify-center">
-            <iframe
-              src={cvJuan}
-              title="PDF Viewer"
-              className="w-full h-full rounded-xl"
-            />
-          </div>
-        </CardContent>
-      </Card>
+      <NotebookDocumentation />
     </div>
   );
 }

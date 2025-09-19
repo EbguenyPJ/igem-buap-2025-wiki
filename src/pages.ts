@@ -16,6 +16,9 @@ import {
   Us,
   WetLab,
 } from "@/contents";
+import ProjectDescription from "@/components/project/ProjectDescription";
+import Entrepreneurship from "@/components/human-practices/Entrepreneurship";
+import IntegratedHumanPractices from "@/components/human-practices/IntegratedHumanPractices";
 import { Folder, Page } from "@/types/page-folder";
 
 export const pages: (Page | Folder)[] = [
@@ -32,6 +35,37 @@ export const pages: (Page | Folder)[] = [
     path: "/attributions",
     component: Attributions,
     lead: "Hola attributions",
+  },
+  {
+    name: "Project",
+    folder: [
+      {
+        name: "Project Description",
+        title: "Project Description",
+        path: "/project-description",
+        component: ProjectDescription,
+        lead: "Understanding pulmonary surfactant and its market implications for our synthetic biology solution.",
+      },
+    ],
+  },
+  {
+    name: "Human Practices",
+    folder: [
+      {
+        name: "Entrepreneurship",
+        title: "Entrepreneurship",
+        path: "/entrepreneurship",
+        component: Entrepreneurship,
+        lead: "Transforming healthcare through synthetic biology innovation and business opportunities.",
+      },
+      {
+        name: "Integrated Human Practices",
+        title: "Integrated Human Practices",
+        path: "/integrated-human-practices",
+        component: IntegratedHumanPractices,
+        lead: "Comprehensive approach to responsible synthetic biology and stakeholder engagement.",
+      },
+    ],
   },
   {
     name: "Team",
@@ -148,6 +182,13 @@ export const pages: (Page | Folder)[] = [
         path: "/history",
         component: History,
         lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
+      },
+      {
+        name: "Integrated Human Practices",
+        title: "Integrated Human Practices",
+        path: "/integrated-human-practices",
+        component: IntegratedHumanPractices,
+        lead: "Comprehensive approach to responsible synthetic biology and stakeholder engagement.",
       },
     ],
   },
