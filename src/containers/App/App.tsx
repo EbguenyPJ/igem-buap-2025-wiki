@@ -6,6 +6,7 @@ import { NotFound } from "../../components/NotFound";
 import { Footer } from "../../components/Footer";
 import { Navbar } from "@/components/Navbar";
 import { PatternBackground } from "@/components/visuals/PatternBackground";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -21,12 +22,13 @@ const App = () => {
 
   return (
     <div className="relative flex w-full flex-col items-center">
+      <ScrollToTop />
       <PatternBackground className="opacity-20" />
       {/* Navigation */}
       <Navbar />
 
       {/* Content */}
-      <div className="mt-12 w-full sm:mt-16">
+      <div className="mt-20 w-full">
         <Routes>
           {Object.entries(pathMapping).map(([path, { component: Component }]) => (
             <Route

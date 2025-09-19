@@ -65,13 +65,13 @@ export function Footer() {
                 className="h-12 w-auto filter brightness-0 invert"
               />
               <div>
-                <p className="font-semibold text-lg">iGEM BUAP Puebla 2024</p>
+                <p className="font-semibold text-lg">iGEM BUAP Puebla 2025</p>
               </div>
             </div>
             
             <div className="text-center md:text-right">
               <p className="text-gray-300">
-                © 2024 iGEM BUAP Puebla. Engineering biology for a better tomorrow.
+                © 2025 iGEM BUAP Puebla. Engineering biology for a better tomorrow.
               </p>
             </div>
           </div>

@@ -8,6 +8,7 @@ import { useEffect } from "react"; // Se usa para el audio
 import { motion } from "framer-motion";
 import { Parallax } from "react-scroll-parallax";
 import { TypeAnimation } from "react-type-animation";
+import { homeDialogues } from "@/consts/dialogues/home-dialogs";
 
 export function TochtliDialogue({
   text,
@@ -89,7 +90,7 @@ export function TochtliDialogue({
                 isScientific={isScientific}
                 className={cn("h-40 max-h-xs md:h-56 lg:h-64", {
                   "rotate-y-180": !changeDirection,
-                })}
+                }, (homeDialogues.find(d => d.id === 4) as any)?.avatar2ClassName)}
               />
             </Parallax>
           )}

@@ -229,9 +229,10 @@ export function Attributions() {
             return convertAttributionToTeamMemberWithRoster(contribution, rosterMember);
           });
           
-          // Only use members who have attribution data - no hardcoded fallbacks
-          // This ensures we only show real data from the API
-          const convertedMembers = attributionMembers;
+          // Filter out Unknown Members - only show members with real names
+          const convertedMembers = attributionMembers.filter(member => 
+            member.member.user.publicName !== 'Unknown Member'
+          );
           
           // Log warning if some roster members don't have attribution data
           const attributionUUIDs = new Set(teamMemberContributions.map(c => c.teamRosterUUID));

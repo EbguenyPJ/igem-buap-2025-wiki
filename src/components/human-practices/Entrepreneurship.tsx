@@ -8,7 +8,6 @@ const Entrepreneurship: React.FC = () => {
       <div className="space-y-8">
       {/* Header Section */}
       <div className="bg-gradient-to-r from-green-50 to-emerald-50 p-6 rounded-lg border-l-4 border-green-500">
-        <h2 className="text-3xl font-bold text-gray-800 mb-2">Entrepreneurship</h2>
         <p className="text-lg text-gray-600">Transforming healthcare through synthetic biology innovation</p>
       </div>
 
@@ -16,7 +15,7 @@ const Entrepreneurship: React.FC = () => {
       <div className="bg-white p-6 rounded-lg shadow-sm border">
         <div className="prose max-w-none">
           <p className="text-gray-700 leading-relaxed text-lg">
-            The global market for pulmonary surfactants exceeds 180 billion dollars and continues to experience accelerated growth. However, its high cost, dependence on animal sources, and limited accessibility within healthcare systems prevent thousands of premature newborns from benefiting from this essential treatment.
+            The global market for pulmonary surfactants exceeds 180 billion dollars and continues to experience accelerated growth. However, its high cost, dependence on animal sources, and limited accessibility within healthcare systems prevent thousands of premature newborns from benefiting from this essential treatment (1).
           </p>
         </div>
       </div>
@@ -91,7 +90,7 @@ const Entrepreneurship: React.FC = () => {
           </p>
           
           <p className="text-gray-700 leading-relaxed mb-4">
-            Pulmonary surfactant, an essential drug in the treatment of various respiratory diseases, is traditionally obtained from bovine or porcine extracts. This method involves important ethical implications related to animal use, as well as high economic costs and a considerable environmental impact.
+            Pulmonary surfactant, an essential drug in the treatment of various respiratory diseases, is traditionally obtained from bovine or porcine extracts. This method involves important ethical implications related to animal use, as well as high economic costs and a considerable environmental impact (2).
           </p>
           
           <div className="bg-orange-50 p-4 rounded-lg border-l-4 border-orange-400 mb-4">
@@ -102,7 +101,7 @@ const Entrepreneurship: React.FC = () => {
           </div>
           
           <p className="text-gray-700 leading-relaxed">
-            Furthermore, it could contribute to diversifying drug production sources, ensuring greater sustainability in the long term. Investing in such technologies not only paves the way for a more ethical and environmentally responsible model but also raises the possibility of lowering costs and expanding access to critical treatments for human health.
+            Furthermore, it could contribute to diversifying drug production sources, ensuring greater sustainability in the long term. Investing in such technologies not only paves the way for a more ethical and environmentally responsible model but also raises the possibility of lowering costs and expanding access to critical treatments for human health (3).
           </p>
         </div>
       </div>
@@ -133,11 +132,11 @@ const Entrepreneurship: React.FC = () => {
       {/* Happy Tochtli */}
       <div className="bg-white p-6 rounded-lg shadow-sm border">
         <div className="text-center">
-          <div className="mb-4">
+          <div className="mb-4 flex justify-center">
             <img 
-              src="https://static.igem.wiki/teams/5575/wikisresource/tochtli-reading-book.webp" 
+              src="https://static.igem.wiki/teams/5575/wikisresource/tochtli-happy.webp" 
               alt="Happy Tochtli Reading"
-              className="w-full max-w-md mx-auto rounded-lg border shadow-sm"
+              className="w-32 h-auto mx-auto rounded-lg"
             />
           </div>
         </div>

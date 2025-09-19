@@ -74,6 +74,7 @@ export const homeDialogues: Dialog[] = [
     },
     changeDirection: false,
     isScientific: true,
+    avatar2ClassName: "scale-x-[-1]", // Flip the image horizontally
   },
   {
     id: 5,

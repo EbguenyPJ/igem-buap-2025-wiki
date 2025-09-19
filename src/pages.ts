@@ -49,25 +49,6 @@ export const pages: (Page | Folder)[] = [
     ],
   },
   {
-    name: "Human Practices",
-    folder: [
-      {
-        name: "Entrepreneurship",
-        title: "Entrepreneurship",
-        path: "/entrepreneurship",
-        component: Entrepreneurship,
-        lead: "Transforming healthcare through synthetic biology innovation and business opportunities.",
-      },
-      {
-        name: "Integrated Human Practices",
-        title: "Integrated Human Practices",
-        path: "/integrated-human-practices",
-        component: IntegratedHumanPractices,
-        lead: "Comprehensive approach to responsible synthetic biology and stakeholder engagement.",
-      },
-    ],
-  },
-  {
     name: "Team",
     folder: [
       {
@@ -177,11 +158,11 @@ export const pages: (Page | Folder)[] = [
         lead: "We ask every team to think deeply and creatively about whether their project is responsible and good for the world. Consider how the world affects your work and how your work affects the world.",
       },
       {
-        name: "History",
-        title: "History",
-        path: "/history",
-        component: History,
-        lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
+        name: "Entrepreneurship",
+        title: "Entrepreneurship",
+        path: "/entrepreneurship",
+        component: Entrepreneurship,
+        lead: "Transforming healthcare through synthetic biology innovation and business opportunities.",
       },
       {
         name: "Integrated Human Practices",
@@ -189,6 +170,13 @@ export const pages: (Page | Folder)[] = [
         path: "/integrated-human-practices",
         component: IntegratedHumanPractices,
         lead: "Comprehensive approach to responsible synthetic biology and stakeholder engagement.",
+      },
+      {
+        name: "History",
+        title: "History",
+        path: "/history",
+        component: History,
+        lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
     ],
   },

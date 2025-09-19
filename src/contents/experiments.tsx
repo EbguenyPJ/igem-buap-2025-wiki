@@ -1,4 +1,3 @@
-import { cvJuan, test } from "@/assets/pdf";
 import { ChevronDown, AlertTriangle, Info } from "lucide-react";
 import { useState } from "react";
 
@@ -89,10 +88,7 @@ export function Experiments() {
   ];
 
   // PROTOCOLS
-  const protocolLinks = [
-    { title: "PDF 1", url: cvJuan },
-    { title: "PDF 2", url: test },
-  ];
+  const protocolLinks: any[] = [];
 
   // COOK BOOK
   const recipes: Recipe[] = [
@@ -547,23 +543,6 @@ export function Experiments() {
               <div className="mx-auto w-[99%] bg-white p-3">{profile.content}</div>
             )}
           </div>
-        ))}
-      </div>
-
-      {/* PROTOCOLS */}
-      <div className="mb-10">
-        <section className="mb-5 border-b-2 border-primary">
-          <h2 className="font-poppins pb-2 text-2xl font-semibold text-primary">PROTOCOLS</h2>
-        </section>
-
-        {protocolLinks.map((protocol, index) => (
-          <section
-            key={index}
-            onClick={() => handleClickPDF(protocol.url)}
-            className="mb-4 w-full cursor-pointer bg-[#e8f0ff] p-3 hover:bg-[#cbe4ff]"
-          >
-            <p className="font-Poppins font-bold text-primary">{protocol.title}</p>
-          </section>
         ))}
       </div>
 

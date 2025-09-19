@@ -54,7 +54,7 @@ export function Navbar() {
   });
 
   return (
-<header className="fixed z-10 w-full border-b border-gray-200 bg-white/95 backdrop-blur-md">
+<header className="fixed z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur-md">
       <nav className="mx-auto w-full max-w-7xl px-4">
         {/* Usamos CSS Grid para un centrado perfecto */}
         <div className="grid h-20 grid-cols-3 items-center">

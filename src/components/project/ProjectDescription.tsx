@@ -8,7 +8,6 @@ const ProjectDescription: React.FC = () => {
       <div className="space-y-8">
       {/* Header Section */}
       <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-lg border-l-4 border-blue-500">
-        <h2 className="text-3xl font-bold text-gray-800 mb-2">Project Description</h2>
         <p className="text-lg text-gray-600">Understanding pulmonary surfactant and its market implications</p>
       </div>
 
@@ -21,15 +20,15 @@ const ProjectDescription: React.FC = () => {
         
         <div className="prose max-w-none">
           <p className="text-gray-700 leading-relaxed mb-4">
-            Pulmonary surfactant is a surface-active substance composed of phospholipids and proteins, which coats the alveolus to prevent its collapse. This substance is produced by type II pneumocytes. However, this is not its only role, as it also plays a fundamental part in the body's immune protection. Recently, it has been identified as a protective factor, and it has been observed that alterations in its homeostasis can be triggered by pathogens such as S. aureus, especially in children.
+            Pulmonary surfactant is a surface-active substance composed of phospholipids and proteins, which coats the alveolus to prevent its collapse. This substance is produced by type II pneumocytes. However, this is not its only role, as it also plays a fundamental part in the body's immune protection. Recently, it has been identified as a protective factor, and it has been observed that alterations in its homeostasis can be triggered by pathogens such as S. aureus, especially in children (1,2).
           </p>
           
           <p className="text-gray-700 leading-relaxed mb-4">
-            Its importance lies mainly in the treatment of neonatal respiratory distress syndrome, particularly in premature infants, where even the application of the pulmonary maturation protocol with glucocorticoids is sometimes insufficient, making the administration of exogenous surfactant necessary to ensure adequate oxygenation of the newborn.
+            Its importance lies mainly in the treatment of neonatal respiratory distress syndrome, particularly in premature infants, where even the application of the pulmonary maturation protocol with glucocorticoids is sometimes insufficient, making the administration of exogenous surfactant necessary to ensure adequate oxygenation of the newborn (3).
           </p>
           
           <p className="text-gray-700 leading-relaxed">
-            Other conditions, less explored but with great potential, include asthma, in which improvement has been reported in patients with acute attacks, and idiopathic pulmonary fibrosis, where dysregulation of pulmonary surfactant could be associated with the origin of the disease.
+            Other conditions, less explored but with great potential, include asthma, in which improvement has been reported in patients with acute attacks, and idiopathic pulmonary fibrosis, where dysregulation of pulmonary surfactant could be associated with the origin of the disease (2).
           </p>
         </div>
       </div>
@@ -43,11 +42,11 @@ const ProjectDescription: React.FC = () => {
         
         <div className="prose max-w-none">
           <p className="text-gray-700 leading-relaxed mb-4">
-            An important aspect to consider regarding pulmonary surfactant is the market. There are different classifications according to the route of administration (intratracheal or injectable), the source (synthetic or animal-derived), or the drug type (poractant alfa, lucinactant, calfactant). By 2021, the pulmonary surfactant market was valued at 159.656 billion USD, and it is estimated to reach 260.073 billion by 2033. In 2025, the market has recorded a value of 187.854 billion USD.
+            An important aspect to consider regarding pulmonary surfactant is the market. There are different classifications according to the route of administration (intratracheal or injectable), the source (synthetic or animal-derived), or the drug type (poractant alfa, lucinactant, calfactant). By 2021, the pulmonary surfactant market was valued at 159.656 billion USD, and it is estimated to reach 260.073 billion by 2033. In 2025, the market has recorded a value of 187.854 billion USD (4).
           </p>
           
           <p className="text-gray-700 leading-relaxed mb-6">
-            The North American pulmonary surfactant industry grew from 54.922 billion USD in 2021 to 63.669 billion USD in 2025, with an increase of 86.26%, according to data from Cognitive Market Research.
+            The North American pulmonary surfactant industry grew from 54.922 billion USD in 2021 to 63.669 billion USD in 2025, with an increase of 86.26%, according to data from Cognitive Market Research (4).
           </p>
           
           {/* Market Map Image */}
@@ -80,25 +79,25 @@ const ProjectDescription: React.FC = () => {
           </p>
           
           <p className="text-gray-700 leading-relaxed mb-4">
-            For public health systems, a treatment is considered cost-effective if its investment is less than three times the country's per capita GDP, according to WHO. This measure seeks to ensure that resources allocated to an intervention are not only clinically effective but also economically sustainable.
+            For public health systems, a treatment is considered cost-effective if its investment is less than three times the country's per capita GDP, according to WHO. This measure seeks to ensure that resources allocated to an intervention are not only clinically effective but also economically sustainable (5).
           </p>
           
           <p className="text-gray-700 leading-relaxed mb-4">
-            Cost-effectiveness can be calculated in terms of QALY (Quality-Adjusted Life Year), an indicator that combines both the quantity and quality of life gained through a treatment. Thus, one year of life in full health equals one QALY, while a year lived with limitations or disease represents only a fraction of it. These metrics allow governments to compare different health interventions such as medications, prevention programs, or medical technologies, and prioritize those that generate the greatest health benefits per unit of investment.
+            Cost-effectiveness can be calculated in terms of QALY (Quality-Adjusted Life Year), an indicator that combines both the quantity and quality of life gained through a treatment. Thus, one year of life in full health equals one QALY, while a year lived with limitations or disease represents only a fraction of it. These metrics allow governments to compare different health interventions such as medications, prevention programs, or medical technologies, and prioritize those that generate the greatest health benefits per unit of investment (5,6).
           </p>
           
           <div className="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-400 mb-4">
             <h4 className="text-lg font-semibold text-yellow-800 mb-2">Economic Studies</h4>
             <p className="text-yellow-700 text-sm mb-2">
-              A study conducted in Mexico in 2012 economically evaluated the use of exogenous pulmonary surfactant in preterm newborns. Among its main findings, it concluded that this treatment increases the total cost per patient but generates significantly more years of life with better quality, with a QALY of 125,250 MXN compared to a GDP of 327,666 MXN. This shows that pulmonary surfactant is particularly efficient in the studied population.
+              A study conducted in Mexico in 2012 economically evaluated the use of exogenous pulmonary surfactant in preterm newborns. Among its main findings, it concluded that this treatment increases the total cost per patient but generates significantly more years of life with better quality, with a QALY of 125,250 MXN compared to a GDP of 327,666 MXN. This shows that pulmonary surfactant is particularly efficient in the studied population (7).
             </p>
             <p className="text-yellow-700 text-sm">
-              A similar study carried out in Colombia, a country with a comparable economic and social context to Mexico, reached similar conclusions, highlighting that the use of pulmonary surfactant in infants with severe bronchiolitis requiring urgent mechanical ventilation generated an estimated saving of 783,950 USD.
+              A similar study carried out in Colombia, a country with a comparable economic and social context to Mexico, reached similar conclusions, highlighting that the use of pulmonary surfactant in infants with severe bronchiolitis requiring urgent mechanical ventilation generated an estimated saving of 783,950 USD (8).
             </p>
           </div>
           
           <p className="text-gray-700 leading-relaxed mb-4">
-            Other studies have also reached similar conclusions, noting that the early use of surfactant in respiratory distress syndrome is clinically more effective and far more cost-effective than late or prolonged treatment. In addition, it reduces overall treatment costs (e.g., ventilator use) and complications arising from the disease or from other treatments. Although it represents a high annual expense, it generates global savings by reducing the healthcare burden associated with premature infants. Thus, the increase in drug cost is offset by the reduction in overall healthcare expenditure.
+            Other studies have also reached similar conclusions, noting that the early use of surfactant in respiratory distress syndrome is clinically more effective and far more cost-effective than late or prolonged treatment. In addition, it reduces overall treatment costs (e.g., ventilator use) and complications arising from the disease or from other treatments. Although it represents a high annual expense, it generates global savings by reducing the healthcare burden associated with premature infants. Thus, the increase in drug cost is offset by the reduction in overall healthcare expenditure (9,10).
           </p>
           
           <div className="bg-red-50 p-4 rounded-lg border-l-4 border-red-400">
@@ -118,7 +117,7 @@ const ProjectDescription: React.FC = () => {
         
         <div className="prose max-w-none">
           <p className="text-gray-700 leading-relaxed mb-4">
-            In addition, more than 50 years ago the definition of the 3Rs (Reduce, Refine, Replace) was established, and although these trends have been progressively implemented, the use of animals in basic research remains widespread. This includes not only in vivo experiments, but also the production of supplements and animal-derived products intended for human use. For many communities, the use of pigs or cattle represents an ethical dilemma; therefore, it is crucial for the scientific community to also address this issue, as it may put many lives at risk.
+            In addition, more than 50 years ago the definition of the 3Rs (Reduce, Refine, Replace) was established, and although these trends have been progressively implemented, the use of animals in basic research remains widespread. This includes not only in vivo experiments, but also the production of supplements and animal-derived products intended for human use. For many communities, the use of pigs or cattle represents an ethical dilemma; therefore, it is crucial for the scientific community to also address this issue, as it may put many lives at risk (11).
           </p>
           
           <div className="bg-gradient-to-r from-purple-50 to-blue-50 p-6 rounded-lg border border-purple-200 mb-4">
@@ -132,11 +131,11 @@ const ProjectDescription: React.FC = () => {
           </div>
           
           {/* Tochtli Reading Image */}
-          <div className="mb-4">
+          <div className="mb-4 flex justify-center">
             <img 
               src="https://static.igem.wiki/teams/5575/wikisresource/tochtli-reading-book.webp" 
               alt="Tochtli Reading Story"
-              className="w-full max-w-md mx-auto rounded-lg border shadow-sm"
+              className="w-32 h-auto mx-auto rounded-lg"
             />
           </div>
         </div>

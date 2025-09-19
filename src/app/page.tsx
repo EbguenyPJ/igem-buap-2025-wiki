@@ -119,7 +119,7 @@ export default function HomePage() {
                 iGEM BUAP
               </span>
               <br />
-              <span className="text-3xl md:text-4xl font-normal">Puebla 2024</span>
+              <span className="text-3xl md:text-4xl font-normal">Puebla 2025</span>
             </h1>
 
             <p className="text-xl md:text-2xl text-[#292B60]/80 mb-8 max-w-3xl mx-auto leading-relaxed">
@@ -727,7 +727,7 @@ export default function HomePage() {
               <span className="text-white font-bold">iGEM BUAP Puebla 2024</span>
             </div>
             <p className="text-white/70 text-center md:text-right">
-              © 2024 iGEM BUAP Puebla. Engineering biology for a better tomorrow.
+              © 2025 iGEM BUAP Puebla. Engineering biology for a better tomorrow.
             </p>
           </div>
         </div>

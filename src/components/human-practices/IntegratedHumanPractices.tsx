@@ -269,9 +269,8 @@ const IntegratedHumanPractices: React.FC = () => {
                 Download the complete Excel file with all survey responses and detailed analysis.
               </p>
               <a 
-                href="https://docs.google.com/spreadsheets/d/1oSWKM7RTZJqtTgV2bqLOabOWXLEAuqTQ/edit?usp=sharing&ouid=110618481115229560919&rtpof=true&sd=true"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="https://docs.google.com/spreadsheets/d/1oSWKM7RTZJqtTgV2bqLOabOWXLEAuqTQ/export?format=xlsx"
+                download="Complete_Survey_Dataset.xlsx"
                 className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
