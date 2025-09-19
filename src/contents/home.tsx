@@ -2,8 +2,6 @@ import { TochtliDialogue } from "@/components/visuals/TochtliDialogue";
 import { WaveDivider } from "@/components/visuals/WaveDivider";
 import { homeDialogues } from "@/consts/dialogues/home-dialogs";
 import SurFactory from '@/assets/images/SurFactory.svg';
-// The local video import is no longer needed
-// import homeVideo from '@/assets/videos/IGEM_BUAP_HOME.mp4'; 
 
 import { useState, useEffect } from "react";
 import { AnimatePresence } from "framer-motion";
@@ -12,6 +10,7 @@ import { ScrollTrigger } from "@/components/visuals/ScrollTrigger";
 export function Home() {
   const [activeIndex, setActiveIndex] = useState(-1);
   const [audioUnlocked, setAudioUnlocked] = useState(false);
+  const [isSoundEnabled, setIsSoundEnabled] = useState(false);
 
   useEffect(() => {
     const unlockAudio = () => {
@@ -29,7 +28,6 @@ export function Home() {
   return (
     <>
       <section className="home-banner">
-        {/* Replaced the <video> tag with an <iframe> for the YouTube video */}
         <iframe
           className="home-banner-video"
           src="https://www.youtube.com/embed/_9AxbtTxhWo?autoplay=1&mute=1&loop=1&playlist=_9AxbtTxhWo&controls=0&showinfo=0"
@@ -59,19 +57,28 @@ export function Home() {
       </section>
 
       <section className="relative w-full">
+        <button
+          onClick={() => setIsSoundEnabled(!isSoundEnabled)}
+          className="fixed bottom-5 right-5 z-50 rounded-full bg-black/50 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-black/70"
+        >
+          {isSoundEnabled ? "Disable Sound" : "Enable Sound"}
+        </button>
+
         <div className="sticky top-0 flex h-screen items-center justify-center">
+
           <AnimatePresence mode="wait">
             {activeIndex !== -1 && (
               <TochtliDialogue
                 key={activeIndex}
                 {...homeDialogues[activeIndex]}
                 audioUnlocked={audioUnlocked}
+                isSoundEnabled={isSoundEnabled}
               />
             )}
           </AnimatePresence>
         </div>
 
-        <div className="relative -mt-[100vh]">
+        <div className="relative -mt-[100vh] pointer-events-none">
           {homeDialogues.map((_, index) => (
             <ScrollTrigger
               key={index}

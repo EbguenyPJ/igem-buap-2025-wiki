@@ -15,5 +15,6 @@ export interface Dialog {
   changeDirection: boolean;
   isScientific?: boolean;
   audioSrc?: string;
-  audioUnlocked?: boolean; 
+  audioUnlocked?: boolean;
+  isSoundEnabled?: boolean;
 }
