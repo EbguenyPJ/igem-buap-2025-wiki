@@ -34,12 +34,12 @@ const Overview = () => {
   return (
 <div className="font-poppins bg-white">
       {/* Main Content Container */}
-      <div className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8 bg-white">
+      <div className="w-full px-6 md:px-8 lg:px-24 py-8 md:py-8 bg-white">
         
         {/* Header Section */}
-        <div className="text-center mb-8 md:mb-16">
-          <h1 className="text-2xl md:text-4xl lg:text-5xl font-unbounded font-semibold text-primary mb-4 md:mb-6">Human Practices</h1>
-          <p className="text-lg md:text-xl lg:text-2xl text-primary/90 font-medium mb-3 md:mb-4 italic">
+        <div className="text-center mb-12 md:mb-16">
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-unbounded font-semibold text-primary mb-6 md:mb-6">Human Practices</h1>
+          <p className="text-lg md:text-xl lg:text-2xl text-primary/90 font-medium mb-6 md:mb-4 italic">
             "Biotechnology that breathes culture, ethics and social commitment."
           </p>
           <p className="text-base md:text-lg text-primary/80 max-w-4xl mx-auto leading-relaxed">
@@ -50,7 +50,7 @@ const Overview = () => {
         </div>
 
         {/* Three Pillars Cards */}
-        <div className="grid lg:grid-cols-3 gap-4 md:gap-8 mb-8 md:mb-16">
+        <div className="grid lg:grid-cols-3 gap-8 md:gap-8 mb-12 md:mb-16">
           {/* Pillar 1: Education */}
           <Card className="border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-80"
                 onClick={() => navigate('/education')}>
@@ -146,7 +146,7 @@ const Overview = () => {
         </div>
 
         {/* Tochtli Section */}
-        <div className="bg-white rounded-3xl p-8 mb-16 border border-primary/50">
+        <div className="bg-white rounded-3xl p-8 mb-20 border border-primary/50">
           <div className="grid lg:grid-cols-2 gap-8 items-center">
             <div>
               <h3 className="text-3xl font-unbounded font-semibold text-primary mb-6">Tochtli: Our Guardian of Breath</h3>

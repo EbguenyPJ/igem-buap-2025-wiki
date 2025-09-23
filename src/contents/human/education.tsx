@@ -45,10 +45,10 @@ const Education = () => {
         </div>
       </header>
 
-      <div className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8 bg-white">
-        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
+      <div className="w-full px-6 md:px-8 lg:px-24 py-8 md:py-8 bg-white">
+        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
 
-        <p className="text-sm md:text-lg text-primary mb-4 leading-relaxed font-poppins">
+        <p className="text-sm md:text-lg text-primary mb-6 leading-relaxed font-poppins">
           Our iGEM BUAP-Puebla project targets people with pulmonary surfactant deficiency, 
           recognizing that this deficiency can manifest in various pathologies and conditions, both 
           genetic and acquired, affecting different age groups. We found in the literature that many of these pathologies point to mutations in the proteins 
@@ -58,7 +58,7 @@ const Education = () => {
           for reducing surface tension in the alveoli.
         </p>
 
-        <div className="bg-background p-4 md:p-6 rounded-lg mb-6">
+        <div className="bg-background p-6 md:p-6 rounded-lg mb-8">
           <blockquote className="border-l-4 border-primary pl-3 md:pl-4 mb-4 bg-white p-3 md:p-4 rounded">
             <p className="text-sm md:text-lg text-primary italic leading-relaxed font-poppins">
               A recent review study highlights that "mutations in key surfactant components, including SP‑B and SP‑C, result in clinical manifestations 
@@ -75,22 +75,22 @@ const Education = () => {
           </p>
         </div>
 
-        <div className="text-xs md:text-sm text-primary mb-6 md:mb-10 p-3 md:p-4 bg-background border-l-4 border-blue-400 rounded">
+        <div className="text-xs md:text-sm text-primary mb-8 md:mb-10 p-4 md:p-4 bg-background border-l-4 border-blue-400 rounded">
           <p className="font-semibold mb-1 font-poppins">Reference:</p>
           <p className="font-poppins leading-relaxed">Cooney, A. L., Wambach, J. A., Sinn, P. L., & McCray Jr, P. B. (2022). Gene therapy potential for 
           genetic disorders of surfactant dysfunction. <em>Frontiers in Genome Editing</em>, 3, 785829. <a href="https://doi.org/10.3389/fgeed.2021.785829" className="text-blue-600 hover:underline break-all">https://doi.org/10.3389/fgeed.2021.785829</a>
           </p>
         </div>
 
-        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 mt-8 md:mt-12 border-b-2 border-primary pb-2">EDUCATION - OUTREACH PROGRAM</h2>
+        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 mt-10 md:mt-12 border-b-2 border-primary pb-2">EDUCATION - OUTREACH PROGRAM</h2>
 
-        <p className="text-sm md:text-lg text-primary/80 mb-4 leading-relaxed font-poppins">
+        <p className="text-sm md:text-lg text-primary/80 mb-6 leading-relaxed font-poppins">
           As part of the Human Practices component, our team proposes a transversal educational program 
           designed to bring science and synthetic biology closer to students and communities, 
           using our pulmonary surfactant project as the main axis.
         </p>
 
-        <div className=" bg-primary/10 p-4 md:p-6 rounded-lg mb-6 md:mb-8">
+        <div className=" bg-primary/10 p-6 md:p-6 rounded-lg mb-8 md:mb-8">
           <p className="text-sm md:text-lg text-primary leading-relaxed font-poppins">
             We know that many educational institutions value not only learning about innovative projects, but 
             also having activities that are aligned with their educational plans and contribute something of 
@@ -113,27 +113,27 @@ const Education = () => {
           </div>
         </div>
 
-        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 mt-8 md:mt-12 border-b-2 border-primary pb-2">ACTIVITIES</h2>
+        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 mt-10 md:mt-12 border-b-2 border-primary pb-2">ACTIVITIES</h2>
 
-        <div className="grid gap-4 md:gap-6 mb-6 md:mb-8">
-          <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
+        <div className="grid gap-6 md:gap-6 mb-8 md:mb-8">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-4">
               <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
                 <MessageCircle className="w-7 h-7" />
               </div>
               <div className="flex-1 text-center md:text-left">
-                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
+                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 md:mb-3 border-b-2 border-primary pb-1">
                   Talks and discussion panels with high school and university students
                 </h4>
-                <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
+                <p className="text-sm md:text-lg text-primary mb-4 md:mb-4 leading-relaxed font-poppins">
                   {/* Dejar espacio para agregar texto */}
                 </p>
               </div>
             </div>
           </div>
 
-          <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-6 shadow-sm hover:shadow-md transition-shadow">
+            <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-4">
               <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
                 <Video className="w-7 h-7" />
               </div>

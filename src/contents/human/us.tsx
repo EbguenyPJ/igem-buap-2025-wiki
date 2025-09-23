@@ -45,9 +45,9 @@ const Us = () => {
           </div>
         </div>
       </header>
-      <div className="w-full px-24 py-8 bg-white">
+      <div className="w-full px-6 md:px-8 lg:px-24 py-8 md:py-8 bg-white">
             {/* Bioethics Section - Redesigned */}
-            <div className="bg-white rounded-2xl p-6 md:p-10 mb-6 md:mb-10 shadow-2xl border border-gray-100">
+            <div className="bg-white rounded-2xl p-8 md:p-10 mb-12 md:mb-10 shadow-2xl border border-gray-100">
               <div className="text-center mb-6 md:mb-10">
                 <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-[var(--primary)] rounded-full mb-4 md:mb-6 shadow-lg">
                   <Scale className="w-8 h-8 md:w-12 md:h-12 text-white" />
@@ -98,8 +98,8 @@ const Us = () => {
             </div>
 
             {/* Fundamental Principles */}
-            <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
-              <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm mb-10 md:mb-8">
+              <div className="flex flex-col md:flex-row items-start space-y-6 md:space-y-0 md:space-x-6">
                 <div className="bg-[var(--hp-icons-bg)] text-white rounded-full p-2 mx-4 flex-shrink-0">
                   <Target className="w-8 h-8" />
                 </div>
@@ -124,8 +124,8 @@ const Us = () => {
             </div>
 
             {/* Applied Ethical Values */}
-            <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
-              <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm mb-10 md:mb-8">
+              <div className="flex flex-col md:flex-row items-start space-y-6 md:space-y-0 md:space-x-6">
                 <div className="bg-primary text-white rounded-full p-2 mx-4 flex-shrink-0">
                   <Heart className="w-8 h-8" />
                 </div>
@@ -168,8 +168,8 @@ const Us = () => {
             </div>
 
             {/* Future Perspectives */}
-            <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-8 shadow-sm mb-6 md:mb-8">
-              <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm mb-10 md:mb-8">
+              <div className="flex flex-col md:flex-row items-start space-y-6 md:space-y-0 md:space-x-6">
                 <div className="bg-primary text-white rounded-full p-2 mx-4 flex-shrink-0">
                   <Star className="w-8 h-8" />
                 </div>
