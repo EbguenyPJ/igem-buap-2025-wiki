@@ -263,7 +263,7 @@ export const TEAMS_MEMBERS: Team[] = [
         location: "Puebla, Puebla.",
         academicProfile:
           "I'm part of the Dry Lab team, working on the wiki and vector design. I'm interested in oncology and emerging therapies.",
-        personalQuote: "Pendient...",
+        personalQuote: "Experience is the sum of mistakes",
       },
     ],
   },

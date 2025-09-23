@@ -11,6 +11,7 @@ export default function HomePage() {
   const [scrollY, setScrollY] = useState(0)
   const [showTochtliModal, setShowTochtliModal] = useState(false)
 
+
   useEffect(() => {
     setIsVisible(true)
     const handleScroll = () => setScrollY(window.scrollY)
@@ -26,10 +27,10 @@ export default function HomePage() {
     <div className="min-h-screen bg-gradient-to-br from-[#B8C8E8]/40 via-[#FFFAF5] to-[#292B60]/30">
       {/* Navigation */}
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-[#B8C8E8]/20 shadow-sm">
-        <div className="container mx-auto px-4 py-6 flex items-center justify-between">
-          <div className="flex items-center space-x-3">
-            <img src={iGemLogo} alt="iGEM BUAP Logo" width={50} height={50} className="animate-pulse" />
-            <span className="text-[#292B60] font-bold text-2xl">iGEM BUAP</span>
+        <div className="container mx-auto px-4 py-4 md:py-6 flex items-center justify-between">
+          <div className="flex items-center space-x-2 md:space-x-3">
+            <img src={iGemLogo} alt="iGEM BUAP Logo" width={40} height={40} className="md:w-[50px] md:h-[50px] animate-pulse" />
+            <span className="text-[#292B60] font-bold text-lg md:text-2xl">iGEM BUAP</span>
           </div>
           <div className="hidden md:flex space-x-8">
             <button
@@ -73,7 +74,7 @@ export default function HomePage() {
           {/* Mobile menu button */}
           <div className="md:hidden">
             <button className="text-[#292B60] p-2">
-              <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
               </svg>
             </button>
@@ -82,7 +83,7 @@ export default function HomePage() {
       </nav>
 
       {/* Hero Section */}
-      <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+      <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-16 md:pt-20">
         {/* Talavera Background */}
         <div
           className="absolute inset-0 opacity-15"
@@ -101,28 +102,28 @@ export default function HomePage() {
           <div
             className={`transition-all duration-1000 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
           >
-            <div className="mb-8 flex justify-center">
+            <div className="mb-6 md:mb-8 flex justify-center">
               <div className="relative">
                 <img
                   src={iGemLogo}
                   alt="iGEM BUAP Logo"
-                  width={200}
-                  height={200}
-                  className="animate-bounce"
+                  width={150}
+                  height={150}
+                  className="md:w-[200px] md:h-[200px] animate-bounce"
                 />
                 <div className="absolute -inset-4 bg-gradient-to-r from-[#B8C8E8] to-[#292B60] rounded-full opacity-20 blur-xl animate-pulse" />
               </div>
             </div>
 
-            <h1 className="text-5xl md:text-7xl font-bold text-[#292B60] mb-6 leading-tight">
+            <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold text-[#292B60] mb-4 md:mb-6 leading-tight">
               <span className="bg-gradient-to-r from-[#292B60] to-[#B8C8E8] bg-clip-text text-transparent">
                 iGEM BUAP
               </span>
               <br />
-              <span className="text-3xl md:text-4xl font-normal">Puebla 2025</span>
+              <span className="text-2xl md:text-3xl lg:text-4xl font-normal">Puebla 2025</span>
             </h1>
 
-            <p className="text-xl md:text-2xl text-[#292B60]/80 mb-8 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg md:text-xl lg:text-2xl text-[#292B60]/80 mb-6 md:mb-8 max-w-3xl mx-auto leading-relaxed">
               Pioneering synthetic biology solutions for a sustainable future. Join us in our journey to engineer
               biology for the betterment of humanity.
             </p>
@@ -494,6 +495,66 @@ export default function HomePage() {
             </div>
           </div>
 
+          {/* Pulmonary Surfactant Information */}
+          <div className="bg-gradient-to-r from-[#B8C8E8]/20 to-[#FFFAF5] rounded-3xl p-8 mb-16 border border-[#B8C8E8]/30 shadow-lg">
+            <div className="max-w-4xl mx-auto">
+              <h3 className="text-3xl font-bold text-[#292B60] mb-8 text-center">Understanding Pulmonary Surfactant</h3>
+              
+              <div className="bg-white rounded-2xl p-6 shadow-md mb-6">
+                <p className="text-lg text-[#292B60] mb-6 leading-relaxed">
+                  Pulmonary surfactant is a complex liquid found in the lungs and is key in the respiration process. Its main function is to reduce surface tension in the alveoli, which are the tiny air balloons in the lungs where gas exchange is produced.
+                </p>
+
+                <p className="text-lg text-[#292B60] mb-6 leading-relaxed">
+                  Pulmonary surfactant is a mix of lipids and proteins produced in the lungs and secreted in the alveoli. Its structure consisting of:
+                </p>
+
+                <div className="mb-6">
+                  <div className="bg-[#B8C8E8]/10 rounded-lg p-4 mb-4">
+                    <p className="text-lg text-[#292B60] leading-relaxed">
+                      <strong>-Phospholipids</strong><br />
+                      These are the main components, they are responsible in reducing surface tension in the alveoli. Important examples include phosphatidylcholine (PC) and phosphatidylglycerol (PG)
+                    </p>
+                  </div>
+
+                  <div className="bg-[#B8C8E8]/10 rounded-lg p-4">
+                    <p className="text-lg text-[#292B60] mb-4 leading-relaxed">
+                      <strong>-Proteins</strong>
+                    </p>
+
+                    <div className="ml-4 space-y-4">
+                      <p className="text-lg text-[#292B60] leading-relaxed">
+                        <strong>SP-A (Surfactant Protein A):</strong> a hydrophilic protein that regulates the surfactant function. It binds to lipids and other surfactant components, which helps stabilize the surfactant structure and regulate its function. It also has immunomodulating properties and aids in the defense against pathogens
+                      </p>
+
+                      <p className="text-lg text-[#292B60] leading-relaxed">
+                        <strong>SP-B (Surfactant Protein B):</strong> a hydrophobic protein essential for forming the lipid bilayer on the alveolar surface. It helps stabilize the surfactant structure and reduce surface tension in the alveoli.
+                      </p>
+
+                      <p className="text-lg text-[#292B60] leading-relaxed">
+                        <strong>SP-C (Surfactant Protein C):</strong> similar to SP-B, it helps stabilize the surfactant structure and reduce surface tension in the alveoli. It can also interact with lipids and other surfactant proteins to regulate their function
+                      </p>
+
+                      <p className="text-lg text-[#292B60] leading-relaxed">
+                        <strong>SP-D (Surfactant protein D):</strong> a hydrophilic protein with immunomodulating properties that helps defend against pathogens, preventing respiratory infections
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-lg text-[#292B60] mb-6 leading-relaxed">
+                  To produce a biosynthetic pulmonary surfactant, we need an expression system to create these key elements. Here's where our hero Pichia pastoris comes in. This super-powerful yeast produces high-quality proteins in large quantities. With this microorganism on our side, we can produce the proteins necessary to maintain healthy, functional lungs. It's time to leverage this expression system in the fight for lung health!
+                </p>
+
+                <div className="text-center bg-gradient-to-r from-[#292B60] to-[#B8C8E8] text-white rounded-lg p-6">
+                  <p className="text-2xl font-bold">
+                    Let's save lungs! 🫁💙
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
           {/* Future Impact */}
           <div className="text-center mb-16">
             <h3 className="text-3xl font-bold text-[#292B60] mb-8">Proyección Futura</h3>
@@ -674,7 +735,7 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h3 className="text-2xl font-bold mb-6">Connect With Us</h3>
+              <h3 className="text-2xl font-bold mb-6">Connexith Us</h3>
               <div className="space-y-4">
                 <div className="flex items-center space-x-4">
                   <Mail className="w-6 h-6" />
@@ -727,7 +788,7 @@ export default function HomePage() {
               <span className="text-white font-bold">iGEM BUAP Puebla 2024</span>
             </div>
             <p className="text-white/70 text-center md:text-right">
-              © 2025 iGEM BUAP Puebla. Engineering biology for a better tomorrow.
+              © 2025 iGEM BUAP Pu
             </p>
           </div>
         </div>

@@ -31,7 +31,7 @@ const Education = () => {
     <div className="font-poppins">
       <header className="w-full">
         <div
-          className="w-full"
+          className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8"
           style={{
             backgroundImage: `linear-gradient(to right, var(--primary), oklch(from var(--primary) l c h / 0.5))`,
             backgroundSize: "cover",
@@ -39,38 +39,14 @@ const Education = () => {
             backgroundRepeat: "no-repeat",
           }}
         >
-          <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
-            <h1 className="text-4xl md:text-6xl font-unbounded font-semibold text-white pl-8 md:pl-16">Education</h1>
+          <div className="py-8 md:py-16 lg:py-24 flex items-center min-h-[180px] md:min-h-[220px] lg:min-h-[320px]">
+            <h1 className="text-2xl md:text-4xl lg:text-6xl font-unbounded font-semibold text-white">Education</h1>
           </div>
         </div>
       </header>
 
-      <div className="w-full px-24 py-8 bg-white">
-        <div className="bg-gradient-to-tl from-primary/15 to-white rounded-3xl p-8 border border-primary/30">
-          <div className="text-center mb-8">
-            <h3 className="text-3xl font-unbounded font-semibold mb-4 text-primary">Interview with an expert</h3>
-            <p className="text-lg max-w-3xl mx-auto leading-relaxed">
-              Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla
-            </p>
-          </div>
-          
-          <div className="relative max-w-4xl mx-auto">
-            <div className="aspect-video bg-white rounded-2xl shadow-2xl border border-primary/30 overflow-hidden">
-              <iframe
-                className="w-full h-full rounded-2xl"
-                src="https://www.youtube.com/embed/A3ZbLjDKfH0"
-                title="Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla"
-                frameBorder="0"
-                allowFullScreen
-                sandbox="allow-same-origin allow-scripts allow-popups"
-              >
-                Your browser does not support the embedded video element.
-              </iframe>
-            </div>
-          </div>
-        </div>
-
-        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 mt-4 md:mt-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
+      <div className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8 bg-white">
+        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
 
         <p className="text-sm md:text-lg text-primary mb-4 leading-relaxed font-poppins">
           Our iGEM BUAP-Puebla project targets people with pulmonary surfactant deficiency, 
@@ -124,61 +100,33 @@ const Education = () => {
           </p>
         </div>
 
-        <p className="text-sm md:text-lg text-primary mb-4 leading-relaxed font-poppins">
-          Among the proposed activities are:
-        </p>
+        <div className="bg-white rounded-2xl p-6 md:p-10 shadow-2xl border border-gray-100">
+          <div className="text-center">
+            <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-primary rounded-full mb-4 md:mb-6 shadow-lg">
+              <Target className="w-6 h-6 md:w-10 md:h-10 text-white" />
+            </div>
+            <h4 className="text-2xl md:text-4xl font-unbounded font-semibold mb-4 md:mb-6 text-primary">Objective</h4>
+            <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-6 md:mb-8 rounded-full"></div>
+            <p className="text-base md:text-xl leading-relaxed font-poppins text-primary/80 max-w-4xl mx-auto">
+              These activities are designed to adapt to different educational levels and sociocultural contexts. Our objective is not only to disseminate our project, but to spark scientific curiosity and help form citizens who are more aware of the impact of science and its various disciplines on society.
+            </p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-4 md:mb-6 mt-8 md:mt-12 border-b-2 border-primary pb-2">ACTIVITIES</h2>
 
         <div className="grid gap-4 md:gap-6 mb-6 md:mb-8">
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
               <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <Users className="w-7 h-7" />
+                <MessageCircle className="w-7 h-7" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
-                  Interactive workshops in schools (elementary to high school)
+                  Talks and discussion panels with high school and university students
                 </h4>
                 <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
-                  where through playful dynamics, models and simulated experiments, students will be able to learn:
-                </p>
-                <ul className="space-y-2 text-left">
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    What is pulmonary surfactant and why is it vital for breathing?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    How does the human body work from a cellular perspective?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    How does synthetic biology work?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    How can science help save lives?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    How to use the scientific method to solve a real-life problem?
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <BookOpen className="w-7 h-7" />
-              </div>
-              <div className="flex-1 text-center md:text-left">
-                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
-                  Educational Laboratory Activities
-                </h4>
-                <p className="text-sm md:text-lg text-foreground leading-relaxed font-poppins">
-                  Such as DNA extraction with household materials, to spark interest in molecular biology 
-                  and show the experimental basis of our project.
+                  {/* Dejar espacio para agregar texto */}
                 </p>
               </div>
             </div>
@@ -193,23 +141,35 @@ const Education = () => {
                 <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
                   Audiovisual Capsules and Digital Material
                 </h4>
-                <p className="text-sm md:text-lg text-foreground mb-3 md:mb-4 leading-relaxed font-poppins">
-                  Designed for social media and school platforms, using accessible and visually engaging language, covering topics such as:
+                <h5 className="text-base md:text-lg font-semibold text-primary mb-3">Interview with dr Noralizbeth Lara Flores</h5>
+                
+                <div className="bg-gradient-to-tl from-primary/15 to-white rounded-3xl p-4 md:p-6 border border-primary/30 mb-4">
+                  <div className="text-center mb-4">
+                    <h6 className="text-sm md:text-base font-medium text-primary mb-2">Interview with an expert</h6>
+                    <p className="text-xs md:text-sm text-primary/80">
+                      Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla
+                    </p>
+                  </div>
+                  
+                  <div className="relative max-w-4xl mx-auto">
+                    <div className="aspect-video bg-white rounded-2xl shadow-2xl border border-primary/30 overflow-hidden">
+                      <iframe
+                        className="w-full h-full rounded-2xl"
+                        src="https://www.youtube.com/embed/A3ZbLjDKfH0"
+                        title="Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla"
+                        frameBorder="0"
+                        allowFullScreen
+                        sandbox="allow-same-origin allow-scripts allow-popups"
+                      >
+                        Your browser does not support the embedded video element.
+                      </iframe>
+                    </div>
+                  </div>
+                </div>
+
+                <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
+                  {/* Dejar espacio para agregar texto */}
                 </p>
-                <ul className="space-y-2 text-left">
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    What do scientists do in a laboratory?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    How is a biotechnological solution developed?
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    What challenges does respiratory health face around the world?
-                  </li>
-                </ul>
               </div>
             </div>
           </div>
@@ -217,44 +177,17 @@ const Education = () => {
           <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
             <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
               <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <MessageCircle className="w-7 h-7" />
+                <Users className="w-7 h-7" />
               </div>
               <div className="flex-1 text-center md:text-left">
                 <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
-                  Talks and discussion panels with high school and university students
+                  Interactive workshops in schools (elementary to high school)
                 </h4>
-                <p className="text-sm md:text-lg text-foreground mb-3 md:mb-4 leading-relaxed font-poppins">
-                  to discuss:
+                <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
+                  {/* Dejar espacio para agregar texto */}
                 </p>
-                <ul className="space-y-2 text-left">
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    Biotechnology as a career of the future.
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    Ethics in science.
-                  </li>
-                  <li className="flex items-start text-foreground text-sm md:text-lg">
-                    <span className="text-primary mr-2">•</span>
-                    The role of youth in developing solutions for public health problems.
-                  </li>
-                </ul>
               </div>
             </div>
-          </div>
-        </div>
-
-        <div className="bg-white rounded-2xl p-6 md:p-10 shadow-2xl border border-gray-100">
-          <div className="text-center">
-            <div className="inline-flex items-center justify-center w-16 h-16 md:w-24 md:h-24 bg-primary rounded-full mb-4 md:mb-6 shadow-lg">
-              <Target className="w-6 h-6 md:w-10 md:h-10 text-white" />
-            </div>
-            <h4 className="text-2xl md:text-4xl font-unbounded font-semibold mb-4 md:mb-6 text-primary">Objective</h4>
-            <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-6 md:mb-8 rounded-full"></div>
-            <p className="text-base md:text-xl leading-relaxed font-poppins text-primary/80 max-w-4xl mx-auto">
-              These activities are designed to adapt to different educational levels and sociocultural contexts. Our objective is not only to disseminate our project, but to spark scientific curiosity and help form citizens who are more aware of the impact of science and its various disciplines on society.
-            </p>
           </div>
         </div>
       </div>

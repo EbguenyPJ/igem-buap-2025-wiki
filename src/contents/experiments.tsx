@@ -514,15 +514,15 @@ export function Experiments() {
   };
 
   return (
-    <div className="mx-auto mt-24 mb-20 max-w-6xl">
-      <h1 className="font-Poppins mb-10 text-center text-4xl font-bold text-primary">
+    <div className="mx-auto mt-16 md:mt-24 mb-16 md:mb-20 max-w-6xl px-4 md:px-8">
+      <h1 className="font-Poppins mb-6 md:mb-10 text-center text-2xl md:text-4xl font-bold text-primary">
         Experiments
       </h1>
 
       {/*GENETIC PROFILE */}
-      <div className="mb-10">
-        <section className="mb-5 border-b-2 border-primary">
-          <h2 className="font-poppins pb-2 text-2xl font-semibold text-primary">GENETIC PROFILE</h2>
+      <div className="mb-6 md:mb-10">
+        <section className="mb-3 md:mb-5 border-b-2 border-primary">
+          <h2 className="font-poppins pb-2 text-lg md:text-2xl font-semibold text-primary">GENETIC PROFILE</h2>
         </section>
 
         {geneticProfiles.map((profile, index) => (
@@ -548,17 +548,17 @@ export function Experiments() {
 
       {/*COOK BOOK */}
       <div>
-        <section className="mb-5 border-b-2 border-primary">
-          <h2 className="font-poppins pb-2 text-2xl font-semibold text-primary">
+        <section className="mb-3 md:mb-5 border-b-2 border-primary">
+          <h2 className="font-poppins pb-2 text-lg md:text-2xl font-semibold text-primary">
             <em>PICHIA PASTORIS</em> COOK BOOK
           </h2>
         </section>
 
         {recipes.map((recipe, rIndex) => (
           <>
-            <h3 className="mb-4 text-2xl font-semibold text-primary">{recipe.section}</h3>
-            <div key={rIndex} className="mb-8">
-              <div className="transform rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition-all hover:scale-[1.01] hover:shadow-lg">
+            <h3 className="mb-3 md:mb-4 text-lg md:text-2xl font-semibold text-primary">{recipe.section}</h3>
+            <div key={rIndex} className="mb-6 md:mb-8">
+              <div className="transform rounded-2xl border border-gray-200 bg-white p-4 md:p-6 shadow-sm transition-all hover:scale-[1.01] hover:shadow-lg">
                 <p className="mb-3 text-lg font-semibold text-gray-800">{recipe.title}</p>
 
                 {/* Aditional notes */}

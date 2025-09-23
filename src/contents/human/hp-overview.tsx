@@ -34,15 +34,15 @@ const Overview = () => {
   return (
 <div className="font-poppins bg-white">
       {/* Main Content Container */}
-      <div className="w-full px-24 py-8 bg-white">
+      <div className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8 bg-white">
         
         {/* Header Section */}
-        <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-unbounded font-semibold text-primary mb-6">Human Practices</h1>
-          <p className="text-xl md:text-2xl text-primary/90 font-medium mb-4 italic">
+        <div className="text-center mb-8 md:mb-16">
+          <h1 className="text-2xl md:text-4xl lg:text-5xl font-unbounded font-semibold text-primary mb-4 md:mb-6">Human Practices</h1>
+          <p className="text-lg md:text-xl lg:text-2xl text-primary/90 font-medium mb-3 md:mb-4 italic">
             "Biotechnology that breathes culture, ethics and social commitment."
           </p>
-          <p className="text-lg text-primary/80 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-base md:text-lg text-primary/80 max-w-4xl mx-auto leading-relaxed">
             Our project was born on November 14, 2024, inspired by the desire to transform curiosity into
             action. We create pulmonary surfactant solutions that not only solve real medical problems, but
             also touch lives and offer accessible alternatives for our community.
@@ -50,7 +50,7 @@ const Overview = () => {
         </div>
 
         {/* Three Pillars Cards */}
-        <div className="grid lg:grid-cols-3 gap-8 mb-16">
+        <div className="grid lg:grid-cols-3 gap-4 md:gap-8 mb-8 md:mb-16">
           {/* Pillar 1: Education */}
           <Card className="border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-80"
                 onClick={() => navigate('/education')}>
