@@ -5,20 +5,18 @@ import {
   Education,
   Engineering,
   Experiments,
-  History,
   Home,
   HumanPractices,
+  Members,
   Model,
   Notebook,
   Overview,
   Parts,
   Project,
-  Us,
   WetLab,
 } from "@/contents";
 import ProjectDescription from "@/components/project/ProjectDescription";
 import Entrepreneurship from "@/components/human-practices/Entrepreneurship";
-import IntegratedHumanPractices from "@/components/human-practices/IntegratedHumanPractices";
 import { Folder, Page } from "@/types/page-folder";
 
 export const pages: (Page | Folder)[] = [
@@ -52,11 +50,11 @@ export const pages: (Page | Folder)[] = [
     name: "Team",
     folder: [
       {
-        name: "Human Practices",
-        title: "Human Practices",
-        path: "/human-practices",
-        component: HumanPractices,
-        lead: "Describe how and why you chose your iGEM project.",
+        name: "Members",
+        title: "Members",
+        path: "/members",
+        component: Members,
+        lead: "Meet our team members and their contributions to the project.",
       },
       {
         name: "Project",
@@ -137,18 +135,18 @@ export const pages: (Page | Folder)[] = [
     name: "Human Practices",
     folder: [
       {
+        name: "Human Practices",
+        title: "Human Practices",
+        path: "/human-practices",
+        component: HumanPractices,
+        lead: "Describe how and why you chose your iGEM project.",
+      },
+      {
         name: "Overview",
         title: "Overview",
         path: "/overview",
         component: Overview,
         lead: "Overview of the Human Practices Team.",
-      },
-      {
-        name: "Us",
-        title: "Us",
-        path: "/us",
-        component: Us,
-        lead: "The Us prize recognizes exceptional effort to build a business case and commercialize an iGEM project.",
       },
       {
         name: "Education",
@@ -163,20 +161,6 @@ export const pages: (Page | Folder)[] = [
         path: "/entrepreneurship",
         component: Entrepreneurship,
         lead: "Transforming healthcare through synthetic biology innovation and business opportunities.",
-      },
-      {
-        name: "Integrated Human Practices",
-        title: "Integrated Human Practices",
-        path: "/integrated-human-practices",
-        component: IntegratedHumanPractices,
-        lead: "Comprehensive approach to responsible synthetic biology and stakeholder engagement.",
-      },
-      {
-        name: "History",
-        title: "History",
-        path: "/history",
-        component: History,
-        lead: "Innovative educational tools and outreach activities have the ability to establish a two-way dialogue with new communities by discussing public values and the science behind synthetic biology.",
       },
     ],
   },

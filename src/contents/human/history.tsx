@@ -3,21 +3,6 @@ import { Lightbulb, Users, Award } from "lucide-react";
 const History = () => {
   return (
     <div className="font-poppins">
-      <header className="w-full">
-        <div
-          className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8"
-          style={{
-            backgroundImage: `linear-gradient(to right, var(--primary), oklch(from var(--primary) l c h / 0.5))`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-        >
-          <div className="py-8 md:py-16 lg:py-24 flex items-center min-h-[180px] md:min-h-[220px] lg:min-h-[320px]">
-            <h1 className="text-2xl md:text-4xl lg:text-6xl font-unbounded font-semibold text-white">History</h1>
-          </div>
-        </div>
-      </header>
       <div className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8 bg-white">
         <div>
           <div>

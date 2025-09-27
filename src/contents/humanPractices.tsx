@@ -1,25 +1,82 @@
-import { MemberCard } from "@/components/team/MemberCard";
-import { TEAMS_MEMBERS } from "@/consts/teams-members";
-
-const teamHumanPractices = TEAMS_MEMBERS[0]; // First element of the array
+import { History } from "@/contents/human/history";
+import { Us } from "@/contents/human/us";
+import IntegratedHumanPractices from "@/components/human-practices/IntegratedHumanPractices";
+import { useEffect } from "react";
 
 export function HumanPractices() {
+  useEffect(() => {
+    const mainEl = document.querySelector("main") as HTMLElement | null;
+    if (!mainEl) return;
+    const removedClasses: string[] = [];
+    ["h-screen", "items-center", "justify-center"].forEach(cls => {
+      if (mainEl.classList.contains(cls)) {
+        mainEl.classList.remove(cls);
+        removedClasses.push(cls);
+      }
+    });
+    const prev = {
+      height: mainEl.style.height,
+      alignItems: mainEl.style.alignItems,
+      justifyContent: mainEl.style.justifyContent,
+    };
+    mainEl.style.height = "auto";
+    mainEl.style.alignItems = "stretch";
+    mainEl.style.justifyContent = "flex-start";
+    return () => {
+      removedClasses.forEach(c => mainEl.classList.add(c));
+      mainEl.style.height = prev.height;
+      mainEl.style.alignItems = prev.alignItems;
+      mainEl.style.justifyContent = prev.justifyContent;
+    };
+  }, []);
+
   return (
-    <section className="flex h-full flex-col items-center py-10">
-      <header className="flex flex-col items-center justify-center gap-x-4 gap-y-4 md:flex-row">
-        <img
-          src={teamHumanPractices.logoUrl}
-          alt={`Team ${teamHumanPractices.name} - Logo`}
-          className="aspect-square size-24"
-        />
-        <h2 className="text-center text-2xl font-bold">{teamHumanPractices.name}</h2>
+    <div className="font-poppins">
+      {/* Main Title */}
+      <header className="w-full">
+        <div
+          className="w-full px-4 md:px-8 lg:px-24 py-4 md:py-8"
+          style={{
+            backgroundImage: `linear-gradient(to right, var(--primary), oklch(from var(--primary) l c h / 0.5))`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+            backgroundRepeat: "no-repeat",
+          }}
+        >
+          <div className="py-8 md:py-16 lg:py-24 flex items-center min-h-[180px] md:min-h-[220px] lg:min-h-[320px]">
+            <h1 className="text-2xl md:text-4xl lg:text-6xl font-unbounded font-semibold text-white">Human Practices</h1>
+          </div>
+        </div>
       </header>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 px-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-        {teamHumanPractices.members.map(({ name, avatarUrl, ...rest }, index) => (
-          <MemberCard key={index} name={name} avatarUrl={avatarUrl} {...rest} />
-        ))}
+      <div className="w-full bg-white">
+        {/* HISTORY SECTION */}
+        <section id="history" className="mb-16 md:mb-20">
+          <div className="text-center mb-8 md:mb-12 px-4 md:px-8 lg:px-24 pt-8">
+            <h2 className="text-3xl md:text-4xl font-unbounded font-semibold text-primary mb-4">History</h2>
+            <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-6 rounded-full"></div>
+          </div>
+          <History />
+        </section>
+
+        {/* ABOUT US SECTION */}
+        <section id="about-us" className="mb-16 md:mb-20">
+          <div className="text-center mb-8 md:mb-12 px-4 md:px-8 lg:px-24">
+            <h2 className="text-3xl md:text-4xl font-unbounded font-semibold text-primary mb-4">About Us</h2>
+            <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-6 rounded-full"></div>
+          </div>
+          <Us />
+        </section>
+
+        {/* INTEGRATED HUMAN PRACTICES SECTION */}
+        <section id="integrated-human-practices" className="mb-16 md:mb-20">
+          <div className="text-center mb-8 md:mb-12 px-4 md:px-8 lg:px-24">
+            <h2 className="text-3xl md:text-4xl font-unbounded font-semibold text-primary mb-4">Integrated Human Practices</h2>
+            <div className="w-24 md:w-32 h-1 bg-primary mx-auto mb-6 rounded-full"></div>
+          </div>
+          <IntegratedHumanPractices />
+        </section>
       </div>
-    </section>
+    </div>
   );
 }

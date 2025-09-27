@@ -1,32 +1,25 @@
-import { Inspirations } from "@/components/Inspirations";
+import { MemberCard } from "@/components/team/MemberCard";
+import { TEAMS_MEMBERS } from "@/consts/teams-members";
+
+const teamHumanPractices = TEAMS_MEMBERS[0]; // First element of the array
 
 export function Members() {
   return (
-    <>
-      <div className="row">
-        <div className="col-8">
-          <h2>What Should this Page Contain?</h2>
-          <hr />
-          <ul>
-            <li>Include pictures of your teammates, don't forget instructors and advisors!</li>
-            <li>
-              You can add a small biography or a few words from each team member, to tell us what
-              you like, and what motivated you to participate in iGEM.
-            </li>
-            <li>
-              Present your lab environment, your institution, and perhaps glimpses of your city or
-              region.
-            </li>
-            <li>Showcase the expertise and guidance of your instructors and advisors.</li>
-          </ul>
-          <div className="bd-callout bd-callout-info">
-            <strong>Important:</strong> Remember that your wiki will be archived and remain publicly
-            accessible. Be mindful of the personal information you share. Avoid posting sensitive
-            details. Be sure everyone shown in pictures agree to them being shown.
-          </div>
-        </div>
-        {/* <Inspirations inspirationLinkList={links} />/ */}
+    <section className="flex h-full flex-col items-center py-10">
+      <header className="flex flex-col items-center justify-center gap-x-4 gap-y-4 md:flex-row">
+        <img
+          src={teamHumanPractices.logoUrl}
+          alt={`Team ${teamHumanPractices.name} - Logo`}
+          className="aspect-square size-24"
+        />
+        <h2 className="text-center text-2xl font-bold">{teamHumanPractices.name}</h2>
+      </header>
+
+      <div className="mt-8 grid grid-cols-1 gap-6 px-8 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        {teamHumanPractices.members.map(({ name, avatarUrl, ...rest }, index) => (
+          <MemberCard key={index} name={name} avatarUrl={avatarUrl} {...rest} />
+        ))}
       </div>
-    </>
+    </section>
   );
 }

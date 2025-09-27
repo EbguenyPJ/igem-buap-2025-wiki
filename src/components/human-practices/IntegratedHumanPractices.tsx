@@ -2,9 +2,7 @@ import React from 'react';
 
 const IntegratedHumanPractices: React.FC = () => {
   return (
-    <div className="max-w-6xl mx-auto mt-24 mb-20">
-      <h1 className="font-Poppins mb-6 text-center text-4xl font-bold text-primary">Integrated Human Practices</h1>
-      
+    <div className="max-w-6xl mx-auto mb-20 px-4 md:px-8 lg:px-24">
       <div className="space-y-8">
         {/* Header Section */}
         <div className="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg border-l-4 border-purple-500">

@@ -30,21 +30,6 @@ const Us = () => {
 
   return (
     <div className="font-poppins">
-      <header className="w-full">
-        <div
-          className="w-full"
-          style={{
-            backgroundImage: `linear-gradient(to right, var(--primary), oklch(from var(--primary) l c h / 0.5))`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-        >
-                    <div className="px-4 py-16 md:py-24 flex items-center min-h-[220px] md:min-h-[320px]">
-            <h1 className="text-4xl md:text-6xl font-unbounded font-semibold text-white pl-8 md:pl-16">About Us</h1>
-          </div>
-        </div>
-      </header>
       <div className="w-full px-6 md:px-8 lg:px-24 py-8 md:py-8 bg-white">
             {/* Bioethics Section - Redesigned */}
             <div className="bg-white rounded-2xl p-8 md:p-10 mb-12 md:mb-10 shadow-2xl border border-gray-100">
