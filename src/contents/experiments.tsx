@@ -610,7 +610,7 @@ export function Experiments() {
                     <div key={sIndex} className="flex flex-col gap-2">
                       {/* Paso numerado */}
                       <div className="flex items-start gap-3">
-                        <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary/85 font-bold text-white">
+                        <div className="flex h-7 w-7 min-h-[28px] min-w-[28px] items-center justify-center rounded-full bg-primary/85 font-bold text-white text-sm">
                           {sIndex + 1}
                         </div>
                         <p className="text-gray-700">{step.text}</p>

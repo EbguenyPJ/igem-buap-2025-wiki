@@ -127,16 +127,16 @@ export function Parts() {
 
       {/* Content based on active tab */}
       {activeTab === 'overview' && (
-        <div className="overflow-x-auto rounded-xl border-1 border-gray-200 shadow-md">
-          <table className="w-full text-xs md:text-sm min-w-[800px]">
+        <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-md">
+          <table className="w-full text-xs md:text-sm min-w-[800px] table-fixed">
             {/* Encabezado con degradado */}
             <thead className="bg-gradient-to-r from-primary to-blue-900 text-white">
               <tr>
-                <th className="p-2 md:p-3 text-center font-semibold min-w-[120px]">Accession Number</th>
-                <th className="p-2 md:p-3 text-center font-semibold min-w-[100px]">Part Type</th>
-                <th className="p-2 md:p-3 text-center font-semibold min-w-[80px]">Length</th>
-                <th className="p-2 md:p-3 text-center font-semibold min-w-[80px]">Status</th>
-                <th className="p-2 md:p-3 text-center font-semibold min-w-[300px]">Description</th>
+                <th className="p-2 md:p-3 text-center font-semibold w-[120px]">Accession Number</th>
+                <th className="p-2 md:p-3 text-center font-semibold w-[100px]">Part Type</th>
+                <th className="p-2 md:p-3 text-center font-semibold w-[80px]">Length</th>
+                <th className="p-2 md:p-3 text-center font-semibold w-[80px]">Status</th>
+                <th className="p-2 md:p-3 text-center font-semibold w-auto">Description</th>
               </tr>
             </thead>
 
@@ -144,11 +144,11 @@ export function Parts() {
             <tbody>
               {parts.map((part, index) => (
                 <tr key={index} className="border-t transition-colors hover:bg-blue-50">
-                  <td className="p-2 md:p-3 text-center font-semibold text-gray-800 text-xs md:text-sm">{part.accession}</td>
-                  <td className="p-2 md:p-3 text-center text-gray-600 text-xs md:text-sm">{part.type}</td>
+                  <td className="p-2 md:p-3 text-center font-semibold text-gray-800 text-xs md:text-sm break-words">{part.accession}</td>
+                  <td className="p-2 md:p-3 text-center text-gray-600 text-xs md:text-sm break-words">{part.type}</td>
                   <td className="p-2 md:p-3 text-center text-xs md:text-sm">{part.length}</td>
                   <td className="p-2 md:p-3 text-center text-gray-500 italic text-xs md:text-sm">{part.status}</td>
-                  <td className="p-2 md:p-3 text-justify leading-relaxed text-gray-700 text-xs md:text-sm">
+                  <td className="p-2 md:p-3 text-justify leading-relaxed text-gray-700 text-xs md:text-sm break-words">
                     {part.description}
                   </td>
                 </tr>

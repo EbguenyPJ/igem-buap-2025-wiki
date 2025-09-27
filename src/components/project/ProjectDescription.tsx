@@ -128,6 +128,10 @@ const ProjectDescription: React.FC = () => {
             <p className="text-xl font-semibold text-purple-800 text-center">
               This is the story of how SurFactory came to be, with a humanitarian, environmental, and ethical perspective.
             </p>
+            
+            <p className="text-gray-700 leading-relaxed mt-4">
+              Our project seeks to establish the foundation for producing a biosynthetic pulmonary surfactant using Pichia pastoris strains X-33 and KM-71. These yeast systems are well suited for recombinant protein expression, offering high yields, proper post-translational modifications, and scalability. X-33 provides robust productivity, while KM-71 allows tighter regulation of expression, making their combined use a powerful platform. By leveraging these advantages, we aim to create a sustainable, efficient, and scalable pathway for producing functional surfactant proteins.
+            </p>
           </div>
           
           {/* Tochtli Reading Image */}
@@ -150,47 +154,47 @@ const ProjectDescription: React.FC = () => {
         
         <div className="space-y-3 text-sm text-gray-700">
           <p className="leading-relaxed">
-            <span className="font-semibold">1.</span> Hall SB, Zuo YY. The biophysical function of pulmonary surfactant. Biophys J. junio de 2024;123(12):1519-30.
+            <span className="font-semibold">1.</span> Hall SB, Zuo YY. The biophysical function of pulmonary surfactant. Biophys J. June 2024;123(12):1519-30.
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">2.</span> Milad N, Morissette MC. Revisiting the role of pulmonary surfactant in chronic inflammatory lung diseases and environmental exposure. Eur Respir Rev. 31 de diciembre de 2021;30(162):210077.
+            <span className="font-semibold">2.</span> Milad N, Morissette MC. Revisiting the role of pulmonary surfactant in chronic inflammatory lung diseases and environmental exposure. Eur Respir Rev. December 31, 2021;30(162):210077.
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">3.</span> Aziz A, Ohlsson A. Surfactant for pulmonary haemorrhage in neonates. Cochrane Neonatal Group, editor. Cochrane Database Syst Rev [Internet]. 3 de febrero de 2020 [citado 12 de septiembre de 2025];2020(2). Disponible en: http://doi.wiley.com/10.1002/14651858.CD005254.pub4
+            <span className="font-semibold">3.</span> Aziz A, Ohlsson A. Surfactant for pulmonary haemorrhage in neonates. Cochrane Neonatal Group, editor. Cochrane Database Syst Rev [Internet]. February 3, 2020 [cited September 12, 2025];2020(2). Available at: http://doi.wiley.com/10.1002/14651858.CD005254.pub4
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">4.</span> Bali Vinayak. Lung Surfactants Market Report 2025 (Global Edition) [Internet]. India: Cognitive Market Research; 2021. (Pharma & Healthcare). Report No.: 8th edition. Disponible en: https://www.cognitivemarketresearch.com/lung-surfactants-market-report
+            <span className="font-semibold">4.</span> Bali Vinayak. Lung Surfactants Market Report 2025 (Global Edition) [Internet]. India: Cognitive Market Research; 2021. (Pharma & Healthcare). Report No.: 8th edition. Available at: https://www.cognitivemarketresearch.com/lung-surfactants-market-report
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">5.</span> Alvis N, Valenzuela MT. Los QALYs y DALYs como indicadores sintéticos de salud. Rev Médica Chile [Internet]. septiembre de 2010 [citado 12 de septiembre de 2025];138. Disponible en: http://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0034-98872010001000005&lng=en&nrm=iso&tlng=en
+            <span className="font-semibold">5.</span> Alvis N, Valenzuela MT. Los QALYs y DALYs como indicadores sintéticos de salud. Rev Médica Chile [Internet]. September 2010 [cited September 12, 2025];138. Available at: http://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0034-98872010001000005&lng=en&nrm=iso&tlng=en
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">6.</span> De Silva S, Higgins AM. Clinimetrics: The quality adjusted life year. J Physiother. enero de 2023;69(1):58-9.
+            <span className="font-semibold">6.</span> De Silva S, Higgins AM. Clinimetrics: The quality adjusted life year. J Physiother. January 2023;69(1):58-9.
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">7.</span> Guillermo Salinas-Escudero, et al. Economic evaluation of the use of exogenous pulmonary surfactants in preterm newborns in a Mexican population. Disponible en: https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0036-36342012000700010
+            <span className="font-semibold">7.</span> Guillermo Salinas-Escudero, et al. Economic evaluation of the use of exogenous pulmonary surfactants in preterm newborns in a Mexican population. Available at: https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S0036-36342012000700010
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">8.</span> Buendia J, Patiño DG. Budget Impact Analysis of Surfactant Therapy for Bronchiolitis In Critically Ill Infants: The Colombian National Health System Perspective [Internet]. In Review; 2021 [citado 12 de septiembre de 2025]. Disponible en: https://www.researchsquare.com/article/rs-154452/v1
+            <span className="font-semibold">8.</span> Buendia J, Patiño DG. Budget Impact Analysis of Surfactant Therapy for Bronchiolitis In Critically Ill Infants: The Colombian National Health System Perspective [Internet]. In Review; 2021 [cited September 12, 2025]. Available at: https://www.researchsquare.com/article/rs-154452/v1
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">9.</span> Magni T, Ragni C, Pelizzi N, Sharma S, Perez-Kempner L, Turkstra E, et al. Health Economic Studies of Surfactant Replacement Therapy in Neonates with Respiratory Distress Syndrome: A Systematic Literature Review. PharmacoEconomics - Open. mayo de 2023;7(3):359-71.
+            <span className="font-semibold">9.</span> Magni T, Ragni C, Pelizzi N, Sharma S, Perez-Kempner L, Turkstra E, et al. Health Economic Studies of Surfactant Replacement Therapy in Neonates with Respiratory Distress Syndrome: A Systematic Literature Review. PharmacoEconomics - Open. May 2023;7(3):359-71.
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">10.</span> Yao W, Jensen I, Claussen M, Dandurand K, Buffington B, Fuentes D, et al. Health Economics of Selective Early Rescue Surfactant Administration and Standard Surfactant Administration for Newborns With Respiratory Distress Syndrome. J Pediatr Pharmacol Ther. 1 de diciembre de 2022;27(8):695-702.
+            <span className="font-semibold">10.</span> Yao W, Jensen I, Claussen M, Dandurand K, Buffington B, Fuentes D, et al. Health Economics of Selective Early Rescue Surfactant Administration and Standard Surfactant Administration for Newborns With Respiratory Distress Syndrome. J Pediatr Pharmacol Ther. December 1, 2022;27(8):695-702.
           </p>
           
           <p className="leading-relaxed">
-            <span className="font-semibold">11.</span> Duarte AC, Costa EC, Filipe HAL, Saraiva SM, Jacinto T, Miguel SP, et al. Animal-derived products in science and current alternatives. Biomater Adv. agosto de 2023;151:213428.
+            <span className="font-semibold">11.</span> Duarte AC, Costa EC, Filipe HAL, Saraiva SM, Jacinto T, Miguel SP, et al. Animal-derived products in science and current alternatives. Biomater Adv. August 2023;151:213428.
           </p>
         </div>
       </div>

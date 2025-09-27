@@ -32,7 +32,7 @@ export const TEAMS_MEMBERS: Team[] = [
         career: "Lic.en Medicina",
         linkedinUrl: "www.linkedin.com/in/lei-serrano-953b11362",
         email: "leilani.moraless@alumno.buap.mx",
-        role: "Team Leader Substitute",
+        role: "Student",
         location: "Puebla, Puebla.",
         academicProfile:
           'A 3rd-year medical student with a background in the International Baccalaureate and the "Diploma Programme", where early research skills were developed. Passionate about medical genetics, neuroscience, and psychiatric genomics. Committed to continuous learning, scientific congress participation, and human-centered care that values empathy, knowledge-sharing, and holistic patient understanding.',
@@ -130,7 +130,7 @@ export const TEAMS_MEMBERS: Team[] = [
         role: "Team Leader",
         location: "Puebla, Pue.",
         academicProfile:
-          "I'm part of the Central Investigation Laboratory team at the Faculty of Medicine at my uni, and an active member of Psychsign. My aim is to contribute to the development of interdisciplinary projects that generate evidence of scientific value.",
+          "I am a medical student with strong motivation for research; I have participated in scientific projects that have strengthened my interest in science and my enthusiasm for continuing to learn and explore new ideas.",
         personalQuote: "The power to make your dreams come true is within you.",
       },
       {
