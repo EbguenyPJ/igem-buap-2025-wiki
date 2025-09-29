@@ -1,7 +1,7 @@
 import { TochtliDialogue } from "@/components/visuals/TochtliDialogue";
 import { WaveDivider } from "@/components/visuals/WaveDivider";
 import { homeDialogues } from "@/consts/dialogues/home-dialogs";
-import SurFactory from '@/assets/images/SurFactory.svg';
+const SurFactory = 'https://static.igem.wiki/teams/5575/wikisresource/img-3804.webp';
 
 import { useState, useEffect } from "react";
 import { AnimatePresence } from "framer-motion";

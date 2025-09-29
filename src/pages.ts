@@ -1,5 +1,6 @@
 import {
   Attributions,
+  Contribution,
   Description,
   DryLab,
   Education,
@@ -33,6 +34,13 @@ export const pages: (Page | Folder)[] = [
     path: "/attributions",
     component: Attributions,
     lead: "Hola attributions",
+  },
+  {
+    name: "Contribution",
+    title: "Contribution",
+    path: "/contribution",
+    component: Contribution,
+    lead: "Make a useful contribution for future iGEM teams and document it on this page.",
   },
   {
     name: "Project",
