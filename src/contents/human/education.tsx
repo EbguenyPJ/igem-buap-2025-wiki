@@ -1,4 +1,4 @@
-import { BookOpen, Users, Target, MessageCircle, Video } from "lucide-react";
+import { Target } from "lucide-react";
 import { useEffect } from "react";
 
 const Education = () => {
@@ -48,37 +48,9 @@ const Education = () => {
       <div className="w-full px-6 md:px-8 lg:px-24 py-8 md:py-8 bg-white">
         <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 border-b-2 border-primary pb-2">TARGET AUDIENCE</h2>
 
-        <p className="text-sm md:text-lg text-primary mb-6 leading-relaxed font-poppins">
-          Our iGEM BUAP-Puebla project targets people with pulmonary surfactant deficiency, 
-          recognizing that this deficiency can manifest in various pathologies and conditions, both 
-          genetic and acquired, affecting different age groups. We found in the literature that many of these pathologies point to mutations in the proteins 
-          that compose pulmonary surfactant (SP-A, SP-B, SP-C and SP-D), especially the hydrophobic ones 
-          SP-B and SP-C causing disorders that affect from neonates to adults, so we detected 
-          potential in the SP-B protein for its therapeutic impact, given that these proteins are essential 
-          for reducing surface tension in the alveoli.
-        </p>
-
-        <div className="bg-background p-6 md:p-6 rounded-lg mb-8">
-          <blockquote className="border-l-4 border-primary pl-3 md:pl-4 mb-4 bg-white p-3 md:p-4 rounded">
-            <p className="text-sm md:text-lg text-primary italic leading-relaxed font-poppins">
-              A recent review study highlights that "mutations in key surfactant components, including SP‑B and SP‑C, result in clinical manifestations 
-              ranging from severe neonatal respiratory failure to interstitial lung disease 
-              in adults" (Cooney et al., 2022, p. X).
-            </p>
-          </blockquote>
-
-          <p className="text-sm md:text-lg text-primary leading-relaxed font-poppins">
-            This type of studies support our decision to maintain a broad scope where we can 
-            develop and compare differences in protein expression, processing and folding according to systems from E. coli, Y. lipolytica and P. pastoris, to enhance the production of 
-            surfactant proteins and provide flexibility allowing to adjust therapeutic strategies according to pathology 
-            and patient profile.
-          </p>
-        </div>
-
-        <div className="text-xs md:text-sm text-primary mb-8 md:mb-10 p-4 md:p-4 bg-background border-l-4 border-blue-400 rounded">
-          <p className="font-semibold mb-1 font-poppins">Reference:</p>
-          <p className="font-poppins leading-relaxed">Cooney, A. L., Wambach, J. A., Sinn, P. L., & McCray Jr, P. B. (2022). Gene therapy potential for 
-          genetic disorders of surfactant dysfunction. <em>Frontiers in Genome Editing</em>, 3, 785829. <a href="https://doi.org/10.3389/fgeed.2021.785829" className="text-blue-600 hover:underline break-all">https://doi.org/10.3389/fgeed.2021.785829</a>
+        <div className="bg-white rounded-2xl p-6 md:p-8 shadow-2xl border border-gray-100">
+          <p className="text-base md:text-lg leading-relaxed font-poppins text-primary/90">
+            In response to the needs we identified through the surveys we conducted and our review of scientific literature, we decided to focus our medical and scientific outreach both on the general public and on healthcare professionals, encouraging them to learn more about neonatal respiratory distress syndrome, what synthetic biology is, and how it can help us address many of today's challenges. However, our purpose was not only to share what we had discovered, but also to learn from those unfamiliar with the topic and to understand how best to communicate this knowledge. At the same time, we sought to connect with those who live this reality firsthand: newborns requiring surfactant treatment, their families, and to better understand what daily life is like for them as they stay by their babies' side in the neonatal intensive care unit. We were deeply interested not only in the medical aspects of the condition, but also in the profoundly human experience of facing uncertainty, emotions, and the everyday challenges that come with caring for a child in such a fragile situation.
           </p>
         </div>
 
@@ -115,80 +87,704 @@ const Education = () => {
 
         <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 mt-10 md:mt-12 border-b-2 border-primary pb-2">ACTIVITIES</h2>
 
-        <div className="grid gap-6 md:gap-6 mb-8 md:mb-8">
-          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-4">
-              <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <MessageCircle className="w-7 h-7" />
+        {/* Talks and discussion panels subsection */}
+        <div className="mb-12">
+          <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
+            Talks and discussion panels with high school and university students
+          </h3>
+          
+          <div className="space-y-8">
+            {/* Activity 1 */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Biotechnology and Medicine: An Introduction to Recombinant Pulmonary Surfactant
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Lya Itzel Sánchez Torres, Mariana Hernandez Cruz, Leilani Morales Serrano, Laura Jazmín Hernández Aguirre, Lucina del Carmen Tecuapetla Medina</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">First-semester biotechnology students (~35)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Biotechnology: Overview of applications, body organization, central dogma, and genetic/protein engineering.</li>
+                      <li>• Medicine: What pulmonary surfactant is, its role in breathing, consequences of deficiency, and current treatment challenges.</li>
+                      <li>• Approach: Simple yet rigorous, highlighting the social impact of science.</li>
+                    </ul>
+                  </div>
+                </div>
               </div>
-              <div className="flex-1 text-center md:text-left">
-                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 md:mb-3 border-b-2 border-primary pb-1">
-                  Talks and discussion panels with high school and university students
-                </h4>
-                <p className="text-sm md:text-lg text-primary mb-4 md:mb-4 leading-relaxed font-poppins">
-                  {/* Dejar espacio para agregar texto */}
-                </p>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">Students showed strong interest and engagement, asking thoughtful questions at the end.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Clinical understanding: Students gained insight into the critical role of pulmonary surfactant in respiration and the severe consequences of its deficiency in premature infants.</li>
+                    <li>• Biotechnological application: They learned how biotechnology enables the production of recombinant surfactant</li>
+                    <li>• Medical and societal impact: They recognized the significance of this innovation, illustrating the link between basic science and public health benefits.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/presentaci-n-del-equipo-al-grupo-2.webp" 
+                  alt="Team presentation to biotechnology students"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-9059.webp" 
+                  alt="Team presentation activity"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Activity 2 */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                The Pulmonary Surfactant, Our Intimate Friend
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Mariana Hernandez Cruz, Leilani Morales Serrano, María Fernanda López Ramírez, Yoadid Altamirano Angeles</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">7th-semester medical students (~20)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <p className="text-sm md:text-base text-primary/80 mb-2">Duration & Context: 30-minute lecture within Dr. Sergio Alonso Soriano's course "Nosology and Clinical Aspects of the Respiratory System."</p>
+                    <p className="text-sm md:text-base text-primary/80 mb-2">Content Flow:</p>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• General concepts of the cell and levels of biological organization.</li>
+                      <li>• Introduction to biotechnology: definition and applications.</li>
+                      <li>• Pulmonary surfactant: composition, functions, and role in respiratory physiology.</li>
+                      <li>• Main pathologies: RDS 1 and ARDS, and the potential impact of synthetic surfactant on public health.</li>
+                    </ul>
+                    <p className="text-sm md:text-base text-primary/80 mt-2">Approach: Gradual, clear, and rigorous, linking biotechnology to medical practice.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">Students demonstrated strong interest and engagement, asking questions and sharing comments. Dr. Soriano congratulated the team and encouraged continued effort.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Students understood how pulmonary surfactant reduces surface tension in the lungs, enabling efficient gas exchange and normal breathing.</li>
+                    <li>• They recognized the consequences of surfactant deficiency, particularly in neonatal respiratory distress syndrome and other pulmonary disorders.</li>
+                    <li>• They appreciated surfactant not only as a molecular mechanism but also as a vital ally in sustaining life and guiding advances in respiratory medicine.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-11.webp" 
+                  alt="Medical students presentation"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-10.webp" 
+                  alt="Medical students activity"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Activity 3 */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Presentation to 7th-Semester Biotechnology Students: "Pulmonary Surfactant: Genetic Engineering for Breathing"
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Diana Belen Marcial Reyes, Lya Itzel Sánchez Torres, Mariana Hernandez Cruz, Leilani Morales Serrano</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">7th-semester biotechnology students (~30 students)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Introduced the recombinant pulmonary surfactant project and the team's work.</li>
+                      <li>• Covered technical aspects: vector design, induction strategies, protein purification, and process optimization.</li>
+                      <li>• Discussed pulmonary surfactant from a medical perspective, connecting biology to clinical relevance.</li>
+                      <li>• Highlighted challenges of biotechnological production and advantages of recombinant versus animal-derived products.</li>
+                      <li>• Emphasized how laboratory knowledge can have a tangible societal and industrial impact.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">Students showed strong interest in technical details, asking questions about purification protocols and research strategies. Active participation indicated their engagement with applying knowledge beyond the classroom.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Students learned how genetic engineering enables the production of recombinant pulmonary surfactant, providing a safer and more reliable alternative to animal-derived sources.</li>
+                    <li>• They understood the impact of engineered surfactant in treating respiratory distress syndrome, especially in premature infants, improving survival and outcomes.</li>
+                    <li>• Integration of science and medicine: They appreciated how combining molecular biology, genetics, and medicine leads to practical therapies that directly enhance human health.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-9.webp" 
+                  alt="Biotechnology students presentation"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-9273.webp" 
+                  alt="Biotechnology students activity"
+                  className="w-full rounded-lg border shadow-sm"
+                />
               </div>
             </div>
           </div>
+        </div>
 
-          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-4 md:space-y-0 md:space-x-4">
-              <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <Video className="w-7 h-7" />
-              </div>
-              <div className="flex-1 text-center md:text-left">
-                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
-                  Audiovisual Capsules and Digital Material
-                </h4>
-                <h5 className="text-base md:text-lg font-semibold text-primary mb-3">Interview with dr Noralizbeth Lara Flores</h5>
-                
-                <div className="bg-gradient-to-tl from-primary/15 to-white rounded-3xl p-4 md:p-6 border border-primary/30 mb-4">
-                  <div className="text-center mb-4">
-                    <h6 className="text-sm md:text-base font-medium text-primary mb-2">Interview with an expert</h6>
-                    <p className="text-xs md:text-sm text-primary/80">
-                      Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla
-                    </p>
-                  </div>
+        {/* Audiovisual Capsules subsection */}
+        <div className="mb-12">
+          <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
+            Audiovisual Capsules and Digital Material
+          </h3>
+          
+          <div className="space-y-8">
+            {/* Science Communication Through Social Media */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Science Communication Through Social Media
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">The general population</p>
                   
-                  <div className="relative max-w-4xl mx-auto">
-                    <div className="aspect-video bg-white rounded-2xl shadow-2xl border border-primary/30 overflow-hidden">
-                      <iframe
-                        className="w-full h-full rounded-2xl"
-                        src="https://www.youtube.com/embed/A3ZbLjDKfH0"
-                        title="Why are yeasts key in synthetic biology? | iGEM BUAP-Puebla"
-                        frameBorder="0"
-                        allowFullScreen
-                        sandbox="allow-same-origin allow-scripts allow-popups"
-                      >
-                        Your browser does not support the embedded video element.
-                      </iframe>
+                  <h5 className="font-semibold text-primary mb-2">Audience Reached:</h5>
+                  <p className="text-sm md:text-base text-primary/80">511 people total (Instagram: 351, Facebook: 39, TikTok: 105, YouTube: 16)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Designed infographics and edited images to explain the iGEM competition, its scope, and our activities (e.g., school lectures, media appearances).</li>
+                      <li>• Created short videos using simple analogies (e.g., kittens to explain surfactant deficiency) to make scientific content engaging and accessible.</li>
+                      <li>• Leveraged social media to connect with international iGEM teams, facilitating joint activities and experience exchange.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">The audience responded positively, engaging with posts and maintaining ongoing interaction. Our growing online community motivates us to continue promoting science and inspiring younger generations.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Mass media has a broad-reaching impact and is essential for science communication.</li>
+                    <li>• Gained valuable experience in managing online communities and sharing high-quality scientific content responsibly.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-15.webp" 
+                  alt="Social media science communication"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-14.webp" 
+                  alt="Social media content"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Why Yeasts Are Key in Synthetic Biology */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Why Yeasts Are Key in Synthetic Biology: Interview with Dr. Norarizbeth Lara Flores
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Mariana Hernandez Cruz, Leilani Morales Serrano</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Students and individuals interested in synthetic biology, microbiology, biomedicine, medicine, biochemistry, microbial genetics, pharmaceutical applications, and human health. The general public with access to the digital platform was also welcome.</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Audience Reached:</h5>
+                  <p className="text-sm md:text-base text-primary/80">3,047 people total (YouTube: 157, Instagram: 2,890)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <p className="text-sm md:text-base text-primary/80 mb-2">Conducted an interview with Dr. Norarizbeth Lara Flores, expert in biochemistry and microbial genetics.</p>
+                    <p className="text-sm md:text-base text-primary/80 mb-2">Covered topics including:</p>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Advantages of using yeasts for recombinant protein expression.</li>
+                      <li>• Ease of handling and mechanisms for therapeutic applications.</li>
+                      <li>• Applications of yeast in pharmaceutical, food, and environmental industries.</li>
+                      <li>• Challenges, parameters for research, and expert advice.</li>
+                    </ul>
+                    <p className="text-sm md:text-base text-primary/80 mt-2">Ensured the content was accurate, evidence-based, and accessible to a wide audience.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">The interview received positive feedback, with the video reaching 2,890 views on social media and being widely shared.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Medical advances: Yeast-based biotechnology enabled the production of safer and more effective recombinant insulin and vaccines, replacing older, riskier methods.</li>
+                    <li>• Technical advantages: Yeasts reduce contamination risks and perform post-translational modifications, producing proteins more similar to human ones for medical use.</li>
+                    <li>• Production challenges: Success relies on controlling physicochemical parameters and using cost-effective culture media to ensure stability, productivity, and commercial viability.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3896.webp" 
+                  alt="Dr. Norarizbeth Lara Flores interview"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3897.webp" 
+                  alt="Yeast interview activity"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Talk on SICOMPUEBLA MX Radio Station */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Talk on SICOMPUEBLA MX Radio Station
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Aide Michelle Cuellar Huerta, Lya Itzel Sánchez Torres</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Listeners of the Puebla State Information and Communication System (SICOMPUEBLA) radio station</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Audience Reached:</h5>
+                  <p className="text-sm md:text-base text-primary/80">Estimated over 10,000 people (plus 714 views and 11 shares on Instagram)</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Live interview at SICOM, a state-run public organisation broadcasting cultural and educational content.</li>
+                      <li>• Explained the importance of pulmonary surfactant in newborns with immature lungs and the public health issue caused by the high cost of exogenous, animal-derived surfactants.</li>
+                      <li>• Used clear and simple language to reach a broad audience, including students, parents, and the general public.</li>
+                      <li>• Shared the interview on Instagram, extending reach and engagement.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Audience Response</h5>
+                  <p className="text-sm md:text-base text-primary/80">The presenters showed genuine interest in the topic, which conveyed enthusiasm to the audience. Social media shares and views further confirmed positive engagement.</p>
+                </div>
+                
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                  <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                    <li>• Radio is a powerful tool for disseminating science to diverse audiences, including those without regular access to digital platforms.</li>
+                    <li>• We explained that Neonatal Respiratory Distress Syndrome is a lung disorder in newborns caused by surfactant deficiency, which makes breathing difficult and reduces oxygen exchange.</li>
+                    <li>• We highlighted that the condition mainly affects premature babies, while also noting that some full-term infants with certain risk factors can be vulnerable.</li>
+                    <li>• We discussed practical strategies, including the importance of prenatal care, the use of medications to help lung maturation when needed, and seeking timely medical attention to improve newborn health outcomes.</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-16.webp" 
+                  alt="SICOMPUEBLA radio interview"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2781.webp" 
+                  alt="Radio station activity"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Interview for the TV BUAP Broadcasting Network */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Interview for the TV BUAP Broadcasting Network
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Aide Michelle Cuellar Huerta, Enya Paola Guzmán Rosas, Lidia Gómez Patiño, Lya Itzel Sánchez Torres, Diana Rosalba Sánchez Hernández.</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">BUAP students and the general public with access to social media</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Conducted an interview presenting the context of respiratory diseases in Mexico and the limitations of current treatments.</li>
+                      <li>• Explained the step-by-step development of bacterial pulmonary surfactant, highlighting the collaborative work of the Wet Lab and contributions of all four project components.</li>
+                      <li>• Introduced our innovative approach using genetic engineering tools to create a feasible and accessible solution.</li>
+                      <li>• Encouraged the BUAP community to generate ideas with societal and environmental impact, emphasizing that anyone can contribute to science by turning ideas into reality.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• Science advances through multidisciplinary collaboration, not in isolation.</li>
+                  <li>• Communicating research in clear, accessible language is essential for sharing progress and engaging audiences outside the scientific community.</li>
+                  <li>• Showcasing the project reinforces its relevance and inspires others to participate in innovative initiatives.</li>
+                </ul>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-18.webp" 
+                  alt="TV BUAP interview"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-17.webp" 
+                  alt="TV BUAP broadcasting"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Interview with Colombian Doctor Eulalia Amador */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Interview with Colombian Doctor Eulalia Amador
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Aide Michelle Cuellar Huerta</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">Students and individuals interested in synthetic biology, biomedicine, medicine, microbial genetics, as well as families of SDR1 patients seeking accessible treatments; general public interested in recombinant pulmonary surfactant</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                      <li>• Conducted an interview with Dr. Eulalia Maria Amador Rodero, a physiotherapist specializing in neuroscience research, who chose to explore the topic from an external, non-medical perspective.</li>
+                      <li>• Discussed the context of pulmonary surfactant deficiency and the limitations of current treatments due to low availability and high costs.</li>
+                      <li>• Explored the potential advantages of recombinant pulmonary surfactant and received expert recommendations regarding biosafety, feasibility, viability, and efficacy tests.</li>
+                      <li>• Highlighted future challenges, including public misconceptions and myths about new technologies.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• Expert perspectives helped identify critical areas for project development and improvement.</li>
+                  <li>• Understanding both expert and patient needs guided tests for project feasibility and viability.</li>
+                  <li>• Emphasized the importance of clear communication to the general public to build trust and understanding around innovative scientific solutions.</li>
+                </ul>
+              </div>
+
+              <div className="flex justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3915.webp" 
+                  alt="Interview with Colombian Doctor Eulalia Amador"
+                  className="w-full max-w-md rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* UNDERSTANDING DISTRESS RESPIRATORY SYNDROME IN NICU */}
+        <div className="mb-12">
+          <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
+            Understanding Distress Respiratory Syndrome in NICU
+          </h3>
+          
+          <div className="space-y-8">
+            {/* Visit to the Pediatrics Department */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Visit to the Pediatrics Department at a public hospital in Puebla
+              </h4>
+              
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Target Population:</h5>
+                <p className="text-sm md:text-base text-primary/80 mb-4">Families of patients with pulmonary conditions, specifically Neonatal Respiratory Distress Syndrome type 1 (RDS 1)</p>
+              </div>
+
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• We visited a Neonatal Intensive Care Unit (NICU) to understand the impact of RDS 1 on preterm newborns and their families.</li>
+                  <li>• Observed the challenges faced by parents during their child's stay.</li>
+                  <li>• Gained insight into the daily realities of the NICU, including the limitations of resources and access to surfactant treatment.</li>
+                </ul>
+              </div>
+
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Key Insights</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• Public hospital resource limitations often restrict access to life-saving surfactant treatments.</li>
+                  <li>• Direct interaction with families helped the team identify the main problem: a shortage of pulmonary surfactant and hospital resources.</li>
+                  <li>• This understanding informed the project's design, emphasizing practical solutions and multidisciplinary collaboration.</li>
+                </ul>
+              </div>
+
+              <div className="bg-yellow-50 p-4 rounded-lg mb-6">
+                <p className="text-xs md:text-sm text-primary/80 italic">
+                  <strong>Disclaimer:</strong> This photograph was taken and published with the informed, voluntary, written consent of the child's mother, in accordance with iGEM's ethics and privacy policies; the consent is on file with the team and available for review upon request by the iGEM committee, and personal identifiers such as faces were censored to preserve the identity of the individuals.
+                </p>
+              </div>
+
+              <div className="flex justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo.webp" 
+                  alt="Visit to NICU - Pediatrics Department"
+                  className="w-full max-w-2xl rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Interactive workshops in schools */}
+        <div className="mb-12">
+          <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
+            Interactive workshops in schools (elementary to high school)
+          </h3>
+          
+          <div className="space-y-8">
+            {/* Workshop at Elementary Schools */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Workshop at Elementary School "Centro Escolar Emperador Cuauhtémoc," Tepexi de Rodríguez and at Elementary School "Miguel Hidalgo y Costilla," Tepeaca, Puebla
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Valeria Helena Loza Gaspar, Ariadna Aurora Rodríguez Santiag, Diana Rosalba Sánchez Hernández</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Children aged 8–12 and their teachers</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Audience Reached:</h5>
+                  <p className="text-sm md:text-base text-primary/80">80 students (3rd–6th grade, 20 per grade) in Tepexi and 240 elementary school students</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <div className="text-sm md:text-base text-primary/80 space-y-2">
+                      <p><strong>Activity 1: Breathing like a tree</strong><br/>
+                      Guided breathing exercise imagining being trees inhaling and exhaling, introducing the concept of discovering "something tiny and magical" inside us: cells.</p>
+                      
+                      <p><strong>Activity 2: What is a cell?</strong><br/>
+                      School-to-cell analogy assigning roles: nucleus as principal's office, DNA as principal, mitochondria as cafeteria, etc. Visual materials (posters, cutouts) supported understanding. Followed by a cell bingo game to reinforce functions of each part.</p>
+                      
+                      <p><strong>Activity 3: Importance of lungs and pulmonary surfactant</strong><br/>
+                      Explained lung function and what happens if alveoli stick together. Introduced pulmonary surfactant and its role. Presented the iGEM project as an example of using bacteria and yeast to produce surfactant and save lives.</p>
+                      
+                      <p><strong>Activity 4: "If I were a scientist…"</strong><br/>
+                      Children drew inventions they would create as scientists, focusing on solutions for families, communities, or the environment.</p>
                     </div>
                   </div>
                 </div>
+              </div>
 
-                <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
-                  {/* Dejar espacio para agregar texto */}
-                </p>
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Results and Observations</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• Children showed high interest and enthusiasm.</li>
+                  <li>• Achieved the goal of teaching basic cell biology concepts.</li>
+                  <li>• Workshop ended positively, with children feeling motivated and excited about science.</li>
+                </ul>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-1.webp" 
+                  alt="Elementary school workshop activities"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-7.webp" 
+                  alt="Elementary school students engagement"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+              </div>
+            </div>
+
+            {/* Talk at Instituto Pedagógico José Vasconcelos */}
+            <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+              <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+                Talk at Instituto Pedagógico José Vasconcelos, San Matías Tlalancaleca
+              </h4>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                <div>
+                  <h5 className="font-semibold text-primary mb-2">Participants:</h5>
+                  <p className="text-sm md:text-base text-primary/80 mb-4">Lucina del Carmen Tecuapetla Medina, María Elena Astorga Huerta</p>
+                  
+                  <h5 className="font-semibold text-primary mb-2">Target Audience:</h5>
+                  <p className="text-sm md:text-base text-primary/80">50 elementary school students and 4 teachers/administrative staff</p>
+                </div>
+                
+                <div className="space-y-4">
+                  <div>
+                    <h5 className="font-semibold text-primary mb-2">Activity Summary</h5>
+                    <div className="text-sm md:text-base text-primary/80 space-y-2">
+                      <p><strong>a) Explanation of biotechnology and its applications</strong><br/>
+                      Introductory talk using simple, everyday examples. Covered biotechnology areas: health, food, environment. Shared examples of products obtained through biotechnology.</p>
+                      
+                      <p><strong>b) Presentation of the iGEM BUAP – Surfactant project</strong><br/>
+                      Presented project objectives and relevance in an educational way. Highlighted how biotechnology can solve real-world problems.</p>
+                      
+                      <p><strong>c) Observation of yeast fermentation</strong><br/>
+                      Experiments with yeast with and without sugar to demonstrate metabolic activity and fermentation requirements.</p>
+                      
+                      <p><strong>d) Drawing biotechnology proposals</strong><br/>
+                      Students drew ideas for potential biotechnology applications, encouraging creativity and concept appropriation.</p>
+                      
+                      <p><strong>e) Observation of microorganisms in yogurt under a microscope</strong><br/>
+                      Showed microbial diversity in fermented foods and connected it to everyday biotechnological processes.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mb-6">
+                <h5 className="font-semibold text-primary mb-2">Results and Observations</h5>
+                <ul className="text-sm md:text-base text-primary/80 space-y-1">
+                  <li>• Students recognized biotechnological processes in their environment.</li>
+                  <li>• Demonstrated curiosity and critical thinking through questions about experiments.</li>
+                  <li>• Proposed creative solutions through drawings and discussion.</li>
+                  <li>• Understood the link between observed microorganisms and fermentation.</li>
+                </ul>
+              </div>
+
+              <div className="mb-4">
+                <p className="text-center text-primary font-semibold">Take a look to our cutest biotechnology proposals!</p>
+              </div>
+
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
+                  alt="Student biotechnology proposal - bacteria"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
+                  alt="Student biotechnology proposal - flower"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
+                  alt="Student biotechnology proposal - hair dye"
+                  className="w-full rounded-lg border shadow-sm"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
+                  alt="Student biotechnology proposal - yogurt"
+                  className="w-full rounded-lg border shadow-sm"
+                />
               </div>
             </div>
           </div>
+        </div>
 
-          <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow">
-            <div className="flex flex-col md:flex-row items-start space-y-3 md:space-y-0 md:space-x-4">
-              <div className="bg-primary text-white rounded-full p-3 mx-4 flex-shrink-0">
-                <Users className="w-7 h-7" />
-              </div>
-              <div className="flex-1 text-center md:text-left">
-                <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-2 md:mb-3 border-b-2 border-primary pb-1">
-                  Interactive workshops in schools (elementary to high school)
-                </h4>
-                <p className="text-sm md:text-lg text-primary mb-3 md:mb-4 leading-relaxed font-poppins">
-                  {/* Dejar espacio para agregar texto */}
-                </p>
-              </div>
-            </div>
-          </div>
+        {/* Overall Impact Summary */}
+        <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 md:p-8 rounded-lg border-l-4 border-green-500 mb-8">
+          <h3 className="text-2xl font-semibold text-gray-800 mb-4">Overall Impact</h3>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Overall, our scientific outreach activities reached an estimated total of <strong>14,017 people</strong>.
+          </p>
+          <p className="text-gray-700 leading-relaxed mb-4">
+            Through our outreach and Human Practices activities, we connected science with society, inspiring curiosity, understanding, and collaboration. By sharing our work on recombinant pulmonary surfactant we highlighted how biotechnology can address real health and biomanufacturing challenges, demonstrating that scientific knowledge has the power to transform lives.
+          </p>
+          <p className="text-xs md:text-sm text-gray-600 italic">
+            <strong>Disclaimer:</strong> The total audience figure is based on typical ratings and engagement metrics, and should be considered indicative only, not an exact count.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <img 
+            src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-6.webp" 
+            alt="Overall outreach activities"
+            className="w-full rounded-lg border shadow-sm"
+          />
+          <img 
+            src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-5.webp" 
+            alt="Education impact summary"
+            className="w-full rounded-lg border shadow-sm"
+          />
         </div>
       </div>
     </div>
