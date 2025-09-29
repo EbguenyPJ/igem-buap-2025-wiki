@@ -1,6 +1,6 @@
 import { ChevronDown, AlertTriangle, Info } from "lucide-react";
 import { useState } from "react";
-import PDFViewer from "../components/shared/PDFViewer";
+import { Card, CardContent } from "@/components/ui/card";
 
 type SectionItem = {
   title: React.ReactNode;
@@ -33,7 +33,6 @@ type Recipe = {
 
 export function Experiments() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-  const [selectedPDF, setSelectedPDF] = useState<{url: string, title: string} | null>(null);
 
   // GENETIC PROFILES
   const geneticProfiles: SectionItem[] = [
@@ -510,13 +509,6 @@ export function Experiments() {
     setOpenIndex(openIndex === index ? null : index);
   };
 
-  const handleClickPDF = (url: string, title: string) => {
-    setSelectedPDF({url, title});
-  };
-
-  const closePDFViewer = () => {
-    setSelectedPDF(null);
-  };
 
   const getNoteStyle = (type: "warning" | "info") => {
     if (type === "warning") {
@@ -553,17 +545,7 @@ export function Experiments() {
   };
 
   return (
-    <>
-      {/* PDF Viewer Modal */}
-      {selectedPDF && (
-        <PDFViewer
-          url={selectedPDF.url}
-          title={selectedPDF.title}
-          onClose={closePDFViewer}
-        />
-      )}
-
-      <div className="mx-auto mt-16 md:mt-24 mb-16 md:mb-20 max-w-6xl px-4 md:px-8">
+    <div className="mx-auto mt-16 md:mt-24 mb-16 md:mb-20 max-w-6xl px-4 md:px-8">
       <h1 className="font-Poppins mb-6 md:mb-10 text-center text-2xl md:text-4xl font-bold text-primary">
         Experiments
       </h1>
@@ -601,36 +583,23 @@ export function Experiments() {
           <h2 className="font-poppins pb-2 text-lg md:text-2xl font-semibold text-primary">PROTOCOLS</h2>
         </section>
 
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="space-y-8">
           {protocolLinks.map((protocol, index) => (
-            <div
-              key={index}
-              className="transform rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-all hover:scale-[1.02] hover:shadow-lg cursor-pointer"
-              onClick={() => handleClickPDF(protocol.url, protocol.title)}
-            >
-              <div className="flex items-center justify-between">
-                <div className="flex-1">
-                  <h3 className="text-sm md:text-base font-semibold text-gray-800 mb-2 line-clamp-2">
-                    {protocol.title}
-                  </h3>
-                  <p className="text-xs text-gray-500">Click to view PDF</p>
-                </div>
-                <div className="ml-3 flex-shrink-0">
-                  <svg
-                    className="h-6 w-6 text-red-500"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"
+            <div key={index} className="space-y-4">
+              <h3 className="text-lg md:text-xl font-semibold text-gray-800">
+                {protocol.title}
+              </h3>
+              <Card className="border border-gray-200 rounded-2xl overflow-hidden">
+                <CardContent className="p-4 bg-gradient-to-b from-gray-50 to-white">
+                  <div className="w-full h-[80vh] flex justify-center">
+                    <iframe
+                      src={protocol.url}
+                      title={protocol.title}
+                      className="w-full h-full rounded-xl"
                     />
-                  </svg>
-                </div>
-              </div>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           ))}
         </div>
@@ -736,7 +705,6 @@ export function Experiments() {
           </>
         ))}
       </div>
-      </div>
-    </>
+    </div>
   );
 }

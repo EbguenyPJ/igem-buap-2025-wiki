@@ -40,31 +40,6 @@ export const TEAMS_MEMBERS: Team[] = [
           "Every moment has its time, and everything that is desired under the sky has its hour.",
       },
       {
-        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/leslie.webp",
-        name: "Leslie Monserrat Hernández Hernández",
-        career: "Lic. en Medicina",
-        linkedinUrl: "www.linkedin.com/in/leslie-hernández-hernández-47340b362",
-        email: "leslie.hernandezher@alumno.buap.mx",
-        role: "Student",
-        location: "Zacatlán, Puebla.",
-        academicProfile:
-          "I'm currently a member of the project committee of the first executive board of the American College of Obstetricians and Gynecologists (ACOG) student chapter at my university. I firmly believe in the power of scientific dissemination as an act of love and responsibility, and that knowledge looses its purpose if it's not shared. I am certain that healing goes beyond curing a patient; it involves accompanying them, educating them, and approaching their care with empathy.",
-        personalQuote:
-          "I choose medicine that listens, science that embraces, and knowledge that is shared.",
-      },
-      {
-        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/monica-alexa.webp",
-        name: "Mónica Alexa Cuautle Martínez",
-        career: "Lic. en Biotecnología",
-        linkedinUrl: "https://www.linkedin.com/in/mónica-cuautle-12b46a28b-mtz",
-        email: "monica.cuautlem@alumno.buap.mx",
-        role: "Student",
-        location: "San Pedro Cholula, Puebla",
-        academicProfile:
-          "I have experience leading community focused projects, from environmental education to supporting small businesses as part of the Employers' Confederation of the Mexican Republic (CORPAMEX) student chapter. My current project aims to boost the production of mezcal agave through the characterization of native microorganisms, and studying sunflowers to retain heavy metals. I firmly believe that science can be leveraged to find practical solutions to societal challenges.",
-        personalQuote: "Just flow — you'll be surprised where you end up and who you meet.",
-      },
-      {
         avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/laura.webp",
         name: "Laura Jazmín Hernández Aguirre",
         career: "Lic. en Biotecnología",
@@ -100,19 +75,6 @@ export const TEAMS_MEMBERS: Team[] = [
         academicProfile:
           "I studied a technical career as a clinical laboratorist and have experience participating in a protocol competition within the health products sector. My research interests are focused on immunology, microbiology and oncology.",
         personalQuote: "Nothing lasts forever.",
-      },
-      {
-        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamhp/maria-fernanda.webp",
-        name: "María Fernanda López Ramírez",
-        career: "Lic. en Biotecnología",
-        linkedinUrl:
-          "https://www.linkedin.com/in/mar%C3%ADa-fernanda-l%C3%B3pez-ram%C3%ADrez-172339363?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
-        email: "lr202338076@alm.buap.mx",
-        role: "Student",
-        location: "Cuautlancingo, Puebla",
-        academicProfile:
-          "I hold an international certification that specializes in basic pathophysiology, metabolic pathways, and health coaching. I believe it's essential to understand the adverse effects of chemical compounds and drugs as well as their impact on public health.",
-        personalQuote: "Sometimes I can believe six impossible things before breakfast.",
       },
       
     ],
@@ -382,18 +344,6 @@ export const TEAMS_MEMBERS: Team[] = [
         academicProfile:
           "I've worked on two projects at the Biomolecular Detection Center: a study on the effect of hormones and neurotransmitters on the virulence of pathogenic and opportunistic bacteria, and an investigation into the antimicrobial potential of various endemic plants of Mexico. My personal research interests include reproductive health, neuroendocrinology and embrionary manipulation.",
         personalQuote: "Authenticity and essence in everything you do.",
-      },
-      {
-        avatarUrl: "https://static.igem.wiki/teams/5575/wikisresource/teamwl/alejandro-vargas.webp",
-        name: "Alejandro Vargas Campos",
-        career: "Lic. en Biomedicina",
-        linkedinUrl: "https://www.linkedin.com/in/alejandro-vargas-campos",
-        email: "vc202462582@alm.buap.mx",
-        role: "Student",
-        location: "Puebla, Pue.",
-        academicProfile:
-          "I've participated in forums about different topics, including health, quality of life, and the human genome in relation to illnesses, environmental reactions, mutations and modifications.Throughout my life journey, I've believed that the purpose of science is not just to be replicated, but also to be questioned, tested and refuted, I sustain this conviction with my responsability as a future professional.",
-        personalQuote: "Everything is temporary.",
       },
     ],
   },

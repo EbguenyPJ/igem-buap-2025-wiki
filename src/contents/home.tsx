@@ -28,14 +28,11 @@ export function Home() {
   return (
     <>
       <section className="home-banner">
-        <iframe
+        <img
+          src="https://static.igem.wiki/teams/5575/wikisresource/home/img-20250523-wa0183.webp"
+          alt="BUAP-Puebla iGEM Team"
           className="home-banner-video"
-          src="https://www.youtube.com/embed/_9AxbtTxhWo?autoplay=1&mute=1&loop=1&playlist=_9AxbtTxhWo&controls=0&showinfo=0"
-          title="YouTube video player"
-          frameBorder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        ></iframe>
+        />
 
         <div className="absolute top-0 left-0 h-full w-full bg-primary/70" />
 

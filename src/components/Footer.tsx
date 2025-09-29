@@ -10,6 +10,94 @@ export function Footer() {
     <footer className="relative z-10 bg-[#1d2f57] text-white py-8 w-full">
       <div className="w-full px-4 sm:px-6 lg:px-8">
 
+        {/* Sponsors Section */}
+        <div className="text-center mb-12">
+          <h3 className="text-2xl font-semibold mb-8">Our Sponsors</h3>
+          <div className="relative overflow-hidden">
+            <div className="flex animate-scroll">
+              {/* First set of sponsors */}
+              <div className="flex space-x-12 items-center min-w-max">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/ctr-sponsor.webp" 
+                  alt="CTR Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/gen-script.webp" 
+                  alt="GenScript Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/hanami.webp" 
+                  alt="Hanami Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/snap-gene-sponsor.webp" 
+                  alt="SnapGene Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/rea-sponsor.webp" 
+                  alt="REA Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/mat.webp" 
+                  alt="MAT Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/idt-sponsor.webp" 
+                  alt="IDT Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+              </div>
+              {/* Duplicate set for seamless loop */}
+              <div className="flex space-x-12 items-center min-w-max">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/ctr-sponsor.webp" 
+                  alt="CTR Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/gen-script.webp" 
+                  alt="GenScript Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/hanami.webp" 
+                  alt="Hanami Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/snap-gene-sponsor.webp" 
+                  alt="SnapGene Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/rea-sponsor.webp" 
+                  alt="REA Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/mat.webp" 
+                  alt="MAT Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/sponsors/idt-sponsor.webp" 
+                  alt="IDT Sponsor" 
+                  className="h-16 w-auto object-contain filter brightness-0 invert hover:opacity-80 transition-opacity"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Divider */}
+        <div className="border-t border-white/20 my-8"></div>
+
         {/* Connect With Us Section */}
         <div className="text-center mb-12">
           <h3 className="text-2xl font-semibold mb-8">Connect With Us</h3>
