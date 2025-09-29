@@ -1,5 +1,6 @@
 import { ChevronDown, AlertTriangle, Info } from "lucide-react";
 import { useState } from "react";
+import PDFViewer from "../components/shared/PDFViewer";
 
 type SectionItem = {
   title: React.ReactNode;
@@ -32,6 +33,7 @@ type Recipe = {
 
 export function Experiments() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const [selectedPDF, setSelectedPDF] = useState<{url: string, title: string} | null>(null);
 
   // GENETIC PROFILES
   const geneticProfiles: SectionItem[] = [
@@ -88,7 +90,40 @@ export function Experiments() {
   ];
 
   // PROTOCOLS
-  const protocolLinks: any[] = [];
+  const protocolLinks = [
+    {
+      title: "Detection and purification of c-Myc-tagged proteins",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/detection-and-purification-of-c-myc-tagged-proteins-according-to-the-ppicz-manual-1-compressed.pdf"
+    },
+    {
+      title: "Digestion of pPicZalfa vectors with EcoRI and XbaI",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/digestion-of-ppiczalfa-vectors-with-ecori-and-xbai-compressed.pdf"
+    },
+    {
+      title: "Extraction and purification of pPICZ alpha A, B, and C plasmids in E. coli TOP10 using the EZ-10 Spin Column Plasmid DNA minipreps kit",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/extraction-and-purification-of-ppicz-alpha-a-b-and-c-plasmids-in-e-coli-top10-using-the-ez-10-spin-column-plasmid-dna-minipreps-kit-bs413-compressed.pdf"
+    },
+    {
+      title: "Heavy Labeling of Recombinant Proteins in Pichia pastoris",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/heavy-labeling-of-recombinant-proteins-in-pichia-pastoris-1-compressed.pdf"
+    },
+    {
+      title: "Induction of expression in Pichia pastoris with the AOX1 promoter",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/induction-of-expression-in-pichia-pastoris-with-the-aox1-promoter-1-compressed.pdf"
+    },
+    {
+      title: "Preparation of competent cells with lithium chloride (LiCl) and transformation",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/preparation-of-competent-cells-with-lithium-chloride-licl-and-transformation-protocol-compressed.pdf"
+    },
+    {
+      title: "Preparation of Liquid and Solid YPD Medium",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/preparation-of-liquid-and-solid-ypd-medium-compressed.pdf"
+    },
+    {
+      title: "Purification and Quantification of Recombinant Proteins in Pichia pastoris",
+      url: "https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/purification-and-quantification-of-recombinant-proteins-in-pichia-pastoris-1-compressed.pdf"
+    }
+  ];
 
   // COOK BOOK
   const recipes: Recipe[] = [
@@ -475,8 +510,12 @@ export function Experiments() {
     setOpenIndex(openIndex === index ? null : index);
   };
 
-  const handleClickPDF = (url: string) => {
-    window.open(url, "_blank");
+  const handleClickPDF = (url: string, title: string) => {
+    setSelectedPDF({url, title});
+  };
+
+  const closePDFViewer = () => {
+    setSelectedPDF(null);
   };
 
   const getNoteStyle = (type: "warning" | "info") => {
@@ -514,7 +553,17 @@ export function Experiments() {
   };
 
   return (
-    <div className="mx-auto mt-16 md:mt-24 mb-16 md:mb-20 max-w-6xl px-4 md:px-8">
+    <>
+      {/* PDF Viewer Modal */}
+      {selectedPDF && (
+        <PDFViewer
+          url={selectedPDF.url}
+          title={selectedPDF.title}
+          onClose={closePDFViewer}
+        />
+      )}
+
+      <div className="mx-auto mt-16 md:mt-24 mb-16 md:mb-20 max-w-6xl px-4 md:px-8">
       <h1 className="font-Poppins mb-6 md:mb-10 text-center text-2xl md:text-4xl font-bold text-primary">
         Experiments
       </h1>
@@ -544,6 +593,47 @@ export function Experiments() {
             )}
           </div>
         ))}
+      </div>
+
+      {/*PROTOCOLS */}
+      <div className="mb-6 md:mb-10">
+        <section className="mb-3 md:mb-5 border-b-2 border-primary">
+          <h2 className="font-poppins pb-2 text-lg md:text-2xl font-semibold text-primary">PROTOCOLS</h2>
+        </section>
+
+        <div className="grid gap-4 md:grid-cols-2">
+          {protocolLinks.map((protocol, index) => (
+            <div
+              key={index}
+              className="transform rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-all hover:scale-[1.02] hover:shadow-lg cursor-pointer"
+              onClick={() => handleClickPDF(protocol.url, protocol.title)}
+            >
+              <div className="flex items-center justify-between">
+                <div className="flex-1">
+                  <h3 className="text-sm md:text-base font-semibold text-gray-800 mb-2 line-clamp-2">
+                    {protocol.title}
+                  </h3>
+                  <p className="text-xs text-gray-500">Click to view PDF</p>
+                </div>
+                <div className="ml-3 flex-shrink-0">
+                  <svg
+                    className="h-6 w-6 text-red-500"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
 
       {/*COOK BOOK */}
@@ -646,6 +736,7 @@ export function Experiments() {
           </>
         ))}
       </div>
-    </div>
+      </div>
+    </>
   );
 }
