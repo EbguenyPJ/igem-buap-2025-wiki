@@ -2,9 +2,11 @@ import { useState } from 'react';
 import SPADocumentation from '../components/parts/SPADocumentation';
 import SPBDocumentation from '../components/parts/SPBDocumentation';
 import SPCDocumentation from '../components/parts/SPCDocumentation';
+import CompositePartsDocumentation from '@/components/parts/CompositePartsDocumentation';
+
 
 export function Parts() {
-  const [activeTab, setActiveTab] = useState<'overview' | 'spa' | 'spb' | 'spc'>('overview');
+  const [activeTab, setActiveTab] = useState<'overview' | 'spa' | 'spb' | 'spc' | 'composite'>('overview');
 
   const parts = [
     {
@@ -75,7 +77,7 @@ export function Parts() {
 
   return (
     <div className="max-w-6xl mx-auto mt-24 mb-20">
-      <h1 className="font-Poppins mb-6 text-center text-4xl font-bold text-primary">Basic Parts</h1>
+      <h1 className="font-Poppins mb-6 text-center text-4xl font-bold text-primary">Parts</h1>
       
       {/* Navigation Tabs */}
       <div className="mb-8">
@@ -121,6 +123,16 @@ export function Parts() {
             >
               SP-C Documentation
             </button>
+            <button
+              onClick={() => setActiveTab('composite')}
+              className={`px-6 py-2 rounded-md font-medium transition-colors ${
+                activeTab === 'composite'
+                  ? 'bg-white text-primary shadow-sm'
+                  : 'text-gray-600 hover:text-primary'
+              }`}
+            >
+              Composite parts
+            </button>
           </div>
         </div>
       </div>
@@ -161,6 +173,7 @@ export function Parts() {
       {activeTab === 'spa' && <SPADocumentation />}
       {activeTab === 'spb' && <SPBDocumentation />}
       {activeTab === 'spc' && <SPCDocumentation />}
+      {activeTab === 'composite' && <CompositePartsDocumentation />}
     </div>
   );
 }
