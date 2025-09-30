@@ -19,6 +19,8 @@ import {
 import ProjectDescription from "@/components/project/ProjectDescription";
 import Entrepreneurship from "@/components/human-practices/Entrepreneurship";
 import { Folder, Page } from "@/types/page-folder";
+import TochtliStoryBook from "./app/tochtli-story/book-style/page";
+
 
 export const pages: (Page | Folder)[] = [
   {
@@ -27,6 +29,12 @@ export const pages: (Page | Folder)[] = [
     path: "/",
     component: Home,
     lead: "Your iGEM Journey Begins Here! We wish you a successful and rewarding season!",
+  },
+  {
+    name: "Tochtli's Story",
+    title: "Tochtli's Story",
+    path: "/tochtli-story/book-style",
+    component: TochtliStoryBook,
   },
   {
     name: "Attributions",

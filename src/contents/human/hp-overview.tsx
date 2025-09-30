@@ -170,7 +170,7 @@ const Overview = () => {
             </div>
             <div className="text-center">
               <button
-                onClick={() => { window.location.href = `${import.meta.env.BASE_URL}tochtli-story/book-style` }}
+                onClick={() => navigate('/tochtli-story/book-style')}
                 className="inline-flex items-center justify-center w-32 h-32 md:w-40 md:h-40 rounded-full mb-3 md:mb-4 hover:scale-105 transition-all duration-300 cursor-pointer group"
               >
                 <img 
