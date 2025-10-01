@@ -66,8 +66,8 @@ export const pages: (Page | Folder)[] = [
     name: "Team",
     folder: [
       {
-        name: "Members",
-        title: "Members",
+        name: "HP",
+        title: "HP",
         path: "/members",
         component: Members,
         lead: "Meet our team members and their contributions to the project.",

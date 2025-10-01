@@ -139,12 +139,12 @@ const Education = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/presentaci-n-del-equipo-al-grupo-2.webp" 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2918.webp" 
                   alt="Team presentation to biotechnology students"
                   className="w-full rounded-lg border shadow-sm"
                 />
                 <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-9059.webp" 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2919.webp" 
                   alt="Team presentation activity"
                   className="w-full rounded-lg border shadow-sm"
                 />
@@ -264,7 +264,7 @@ const Education = () => {
                   className="w-full rounded-lg border shadow-sm"
                 />
                 <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-9273.webp" 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2918.webp" 
                   alt="Biotechnology students activity"
                   className="w-full rounded-lg border shadow-sm"
                 />

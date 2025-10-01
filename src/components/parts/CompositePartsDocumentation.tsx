@@ -238,6 +238,172 @@ const CompositePartsDocumentation: React.FC = () => {
         </div>
       </div>
 
+      {/* SP-B Expression Cassette */}
+      <div className="bg-white p-6 rounded-lg shadow-sm border">
+        <h3 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center">
+          <span className="w-2 h-8 bg-green-500 rounded-full mr-3"></span>
+          SP-B Expression Cassette (BBa_25EWPOZO)
+        </h3>
+        
+        <div className="space-y-6">
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Objective and Expected Function</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              The objective of this construct is to produce the pulmonary protein SP-B recombinantly in Pichia pastoris 
+              using the pPICZαA vector. The expression cassette includes:
+            </p>
+            <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
+              <li>The methanol-inducible AOX1 Promoter (BBa_K431007) for controlled expression</li>
+              <li>The Saccharomyces cerevisiae α-factor signal peptide (BBa_K1800001) which directs secretion into the extracellular medium</li>
+              <li>An optimized SP-B coding sequence (BBa_25V3PXG4) adapted to the codon usage of P. pastoris while preserving amino acid identity</li>
+              <li>A c-Myc epitope (BBa_T2008) and a 6×His tag (BBa_K3630006) at the C-terminus to facilitate detection and purification</li>
+              <li>The AOX1 Terminator (BBa_K3196026) which ensures proper transcription termination</li>
+            </ul>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              The recombinant SP-B is expected to:
+            </p>
+            <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
+              <li>Fold correctly with its disulfide bonds formed</li>
+              <li>Integrate into lipid layers and reduce surface tension at the air-liquid interface</li>
+              <li>Act synergistically with SP-A and SP-C in the formation of a functional surfactant</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Design Rationale</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              The coding sequence corresponding to nucleotides 17–1162 of the SFTPB gene was extracted and optimized for expression in P. pastoris, 
+              derived from RefSeq NM_000542.5. Restriction sites (ClaI, XbaI, BamHI, HindIII) were removed, and the GC content was adjusted.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Translation of the optimized sequence confirmed 1:1 amino acid identity with the mature SP-B peptide. The sequence was cloned between 
+              the EcoRI and XbaI sites of pPICZαA, maintaining the correct reading frame and compatibility with the secretion and purification tags.
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Organization of the Composite Part</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              This Composite Part (BBa_25EWPOZO) is structured in the following subpart order to ensure its proper functioning:
+            </p>
+            <div className="bg-gray-50 p-4 rounded-lg mb-4">
+              <p className="text-gray-700 font-medium mb-2">Subpart names:</p>
+              <p className="text-gray-600 text-sm">
+                AOX1 Promoter → Alpha-Factor Secretion Signal → SP-B CDS → c-Myc Epitope → 6×His Tag → AOX1 Terminator
+              </p>
+            </div>
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <p className="text-gray-700 font-medium mb-2">Subpart codes in the iGEM Registry:</p>
+              <p className="text-gray-600 text-sm">
+                BBa_K431007 → BBa_K1800001 → BBa_25V3PXG4 → BBa_T2008 → BBa_K3630006 → BBa_K3196026
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Biosafety Considerations</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              SP-B is an endogenous, non-toxic human peptide (BSL-1). Escherichia coli TOP10 and P. pastoris X-33 and KM71 are safe hosts. 
+              Zeocin™ was used as a selectable marker.
+            </p>
+            <p className="text-gray-700 leading-relaxed">
+              Handling and disposal were performed under Biosafety Level 1 (BSL-1) protocols. Due to the hydrophobicity of SP-B and the potential 
+              use of detergents/solvents during purification, work was conducted under a fume hood with appropriate personal protective equipment (PPE).
+            </p>
+          </div>
+        </div>
+      </div>
+
+      {/* SP-B Experimental Design */}
+      <div className="bg-white p-6 rounded-lg shadow-sm border">
+        <h3 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center">
+          <span className="w-2 h-8 bg-emerald-500 rounded-full mr-3"></span>
+          SP-B Experimental Design
+        </h3>
+        
+        <div className="space-y-6">
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Research Question</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              "Is it possible to efficiently express and secrete the mature human SP-B peptide in Pichia pastoris (strains X-33 and KM71), 
+              obtaining proper assembly and functionality comparable to that observed in native human SP-B?"
+            </p>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">SP-B Expression and Purification Plan</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              Induction of the SP-B peptide under the AOX1 promoter in P. pastoris is planned. Given the peptide's high hydrophobicity, 
+              both the secreted fraction and the intracellular/membrane-associated fraction will be processed.
+            </p>
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <p className="text-gray-700 font-medium mb-2">Procedure:</p>
+              <div className="space-y-4">
+                <div>
+                  <p className="text-gray-700 font-medium mb-2">Growth phase (BMGY):</p>
+                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
+                    <li>Inoculate a transformant colony into 5 mL of BMGY. Incubate for 16–18 h at 30°C, 250 rpm</li>
+                    <li>Scale up to 50–200 mL of fresh BMGY and grow until OD₆₀₀ = 2–6</li>
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-gray-700 font-medium mb-2">Induction phase (BMMY):</p>
+                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
+                    <li>Centrifuge cells and resuspend in an equal volume of BMMY</li>
+                    <li>Add methanol to a final concentration of 0.5% (v/v). Maintain induction with methanol additions every 24 h to keep concentration between 0.5% and 1%</li>
+                    <li>Incubate for 72–96 h (X-33) or 96–120 h (KM71) at 30°C, 250 rpm</li>
+                  </ul>
+                </div>
+                <div>
+                  <p className="text-gray-700 font-medium mb-2">Recovery and purification:</p>
+                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
+                    <li>For the secreted fraction: Centrifuge at 3000–5000 ×g for 10 min at 4°C, filter through 0.45 µm filter</li>
+                    <li>Concentrate by ultrafiltration using a 10 kDa molecular weight cut-off membrane</li>
+                    <li>For the intracellular fraction: Lyse using native conditions (mild detergents) or denaturing conditions (urea or guanidine hydrochloride)</li>
+                    <li>Purification via Ni-NTA affinity chromatography with binding buffer (50 mM NaH₂PO₄, 300 mM NaCl, 10 mM imidazole, pH 8.0)</li>
+                    <li>Wash with 20–40 mM imidazole, elute with 250–500 mM imidazole</li>
+                    <li>Analyze by Tricine-SDS-PAGE (optimized for small peptides) and Western Blot using anti-His and anti-c-Myc antibodies</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div className="bg-blue-50 p-4 rounded-lg mt-4">
+              <p className="text-gray-700 font-medium mb-2">Planned Conditions:</p>
+              <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm">
+                <li>Pre-inoculum: BMGY, 16–18 h, until OD₆₀₀ ≈ 2</li>
+                <li>Induction: BMMY with 0.5–1% v/v methanol, 72–96 h (X-33) and 96–120 h (KM71)</li>
+                <li>Scale: 50–200 mL</li>
+                <li>Monitoring: Sampling every 24 h, analysis of growth and expression</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <h4 className="text-xl font-semibold text-gray-800 mb-3">Recombinant Vector Construction Plan</h4>
+            <p className="text-gray-700 leading-relaxed mb-4">
+              The cloning of the optimized SP-B CDS into the pPICZαA and pPICZαC vectors is proposed via restriction enzyme digestion and ligation.
+            </p>
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <p className="text-gray-700 font-medium mb-2">Procedure:</p>
+              <ul className="list-disc list-inside space-y-2 text-gray-600 text-sm">
+                <li>Vector digestion: 1 µg of plasmid, 2 µL of FastDigest buffer, 1 µL of each enzyme, nuclease-free water up to 20 µL. Incubate for 15 min at 37°C</li>
+                <li>Purification of the linearized fragment using a purification kit</li>
+                <li>Ligation with the SP-B insert (previously digested with the same enzymes) using T4 DNA ligase</li>
+                <li>Transformation into E. coli TOP10 and selection on LB + Zeocin™ (25–100 µg/mL)</li>
+              </ul>
+            </div>
+            <div className="bg-blue-50 p-4 rounded-lg mt-4">
+              <p className="text-gray-700 font-medium mb-2">Planned Conditions:</p>
+              <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm">
+                <li>Insert: SP-B flanked by EcoRI and XbaI</li>
+                <li>Enzymes: EcoRI, XbaI, and T4 DNA ligase</li>
+                <li>Propagation: E. coli TOP10 in LB + Zeocin™ (25–100 µg/mL), 37°C, 250 rpm</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* SP-C Expression Cassette */}
       <div className="bg-white p-6 rounded-lg shadow-sm border">
         <h3 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center">
@@ -346,173 +512,6 @@ const CompositePartsDocumentation: React.FC = () => {
             <p className="text-gray-700 leading-relaxed mb-4">
               Induction of mature SP-C protein expression under the AOX1 promoter in Pichia pastoris is planned. Given the extreme hydrophobicity of SP-C, 
               which is a transmembrane protein, primary analysis will focus on the intracellular/membrane-associated fraction, with evaluation of the secreted fraction.
-            </p>
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p className="text-gray-700 font-medium mb-2">Procedure:</p>
-              <div className="space-y-4">
-                <div>
-                  <p className="text-gray-700 font-medium mb-2">Growth phase (BMGY):</p>
-                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
-                    <li>Inoculate a transformant colony into 5 mL of BMGY. Incubate for 16–18 h at 30°C, 250 rpm</li>
-                    <li>Scale up to 50–200 mL of fresh BMGY and grow until OD₆₀₀ = 2–6</li>
-                  </ul>
-                </div>
-                <div>
-                  <p className="text-gray-700 font-medium mb-2">Induction phase (BMMY):</p>
-                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
-                    <li>Centrifuge cells and resuspend in an equal volume of BMMY</li>
-                    <li>Add methanol to a final concentration of 0.5% (v/v). Maintain induction with methanol additions every 24 h to keep concentration between 0.5% and 1%</li>
-                    <li>Incubate for 72–96 h (X-33) or 96–120 h (KM71) at 30°C, 250 rpm</li>
-                  </ul>
-                </div>
-                <div>
-                  <p className="text-gray-700 font-medium mb-2">Recovery and purification:</p>
-                  <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm ml-4">
-                    <li>For the secreted fraction: Centrifuge at 3000–5000 ×g for 10 min at 4°C, filter through 0.45 µm filter for analysis</li>
-                    <li>For the intracellular/membrane fraction: Lyse using strong denaturing conditions (6-8 M urea or 6 M guanidine hydrochloride) to solubilize the highly hydrophobic SP-C</li>
-                    <li>Centrifuge the lysate at high speed to obtain the soluble extract containing the solubilized SP-C</li>
-                    <li>Purification via Ni-NTA affinity chromatography under denaturing conditions with binding buffer (50 mM NaH₂PO₄, 300 mM NaCl, 10 mM imidazole, 6-8 M urea, pH 8.0)</li>
-                    <li>Wash with denaturing wash buffer containing 20–40 mM imidazole, elute with 250–500 mM imidazole</li>
-                    <li>Analyze by Tricine-SDS-PAGE (optimal for the small, ~4 kDa SP-C protein) and Western Blot using anti-His and anti-c-Myc antibodies</li>
-                    <li>Refolding protocols may be tested after purification</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div className="bg-blue-50 p-4 rounded-lg mt-4">
-              <p className="text-gray-700 font-medium mb-2">Planned Conditions:</p>
-              <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm">
-                <li>Pre-inoculum: BMGY medium, 16–18 h, until OD₆₀₀ ≈ 2</li>
-                <li>Induction: BMMY medium with 0.5–1% v/v methanol, 72–96 h (X-33) and 96–120 h (KM71)</li>
-                <li>Scale: 50–200 mL cultures</li>
-                <li>Monitoring: Sampling every 24 h for growth and expression analysis</li>
-              </ul>
-            </div>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Recombinant Vector Construction Plan</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              The cloning of the optimized SP-C CDS into the pPICZαA and pPICZαC vectors is proposed via restriction enzyme digestion and ligation.
-            </p>
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p className="text-gray-700 font-medium mb-2">Procedure:</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-600 text-sm">
-                <li>Vector digestion: 1 µg of plasmid, 2 µL of FastDigest buffer, 1 µL of each enzyme, nuclease-free water up to 20 µL. Incubate for 15 min at 37°C</li>
-                <li>Purification of the linearized fragment using a purification kit</li>
-                <li>Ligation with the SP-C insert (previously digested with the same enzymes) using T4 DNA ligase</li>
-                <li>Transformation into E. coli TOP10 and selection on LB + Zeocin™ (25–100 µg/mL)</li>
-              </ul>
-            </div>
-            <div className="bg-blue-50 p-4 rounded-lg mt-4">
-              <p className="text-gray-700 font-medium mb-2">Planned Conditions:</p>
-              <ul className="list-disc list-inside space-y-1 text-gray-600 text-sm">
-                <li>Insert: SP-C flanked by EcoRI and XbaI restriction sites</li>
-                <li>Enzymes: EcoRI, XbaI, and T4 DNA ligase</li>
-                <li>Propagation: E. coli TOP10 in LB medium + Zeocin™ (25–100 µg/mL), 37°C, 250 rpm agitation</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* SP-B Expression Cassette */}
-      <div className="bg-white p-6 rounded-lg shadow-sm border">
-        <h3 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center">
-          <span className="w-2 h-8 bg-green-500 rounded-full mr-3"></span>
-          SP-B Expression Cassette (BBa_25EWPOZO)
-        </h3>
-        
-        <div className="space-y-6">
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Objective and Expected Function</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              The objective of this construct is to produce the pulmonary protein SP-B recombinantly in Pichia pastoris 
-              using the pPICZαA vector. The expression cassette includes:
-            </p>
-            <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
-              <li>The methanol-inducible AOX1 Promoter (BBa_K431007) for controlled expression</li>
-              <li>The Saccharomyces cerevisiae α-factor signal peptide (BBa_K1800001) which directs secretion into the extracellular medium</li>
-              <li>An optimized SP-B coding sequence (BBa_25V3PXG4) adapted to the codon usage of P. pastoris while preserving amino acid identity</li>
-              <li>A c-Myc epitope (BBa_T2008) and a 6×His tag (BBa_K3630006) at the C-terminus to facilitate detection and purification</li>
-              <li>The AOX1 Terminator (BBa_K3196026) which ensures proper transcription termination</li>
-            </ul>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              The recombinant SP-B is expected to:
-            </p>
-            <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4">
-              <li>Fold correctly with its disulfide bonds formed</li>
-              <li>Integrate into lipid layers and reduce surface tension at the air-liquid interface</li>
-              <li>Act synergistically with SP-A and SP-C in the formation of a functional surfactant</li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Design Rationale</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              The coding sequence corresponding to nucleotides 17–1162 of the SFTPB gene was extracted and optimized for expression in P. pastoris, 
-              derived from RefSeq NM_000542.5. Restriction sites (ClaI, XbaI, BamHI, HindIII) were removed, and the GC content was adjusted.
-            </p>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              Translation of the optimized sequence confirmed 1:1 amino acid identity with the mature SP-B peptide. The sequence was cloned between 
-              the EcoRI and XbaI sites of pPICZαA, maintaining the correct reading frame and compatibility with the secretion and purification tags.
-            </p>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Organization of the Composite Part</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              This Composite Part (BBa_25EWPOZO) is structured in the following subpart order to ensure its proper functioning:
-            </p>
-            <div className="bg-gray-50 p-4 rounded-lg mb-4">
-              <p className="text-gray-700 font-medium mb-2">Subpart names:</p>
-              <p className="text-gray-600 text-sm">
-                AOX1 Promoter → Alpha-Factor Secretion Signal → SP-B CDS → c-Myc Epitope → 6×His Tag → AOX1 Terminator
-              </p>
-            </div>
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p className="text-gray-700 font-medium mb-2">Subpart codes in the iGEM Registry:</p>
-              <p className="text-gray-600 text-sm">
-                BBa_K431007 → BBa_K1800001 → BBa_25V3PXG4 → BBa_T2008 → BBa_K3630006 → BBa_K3196026
-              </p>
-            </div>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Biosafety Considerations</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              SP-B is an endogenous, non-toxic human peptide (BSL-1). Escherichia coli TOP10 and P. pastoris X-33 and KM71 are safe hosts. 
-              Zeocin™ was used as a selectable marker.
-            </p>
-            <p className="text-gray-700 leading-relaxed">
-              Handling and disposal were performed under Biosafety Level 1 (BSL-1) protocols. Due to the hydrophobicity of SP-B and the potential 
-              use of detergents/solvents during purification, work was conducted under a fume hood with appropriate personal protective equipment (PPE).
-            </p>
-          </div>
-        </div>
-      </div>
-
-      {/* SP-B Experimental Design */}
-      <div className="bg-white p-6 rounded-lg shadow-sm border">
-        <h3 className="text-2xl font-semibold text-gray-800 mb-4 flex items-center">
-          <span className="w-2 h-8 bg-emerald-500 rounded-full mr-3"></span>
-          SP-B Experimental Design
-        </h3>
-        
-        <div className="space-y-6">
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">Research Question</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              "Is it possible to efficiently express and secrete the mature human SP-B peptide in Pichia pastoris (strains X-33 and KM71), 
-              obtaining proper assembly and functionality comparable to that observed in native human SP-B?"
-            </p>
-          </div>
-
-          <div>
-            <h4 className="text-xl font-semibold text-gray-800 mb-3">SP-B Expression and Purification Plan</h4>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              Induction of the SP-B peptide under the AOX1 promoter in P. pastoris is planned. Given the peptide's high hydrophobicity, 
-              both the secreted fraction and the intracellular/membrane-associated fraction will be processed.
             </p>
             <div className="bg-gray-50 p-4 rounded-lg">
               <p className="text-gray-700 font-medium mb-2">Procedure:</p>

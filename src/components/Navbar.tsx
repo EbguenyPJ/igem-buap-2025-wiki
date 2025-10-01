@@ -56,22 +56,22 @@ export function Navbar() {
   return (
 <header className="fixed z-50 w-full border-b border-gray-200 bg-white/95 backdrop-blur-md">
       <nav className="mx-auto w-full max-w-7xl px-4">
-        {/* Usamos CSS Grid para un centrado perfecto */}
-        <div className="grid h-20 grid-cols-3 items-center">
-          {/* Columna Izquierda: Logo */}
-          <div className="justify-self-start">
+        {/* Layout: Logo izquierda, Menú derecha */}
+        <div className="flex h-20 items-center justify-between">
+          {/* Logo a la izquierda */}
+          <div className="flex-shrink-0">
             <IGemBUAPLogo />
           </div>
 
-          {/* Columna Central: Navegación Desktop */}
-          <div className="hidden justify-self-center lg:block">
+          {/* Navegación Desktop a la derecha */}
+          <div className="hidden lg:block">
             <NavigationMenu viewport={false}>
-              <NavigationMenuList>{navItems}</NavigationMenuList>
+              <NavigationMenuList className="gap-2">{navItems}</NavigationMenuList>
             </NavigationMenu>
           </div>
 
-          {/* Columna Derecha: Botón Menú Móvil */}
-          <div className="justify-self-end lg:hidden">
+          {/* Botón Menú Móvil a la derecha */}
+          <div className="flex-shrink-0 lg:hidden">
             <button
               type="button"
               aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
@@ -96,7 +96,7 @@ export function Navbar() {
             viewport={false}
             className="mt-2 max-w-full justify-start data-[state=open]:overflow-visible"
           >
-            <NavigationMenuList className="flex w-full grow flex-col items-stretch gap-0">
+            <NavigationMenuList className="flex w-full grow flex-col items-stretch gap-2">
               {navItems}
             </NavigationMenuList>
           </NavigationMenu>
