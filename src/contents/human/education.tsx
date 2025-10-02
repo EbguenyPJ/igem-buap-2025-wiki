@@ -730,32 +730,51 @@ const Education = () => {
                 </ul>
               </div>
 
-              <div className="mb-4">
-                <p className="text-center text-primary font-semibold">Take a look to our cutest biotechnology proposals!</p>
-              </div>
+            </div>
+          </div>
+        </div>
 
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
-                  alt="Student biotechnology proposal - bacteria"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
-                  alt="Student biotechnology proposal - flower"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
-                  alt="Student biotechnology proposal - hair dye"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
-                  alt="Student biotechnology proposal - yogurt"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-              </div>
+        {/* Fun Section - Take a Look to our Cutest Biotechnology Proposals */}
+        <div className="mb-12">
+          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+            <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b border-primary/30 pb-2">
+              Take a Look to our Cutest Biotechnology Proposals!
+            </h3>
+            
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
+                alt="Student biotechnology proposal - bacteria"
+                className="w-full rounded-lg border shadow-sm"
+              />
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
+                alt="Student biotechnology proposal - flower"
+                className="w-full rounded-lg border shadow-sm"
+              />
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
+                alt="Student biotechnology proposal - hair dye"
+                className="w-full rounded-lg border shadow-sm"
+              />
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
+                alt="Student biotechnology proposal - yogurt"
+                className="w-full rounded-lg border shadow-sm"
+              />
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-6.webp" 
+                alt="Overall outreach activities"
+                className="w-full rounded-lg border shadow-sm"
+              />
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-5.webp" 
+                alt="Education impact summary"
+                className="w-full rounded-lg border shadow-sm"
+              />
             </div>
           </div>
         </div>
@@ -774,18 +793,7 @@ const Education = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <img 
-            src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-6.webp" 
-            alt="Overall outreach activities"
-            className="w-full rounded-lg border shadow-sm"
-          />
-          <img 
-            src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-5.webp" 
-            alt="Education impact summary"
-            className="w-full rounded-lg border shadow-sm"
-          />
-        </div>
+      
       </div>
     </div>
   );

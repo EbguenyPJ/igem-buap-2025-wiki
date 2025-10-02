@@ -191,18 +191,7 @@ export const TEAMS_MEMBERS: Team[] = [
           "I've explored the passion of STEM through experience in research labs and projects, as well as by learning various programming languages. I am a founding member and Vice President of the Engineering in Medicine and Biology Society (EMBS) student chapter at my university.",
         personalQuote: "Life is a series of decisions.",
       },
-      {
-        avatarUrl: emmanuelAyalaPhoto,
-        name: "Emmanuel Alejandro Ayala Miranda",
-        career: "Lic. en Fisica",
-        linkedinUrl: "www.linkedin.com/in/emmanuel-ayala-5145572a0",
-        email: "am202319591@alm.buap.mx",
-        role: "Student",
-        location: "Toluca, Edo. Mexico",
-        academicProfile:
-          "My academic profile can be described in 3 main research areas: mathematical modeling of physical systems, atomic physics and its interaction under extreme conditions, and scientific dissemination. I also have experience in developing computational modeles and using programming tools to simulate physical processes.",
-        personalQuote: "Live a life you will remember.",
-      },
+     
       {
         avatarUrl: mariaJuarezPhoto,
         name: "María Guadalupe Juárez Hernández",
