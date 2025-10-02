@@ -6,11 +6,11 @@ export function SponsorCard({ name, description, logo }: Sponsor) {
     <Card className="group relative items-center justify-center overflow-hidden border-border bg-igem-card-bg transition-all duration-500 hover:shadow-lg">
       <CardContent className="p-0">
         <div className="flex flex-col items-center justify-center p-4">
-          <figure className="h-auto w-56 overflow-hidden mx-auto">
+          <figure className="w-full h-40 md:h-44 lg:h-48 overflow-hidden mx-auto flex items-center justify-center bg-white rounded-md border border-gray-100">
             <img
               src={logo}
               alt={name}
-              className="h-full w-full overflow-hidden rounded-md object-cover"
+              className="w-full h-full object-contain p-4 scale-100"
             />
           </figure>
         </div>
