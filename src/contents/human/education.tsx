@@ -832,36 +832,7 @@ const Education = () => {
           <div className="">
          
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
-              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
-                  alt="Student biotechnology proposal - bacteria"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
-                  alt="Student biotechnology proposal - flower"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
-                  alt="Student biotechnology proposal - hair dye"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
-                  alt="Student biotechnology proposal - yogurt"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-            </div>
+
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
@@ -888,6 +859,40 @@ const Education = () => {
             </div>
           </div>
         </div>
+
+        <h2 className="text-2xl md:text-3xl lg:text-4xl text-center font-unbounded font-bold text-primary mb-8 md:mb-10">
+        Take a look to our cutest biotechnology proposals!
+          </h2>
+        <div className="grid grid-cols-2 gap-0 md:gap-1 lg:gap-1.5 mb-6 max-w-3xl mx-auto">
+              <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center overflow-hidden rounded-2xl">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
+                  alt="Student biotechnology proposal - bacteria"
+                  className="w-full h-full object-contain rounded-2xl"
+                />
+              </div>
+              <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center overflow-hidden rounded-2xl">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
+                  alt="Student biotechnology proposal - flower"
+                  className="w-full h-full object-contain rounded-2xl"
+                />
+              </div>
+              <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center overflow-hidden rounded-2xl">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
+                  alt="Student biotechnology proposal - hair dye"
+                  className="w-full h-full object-contain rounded-2xl"
+                />
+              </div>
+              <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center overflow-hidden rounded-2xl">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
+                  alt="Student biotechnology proposal - yogurt"
+                  className="w-full h-full object-contain rounded-2xl"
+                />
+              </div>
+            </div>
         <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 md:p-8 rounded-lg border-l-4 border-green-500 mb-8">
           <h3 className="text-2xl font-semibold text-gray-800 mb-4">Overall Impact</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -901,9 +906,11 @@ const Education = () => {
           </p>
         </div>
 
+     
+
         {/* AND REMEMBER Section */}
         <div className="text-center py-16 md:py-20 lg:py-24">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-unbounded font-bold text-primary mb-12 md:mb-16">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-unbounded font-bold text-primary mb-8 md:mb-12">
             AND REMEMBER…
           </h2>
           <div className="max-w-5xl mx-auto">

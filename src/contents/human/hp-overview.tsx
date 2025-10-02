@@ -53,7 +53,7 @@ const Overview = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 mb-8 md:mb-16 px-2">
           {/* Pillar 1: Education */}
           <Card className="border-primary/50 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 bg-white cursor-pointer group h-auto"
-                onClick={() => navigate('/human-practices')}>
+                onClick={() => navigate('/education')}>
             <CardContent className="p-4 md:p-6 h-full flex flex-col">
               <div className="text-center mb-4">
                 <div className="inline-flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-primary rounded-full mb-3 md:mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300">

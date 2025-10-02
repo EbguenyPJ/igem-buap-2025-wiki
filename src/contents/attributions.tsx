@@ -231,7 +231,7 @@ export function Attributions() {
           
           // Filter out Unknown Members - only show members with real names
           const convertedMembers = attributionMembers.filter(member => 
-            member.member.user.publicName !== 'Unknown Member'
+            member.member.user.publicName !== 'Unknown Membe'
           );
           
           // Log warning if some roster members don't have attribution data
