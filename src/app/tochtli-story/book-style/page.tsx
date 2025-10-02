@@ -24,7 +24,35 @@ const kenBurnsVariants = [
 
 export default function TochtliStoryBook() {
   const [currentPage, setCurrentPage] = useState(0);
+  const [dimensions, setDimensions] = useState({ width: 550, height: 733 });
 
+  useEffect(() => {
+    const updateDimensions = () => {
+      const isMobile = window.innerWidth < 768;
+      const isTablet = window.innerWidth >= 768 && window.innerWidth < 1024;
+      
+      if (isMobile) {
+        // Mobile: más pequeño y ajustado
+        setDimensions({
+          width: Math.min(window.innerWidth * 0.85, 350),
+          height: Math.min(window.innerHeight * 0.7, 466)
+        });
+      } else if (isTablet) {
+        // Tablet: tamaño medio
+        setDimensions({
+          width: Math.min(window.innerWidth * 0.7, 450),
+          height: Math.min(window.innerHeight * 0.75, 600)
+        });
+      } else {
+        // Desktop: tamaño completo
+        setDimensions({ width: 550, height: 733 });
+      }
+    };
+
+    updateDimensions();
+    window.addEventListener('resize', updateDimensions);
+    return () => window.removeEventListener('resize', updateDimensions);
+  }, []);
 
   const handlePageFlip = (e: any) => {
     setCurrentPage(e.data);
@@ -33,10 +61,17 @@ export default function TochtliStoryBook() {
   return (
     <div className="storybook-container">
       <AnyFlipBook
-        width={550} height={733}
-        minWidth={315} maxWidth={1000} minHeight={400} maxHeight={1533}
-        maxShadowOpacity={0.5} showCover={true} mobileScrollSupport={true}
-        onFlip={handlePageFlip} className="storybook-album"
+        width={dimensions.width} 
+        height={dimensions.height}
+        minWidth={280} 
+        maxWidth={1000} 
+        minHeight={370} 
+        maxHeight={1533}
+        maxShadowOpacity={0.5} 
+        showCover={true} 
+        mobileScrollSupport={true}
+        onFlip={handlePageFlip} 
+        className="storybook-album"
       >
         <Page className="cover">
           <div className="page-content">

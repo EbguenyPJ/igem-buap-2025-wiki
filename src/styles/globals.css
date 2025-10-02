@@ -323,8 +323,21 @@ display: flex;
 align-items: center;
 justify-content: center;
 background-color: #f0f2f5; 
-padding: 2rem;
+padding: 1rem;
 overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .storybook-container {
+    padding: 0.5rem;
+    height: 100svh; /* Use svh for better mobile support */
+  }
+}
+
+@media (max-width: 480px) {
+  .storybook-container {
+    padding: 0.25rem;
+  }
 }
 
 .storybook-album .page {
@@ -341,6 +354,18 @@ flex-direction: column;
 align-items: center;
 justify-content: center;
 padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-content {
+    padding: 0.75rem;
+  }
 }
 
 .text-page .page-content {
@@ -365,6 +390,12 @@ margin-top: auto;
 margin-bottom: auto;
 }
 
+@media (max-width: 480px) {
+  .text-content {
+    font-size: 0.9rem;
+  }
+}
+
 .page-image {
 width: 100%;
 height: 100%;
@@ -383,6 +414,7 @@ color: #333;
 .text-narrator-en {
 font-size: 1.1rem;
 margin-bottom: 1rem;
+line-height: 1.6;
 }
 
 .text-dialogue-en {
@@ -391,6 +423,31 @@ font-weight: bold;
 font-style: italic;
 color: var(--primary);
 margin-bottom: 1rem;
+line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .text-narrator-en {
+    font-size: 0.95rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .text-dialogue-en {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-narrator-en {
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .text-dialogue-en {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
 }
 
 .separator {
@@ -399,9 +456,22 @@ margin: 2rem auto;
 border-top: 1px dashed #ccc;
 }
 
+@media (max-width: 768px) {
+  .separator {
+    margin: 1.5rem auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .separator {
+    margin: 1rem auto;
+  }
+}
+
 .text-narrator-es, .text-dialogue-es {
 color: #666;
 font-size: 0.9rem;
+line-height: 1.5;
 }
 
 .text-dialogue-es {
@@ -409,14 +479,66 @@ font-style: italic;
 font-weight: bold;
 }
 
+@media (max-width: 768px) {
+  .text-narrator-es, .text-dialogue-es {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .text-narrator-es, .text-dialogue-es {
+    font-size: 0.75rem;
+  }
+}
+
 .cover {
 background: linear-gradient(to bottom right, var(--primary), #4a4e91);
 color: white;
 text-align: center;
 }
+
 .cover h1 {
 font-size: 2.5rem;
 font-weight: bold;
+margin-bottom: 1rem;
+}
+
+.cover h2 {
+font-size: 2rem;
+font-weight: bold;
+}
+
+.cover p {
+font-size: 1rem;
+margin-top: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .cover h1 {
+    font-size: 1.75rem;
+  }
+  
+  .cover h2 {
+    font-size: 1.5rem;
+  }
+  
+  .cover p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .cover h1 {
+    font-size: 1.5rem;
+  }
+  
+  .cover h2 {
+    font-size: 1.25rem;
+  }
+  
+  .cover p {
+    font-size: 0.85rem;
+  }
 }
 
 .page-image-container {
