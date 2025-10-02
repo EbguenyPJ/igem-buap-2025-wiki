@@ -87,6 +87,64 @@ const Education = () => {
 
         <h2 className="text-2xl md:text-3xl font-unbounded font-semibold text-primary mb-6 md:mb-6 mt-10 md:mt-12 border-b-2 border-primary pb-2">ACTIVITIES</h2>
 
+        {/* Cultural Activities subsection */}
+        <div className="mb-12">
+          <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
+            CULTURAL ACTIVITIES
+          </h3>
+          
+          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
+            <h4 className="text-lg md:text-xl font-unbounded font-semibold text-primary mb-4 border-b border-primary/30 pb-2">
+              Visit artisans in Talavera to learn about our cultural origins and what they mean to us.
+            </h4>
+            
+            <div className="space-y-4 mb-6">
+              <div>
+                <span className="font-semibold text-primary">Participants:</span>
+                <span className="text-gray-700 ml-2">Lya Itzel Sánchez Torres, Mariana Hernández Cruz, Ángel Yered Rodríguez Rojas and Vanessa López Navarro, Andrea Tenahua Sánchez.</span>
+              </div>
+              
+              <div>
+                <span className="font-semibold text-primary">Target audience:</span>
+                <span className="text-gray-700 ml-2">The general population</span>
+              </div>
+            </div>
+            
+            <div className="mb-6">
+              <h5 className="font-semibold text-primary mb-2">Activity summary:</h5>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                When the team was founded, one of the initial challenges was finding inspiration for our logo and mascot. We chose Talavera Poblana, a hallmark of our home state of Puebla, as the emblem for our mascot, Tochtli the teporingo.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                Talavera Poblana, which dates back to the 16th century, is a type of glazed ceramic known for its curved designs and the use of cobalt blue alongside other colours. Artisans use it to depict scenes of everyday life, floral motifs and animals on items such as plates, glasses and bowls, which can be customised according to the customer's wishes. The delicate craftsmanship of Talavera Poblana has made it an internationally recognised symbol of Mexico. Although its exact origin is uncertain, it is believed to have emerged on the border between Puebla and Tlaxcala, where clay deposits are abundant.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                As a team of people from Puebla, we identify with our origins and understand the richness of our traditions. This motivates us to value, protect and share Puebla's cultural diversity with the world. For this reason, we visited the 'Taller de Talavera del Ángel' factory in San Pablo del Monte, Tlaxcala, and we had an interview with Prisculiano Porfirio Coyotl Temalatzin to gain an in-depth understanding of the methods and history behind this legacy.
+              </p>
+            </div>
+            
+            <div className="mb-6">
+              <h5 className="font-semibold text-primary mb-2">Key insights:</h5>
+              <p className="text-gray-700 leading-relaxed">
+                We gained a deeper understanding of the step-by-step process behind the creation of Talavera pottery, guided by an artisan. We realised that our identity is linked to many generations of traditions that must be preserved. By learning about our roots, we honour those who came before us and gain a better understanding of the present day. We recognise its international cultural value, and by sharing it with the rest of the world, we can feel proud and promote cultural exchange.
+              </p>
+            </div>
+            
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-111417.webp" 
+                alt="Talavera pottery workshop visit"
+                className="w-full rounded-lg border shadow-sm"
+              />
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-wa0064.webp" 
+                alt="Talavera artisan interview"
+                className="w-full rounded-lg border shadow-sm"
+              />
+            </div>
+          </div>
+        </div>
+
         {/* Talks and discussion panels subsection */}
         <div className="mb-12">
           <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b-2 border-primary pb-2">
@@ -791,6 +849,20 @@ const Education = () => {
           <p className="text-xs md:text-sm text-gray-600 italic">
             <strong>Disclaimer:</strong> The total audience figure is based on typical ratings and engagement metrics, and should be considered indicative only, not an exact count.
           </p>
+        </div>
+
+        {/* AND REMEMBER Section */}
+        <div className="text-center py-16 md:py-20 lg:py-24">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-unbounded font-bold text-primary mb-12 md:mb-16">
+            AND REMEMBER…
+          </h2>
+          <div className="max-w-5xl mx-auto">
+            <img 
+              src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/researchfor.webp" 
+              alt="Research for the future"
+              className="w-full h-auto rounded-lg shadow-xl"
+            />
+          </div>
         </div>
 
       

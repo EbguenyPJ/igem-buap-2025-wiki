@@ -199,7 +199,8 @@ export function Contribution() {
               Composite Parts
             </h3>
             
-            <div className="overflow-x-auto">
+            {/* Desktop Table View */}
+            <div className="hidden lg:block overflow-x-auto">
               <table className="w-full bg-white border border-gray-200 rounded-lg shadow-sm">
                 <thead className="bg-primary text-white">
                   <tr>
@@ -246,6 +247,60 @@ export function Contribution() {
                   </tr>
                 </tbody>
               </table>
+            </div>
+
+            {/* Mobile Card View */}
+            <div className="lg:hidden space-y-4">
+              {/* SP-A Card */}
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
+                <div className="flex flex-col space-y-3">
+                  <div className="flex justify-between items-start">
+                    <div className="font-mono text-sm font-semibold text-primary">BBa_25VKTGER</div>
+                    <span className="px-2 py-1 bg-green-100 text-green-800 rounded-full text-xs font-semibold">Registered</span>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-1">SP-A under System-inducible</h4>
+                    <p className="text-sm text-primary/60 mb-2">Length: 2373 kb</p>
+                    <p className="text-sm text-primary/80">
+                      Encodes human surfactant protein A (SP-A) under the methanol-inducible AOX1 promoter. The α-factor signal peptide directs secretion of the protein into the extracellular medium. The cMYC and 6×His tags allow detection and purification.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* SP-B Card */}
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
+                <div className="flex flex-col space-y-3">
+                  <div className="flex justify-between items-start">
+                    <div className="font-mono text-sm font-semibold text-primary">BBa_25EWPOZO</div>
+                    <span className="px-2 py-1 bg-green-100 text-green-800 rounded-full text-xs font-semibold">Registered</span>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-1">SP-B under System-inducible</h4>
+                    <p className="text-sm text-primary/60 mb-2">Length: 2690 kb</p>
+                    <p className="text-sm text-primary/80">
+                      Encodes human surfactant protein B (SP-B) under the methanol-inducible AOX1 promoter. The α-factor signal peptide directs secretion of the protein into the extracellular medium. The cMYC and 6×His tags allow detection and purification.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              {/* SP-C Card */}
+              <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
+                <div className="flex flex-col space-y-3">
+                  <div className="flex justify-between items-start">
+                    <div className="font-mono text-sm font-semibold text-primary">BBa_25I6WLL2</div>
+                    <span className="px-2 py-1 bg-green-100 text-green-800 rounded-full text-xs font-semibold">Registered</span>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-primary mb-1">SP-C under System-inducible</h4>
+                    <p className="text-sm text-primary/60 mb-2">Length: 2140 kb</p>
+                    <p className="text-sm text-primary/80">
+                      Encodes human surfactant protein C (SP-C) under the methanol-inducible AOX1 promoter. The α-factor signal peptide directs secretion of the protein into the extracellular medium. The cMYC and 6×His tags allow detection and purification.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
