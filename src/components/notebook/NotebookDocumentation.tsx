@@ -1,4 +1,5 @@
 import React from 'react';
+import { Card, CardContent } from '../ui/card';
 
 const NotebookDocumentation: React.FC = () => {
 
@@ -274,7 +275,7 @@ const NotebookDocumentation: React.FC = () => {
   ];
 
   return (
-    <div className="space-y-8">
+    <><div className="space-y-8">
       {/* Header Section */}
       <div className="bg-gradient-to-r from-indigo-50 to-purple-50 p-6 rounded-lg border-l-4 border-indigo-500">
         <h2 className="text-3xl font-bold text-gray-800 mb-2">iGEM BUAP - Puebla #5575</h2>
@@ -288,12 +289,12 @@ const NotebookDocumentation: React.FC = () => {
           <span className="w-2 h-8 bg-indigo-500 rounded-full mr-3"></span>
           Laboratory Timeline
         </h3>
-        
+
         <div className="space-y-6">
           {notebookEntries.map((entry, index) => (
             <div key={index} className="border-l-4 border-indigo-200 pl-6 pb-6 relative">
               <div className="absolute -left-2 top-0 w-4 h-4 bg-indigo-500 rounded-full"></div>
-              
+
               <div className="bg-gray-50 p-4 rounded-lg">
                 <div className="flex justify-between items-start mb-3">
                   <h4 className="text-lg font-semibold text-gray-800">{entry.title}</h4>
@@ -301,9 +302,9 @@ const NotebookDocumentation: React.FC = () => {
                     {entry.date}
                   </span>
                 </div>
-                
+
                 <p className="text-gray-700 mb-3">{entry.content}</p>
-                
+
                 {entry.details && (
                   <div className="mb-4">
                     {entry.details.map((detail, detailIndex) => {
@@ -317,7 +318,7 @@ const NotebookDocumentation: React.FC = () => {
                         </p>
                       );
                     })}
-                    
+
                     {/* Render tables if present */}
                     {entry.tables && entry.tables.map((table, tableIndex) => (
                       <div key={tableIndex} className="mt-4">
@@ -346,14 +347,13 @@ const NotebookDocumentation: React.FC = () => {
                     ))}
                   </div>
                 )}
-                
+
                 {entry.image && (
                   <div className="mb-4">
-                    <img 
-                      src={entry.image} 
+                    <img
+                      src={entry.image}
                       alt={`Figure ${index + 1}`}
-                      className="w-full max-w-md mx-auto rounded-lg border shadow-sm"
-                    />
+                      className="w-full max-w-md mx-auto rounded-lg border shadow-sm" />
                     <p className="text-xs text-gray-500 mt-2 text-center italic">
                       {entry.imageCaption}
                     </p>
@@ -371,7 +371,7 @@ const NotebookDocumentation: React.FC = () => {
           <span className="w-2 h-8 bg-green-500 rounded-full mr-3"></span>
           Experimental Summary
         </h3>
-        
+
         <div className="grid md:grid-cols-2 gap-6">
           <div className="bg-green-50 p-4 rounded-lg">
             <h4 className="text-lg font-semibold text-green-800 mb-3">Key Achievements</h4>
@@ -384,7 +384,7 @@ const NotebookDocumentation: React.FC = () => {
               <li>• Successful transformation of P. pastoris X-33 and KM71 strains</li>
             </ul>
           </div>
-          
+
           <div className="bg-blue-50 p-4 rounded-lg">
             <h4 className="text-lg font-semibold text-blue-800 mb-3">Technical Parameters</h4>
             <ul className="text-sm text-blue-700 space-y-2">
@@ -405,7 +405,7 @@ const NotebookDocumentation: React.FC = () => {
           <span className="w-2 h-8 bg-purple-500 rounded-full mr-3"></span>
           Standard Protocols Used
         </h3>
-        
+
         <div className="grid md:grid-cols-3 gap-4">
           <div className="bg-purple-50 p-4 rounded-lg">
             <h4 className="font-semibold text-purple-800 mb-2">Media Preparation</h4>
@@ -416,7 +416,7 @@ const NotebookDocumentation: React.FC = () => {
               <li>• YPDS with Zeocin</li>
             </ul>
           </div>
-          
+
           <div className="bg-purple-50 p-4 rounded-lg">
             <h4 className="font-semibold text-purple-800 mb-2">Molecular Techniques</h4>
             <ul className="text-sm text-purple-700 space-y-1">
@@ -426,7 +426,7 @@ const NotebookDocumentation: React.FC = () => {
               <li>• Spectrophotometry</li>
             </ul>
           </div>
-          
+
           <div className="bg-purple-50 p-4 rounded-lg">
             <h4 className="font-semibold text-purple-800 mb-2">Transformation</h4>
             <ul className="text-sm text-purple-700 space-y-1">
@@ -438,7 +438,26 @@ const NotebookDocumentation: React.FC = () => {
           </div>
         </div>
       </div>
-    </div>
+    </div><div className="mt-12 space-y-4">
+        <h3 className="text-lg md:text-xl font-semibold text-gray-800">
+          Experimental Results and Progress
+        </h3>
+
+        <p className="text-gray-700 text-sm">
+          Check out our experimental results and progress in the following PDF:
+        </p>
+
+        <Card className="border border-gray-200 rounded-2xl overflow-hidden">
+          <CardContent className="p-4 bg-gradient-to-b from-gray-50 to-white">
+            <div className="w-full h-[80vh] flex justify-center">
+              <iframe
+                src="https://static.igem.wiki/teams/5575/wikisresource/experimentsdocuments/detection-and-purification-of-c-myc-tagged-proteins-according-to-the-ppicz-manual-1-compressed.pdf"
+                title="Experimental Results and Progress"
+                className="w-full h-full rounded-xl" />
+            </div>
+          </CardContent>
+        </Card>
+      </div></>
   );
 };
 
