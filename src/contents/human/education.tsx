@@ -131,16 +131,20 @@ const Education = () => {
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-111417.webp" 
-                alt="Talavera pottery workshop visit"
-                className="w-full rounded-lg border shadow-sm"
-              />
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-wa0064.webp" 
-                alt="Talavera artisan interview"
-                className="w-full rounded-lg border shadow-sm"
-              />
+              <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-111417.webp" 
+                  alt="Talavera pottery workshop visit"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-20250423-wa0064.webp" 
+                  alt="Talavera artisan interview"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -196,16 +200,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/presentaci-n-del-equipo-al-grupo-2.webp" 
-                  alt="Team presentation to biotechnology students"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2919.webp" 
-                  alt="Team presentation activity"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/presentaci-n-del-equipo-al-grupo-2.webp" 
+                    alt="Team presentation to biotechnology students"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2919.webp" 
+                    alt="Team presentation activity"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -257,16 +265,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-11.webp" 
-                  alt="Medical students presentation"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-10.webp" 
-                  alt="Medical students activity"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-11.webp" 
+                    alt="Medical students presentation"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-10.webp" 
+                    alt="Medical students activity"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -316,16 +328,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-9.webp" 
-                  alt="Biotechnology students presentation"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2918.webp" 
-                  alt="Biotechnology students activity"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-9.webp" 
+                    alt="Biotechnology students presentation"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2918.webp" 
+                    alt="Biotechnology students activity"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -381,16 +397,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-15.webp" 
-                  alt="Social media science communication"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-14.webp" 
-                  alt="Social media content"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-15.webp" 
+                    alt="Social media science communication"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-14.webp" 
+                    alt="Social media content"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -445,16 +465,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3896.webp" 
-                  alt="Dr. Norarizbeth Lara Flores interview"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3897.webp" 
-                  alt="Yeast interview activity"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3896.webp" 
+                    alt="Dr. Norarizbeth Lara Flores interview"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3897.webp" 
+                    alt="Yeast interview activity"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -507,16 +531,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-16.webp" 
-                  alt="SICOMPUEBLA radio interview"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2781.webp" 
-                  alt="Radio station activity"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-16.webp" 
+                    alt="SICOMPUEBLA radio interview"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2781.webp" 
+                    alt="Radio station activity"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -558,16 +586,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-18.webp" 
-                  alt="TV BUAP interview"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-17.webp" 
-                  alt="TV BUAP broadcasting"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-18.webp" 
+                    alt="TV BUAP interview"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-17.webp" 
+                    alt="TV BUAP broadcasting"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -609,11 +641,13 @@ const Education = () => {
               </div>
 
               <div className="flex justify-center">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3915.webp" 
-                  alt="Interview with Colombian Doctor Eulalia Amador"
-                  className="w-full max-w-md rounded-lg border shadow-sm"
-                />
+                <div className="w-full max-w-2xl h-[250px] md:h-[350px] lg:h-[400px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-3915.webp" 
+                    alt="Interview with Colombian Doctor Eulalia Amador"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -662,11 +696,13 @@ const Education = () => {
               </div>
 
               <div className="flex justify-center">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo.webp" 
-                  alt="Visit to NICU - Pediatrics Department"
-                  className="w-full max-w-2xl rounded-lg border shadow-sm"
-                />
+                <div className="w-full max-w-3xl h-[250px] md:h-[350px] lg:h-[400px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo.webp" 
+                    alt="Visit to NICU - Pediatrics Department"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -727,16 +763,20 @@ const Education = () => {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-1.webp" 
-                  alt="Elementary school workshop activities"
-                  className="w-full rounded-lg border shadow-sm"
-                />
-                <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-7.webp" 
-                  alt="Elementary school students engagement"
-                  className="w-full rounded-lg border shadow-sm"
-                />
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-1.webp" 
+                    alt="Elementary school workshop activities"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-7.webp" 
+                    alt="Elementary school students engagement"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
               </div>
             </div>
 
@@ -793,39 +833,51 @@ const Education = () => {
          
             
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
-                alt="Student biotechnology proposal - bacteria"
-                className="w-full rounded-lg border shadow-sm"
-              />
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
-                alt="Student biotechnology proposal - flower"
-                className="w-full rounded-lg border shadow-sm"
-              />
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
-                alt="Student biotechnology proposal - hair dye"
-                className="w-full rounded-lg border shadow-sm"
-              />
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
-                alt="Student biotechnology proposal - yogurt"
-                className="w-full rounded-lg border shadow-sm"
-              />
+              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/lemo-bacteria.webp" 
+                  alt="Student biotechnology proposal - bacteria"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/flowerr.webp" 
+                  alt="Student biotechnology proposal - flower"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/hair-dye.webp" 
+                  alt="Student biotechnology proposal - hair dye"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="w-full h-[150px] md:h-[200px] lg:h-[250px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/yogurr.webp" 
+                  alt="Student biotechnology proposal - yogurt"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-6.webp" 
-                alt="Overall outreach activities"
-                className="w-full rounded-lg border shadow-sm"
-              />
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-5.webp" 
-                alt="Education impact summary"
-                className="w-full rounded-lg border shadow-sm"
-              />
+              <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-6.webp" 
+                  alt="Overall outreach activities"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="w-full h-[200px] md:h-[280px] lg:h-[350px] flex items-center justify-center bg-gray-50 rounded-lg border shadow-sm overflow-hidden">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/agregar-un-t-tulo-zip-5.webp" 
+                  alt="Education impact summary"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -855,11 +907,13 @@ const Education = () => {
             AND REMEMBER…
           </h2>
           <div className="max-w-5xl mx-auto">
-            <img 
-              src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/researchfor.webp" 
-              alt="Research for the future"
-              className="w-full h-auto rounded-lg shadow-xl"
-            />
+            <div className="w-full h-[300px] md:h-[450px] lg:h-[550px] flex items-center justify-center bg-gray-50 rounded-lg shadow-xl overflow-hidden">
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/researchfor.webp" 
+                alt="Research for the future"
+                className="w-full h-full object-contain"
+              />
+            </div>
           </div>
         </div>
 
