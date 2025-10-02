@@ -197,7 +197,7 @@ const Education = () => {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <img 
-                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/img-2918.webp" 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/presentaci-n-del-equipo-al-grupo-2.webp" 
                   alt="Team presentation to biotechnology students"
                   className="w-full rounded-lg border shadow-sm"
                 />
