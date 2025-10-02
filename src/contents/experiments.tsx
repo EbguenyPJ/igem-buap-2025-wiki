@@ -609,7 +609,7 @@ export function Experiments() {
       <div>
         <section className="mb-3 md:mb-5 border-b-2 border-primary">
           <h2 className="font-poppins pb-2 text-lg md:text-2xl font-semibold text-primary">
-          PICHIA PASTORIS PROTOCOL MANUAL
+          <i>PICHIA PASTORIS</i> PROTOCOL MANUAL
           </h2>
         </section>
 

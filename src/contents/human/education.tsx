@@ -788,16 +788,9 @@ const Education = () => {
                 </ul>
               </div>
 
-            </div>
-          </div>
-        </div>
-
-        {/* Fun Section - Take a Look to our Cutest Biotechnology Proposals */}
-        <div className="mb-12">
-          <div className="bg-white border border-gray-200 rounded-lg p-6 md:p-8 shadow-sm">
-            <h3 className="text-xl md:text-2xl font-unbounded font-semibold text-primary mb-6 border-b border-primary/30 pb-2">
-              Take a Look to our Cutest Biotechnology Proposals!
-            </h3>
+              <div className="mb-12">
+          <div className="">
+         
             
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
               <img 
@@ -838,6 +831,11 @@ const Education = () => {
         </div>
 
         {/* Overall Impact Summary */}
+ 
+
+            </div>
+          </div>
+        </div>
         <div className="bg-gradient-to-r from-green-50 to-blue-50 p-6 md:p-8 rounded-lg border-l-4 border-green-500 mb-8">
           <h3 className="text-2xl font-semibold text-gray-800 mb-4">Overall Impact</h3>
           <p className="text-gray-700 leading-relaxed mb-4">
@@ -864,6 +862,9 @@ const Education = () => {
             />
           </div>
         </div>
+
+        {/* Fun Section - Take a Look to our Cutest Biotechnology Proposals */}
+       
 
       
       </div>

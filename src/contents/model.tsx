@@ -104,7 +104,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2965.webp"
                   alt="Yield coefficient equation"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
               </div>
            
@@ -124,14 +124,13 @@ export function Model() {
             <h4 className="text-md md:text-lg font-semibold text-gray-800 mb-3">3.1 Strain KM71</h4>
             <p className="text-gray-700 mb-2">Specific growth rate (µ):</p>
             <div className="bg-gray-50 p-4 rounded-lg mb-2">
-            <div className="flex justify-center items-center gap-x-2">
-
+              <div className="flex justify-center items-center gap-x-2">
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2966.webp"
                   alt="KM71 growth rate equation"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
-                   (1)
+                <span className="text-sm md:text-base">(1)</span>
               </div>
             </div>
             
@@ -146,9 +145,9 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2967.webp"
                   alt="X-33 growth rate equation"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
-                     (2)
+                <span className="text-sm md:text-base">(2)</span>
               </div>
             </div>
       
@@ -162,13 +161,13 @@ export function Model() {
               substrate consumption are applied to simulate crop dynamics.
             </p>
             <div className="bg-gray-50 p-4 rounded-lg mb-4">
-            <div className="flex justify-center items-center gap-x-2">
+              <div className="flex justify-center items-center gap-x-2">
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2968.webp"
                   alt="Growth and substrate equations"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
-                (3)
+                <span className="text-sm md:text-base">(3)</span>
               </div>
             </div>
          
@@ -194,57 +193,74 @@ export function Model() {
           </ul>
 
           {/* Figures */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure1.webp"
-                alt="KM71 simulation figure 1"
-                className="w-full h-auto rounded-lg"
-              />
-           
+          <div className="space-y-4 md:space-y-6 mb-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure1.webp"
+                    alt="KM71 simulation figure 1"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 1: KM71 glucose consumption</p>
+              </div>
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure2.webp"
+                    alt="KM71 simulation figure 2"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 2: KM71 biomass growth</p>
+              </div>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure2.webp"
-                alt="KM71 simulation figure 2"
-                className="w-full h-auto rounded-lg"
-              />
             
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure3.webp"
+                    alt="X-33 simulation figure 3"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 3: X-33 glucose consumption</p>
+              </div>
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure4.webp"
+                    alt="X-33 simulation figure 4"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 4: X-33 biomass growth</p>
+              </div>
             </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure3.webp"
-                alt="X-33 simulation figure 3"
-                className="w-full h-auto rounded-lg"
-              />
-    
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure4.webp"
-                alt="X-33 simulation figure 4"
-                className="w-full h-auto rounded-lg"
-              />
-           
-            </div>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure-5.webp"
-                alt="Simulation figure 5"
-                className="w-full h-auto rounded-lg"
-              />
-         
-            </div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure6.webp"
-                alt="Simulation figure 6"
-                className="w-full h-auto rounded-lg"
-              />
-       
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure-5.webp"
+                    alt="Simulation figure 5"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 5: Combined analysis</p>
+              </div>
+              <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+                <div className="w-full h-[180px] md:h-[250px] lg:h-[300px] flex items-center justify-center">
+                  <img 
+                    src="https://static.igem.wiki/teams/5575/wikisresource/model/figure6.webp"
+                    alt="Simulation figure 6"
+                    className="w-full h-full rounded-lg object-contain"
+                  />
+                </div>
+                <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 6: Growth dynamics</p>
+              </div>
             </div>
           </div>
         </div>
@@ -255,13 +271,15 @@ export function Model() {
           <p className="text-gray-700 mb-4">
             Strain X-33 shows a higher growth rate than KM71, reflected in faster substrate depletion.
           </p>
-          <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm mb-6">
-            <img 
-              src="https://static.igem.wiki/teams/5575/wikisresource/model/figure7.webp"
-              alt="Strain comparison"
-              className="w-full h-auto rounded-lg"
-            />
-            
+          <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm mb-6">
+            <div className="w-full h-[220px] md:h-[300px] lg:h-[400px] flex items-center justify-center">
+              <img 
+                src="https://static.igem.wiki/teams/5575/wikisresource/model/figure7.webp"
+                alt="Strain comparison"
+                className="w-full h-full rounded-lg object-contain"
+              />
+            </div>
+            <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Figure 7: Comparison between KM71 and X-33 strains</p>
           </div>
 
           <div className="bg-blue-50 border-l-4 border-primary p-4 rounded-r-lg">
@@ -271,7 +289,7 @@ export function Model() {
               <img 
                 src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2976.webp"
                 alt="Biomass equations"
-                className="max-w-md h-auto"
+                className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
               />
             </div>
           </div>
@@ -314,13 +332,15 @@ export function Model() {
           {/* 6.1 Kinetic Parameters */}
           <div className="mb-4">
             <h4 className="text-md md:text-lg font-semibold text-gray-800 mb-3">6.1 Kinetic Parameters</h4>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3015.webp"
-                alt="Kinetic parameters table"
-                className="w-full h-auto rounded-lg"
-              />
-              <p className="text-sm text-gray-600 mt-2 text-center italic">Table 3. Kinetic parameters and initial conditions</p>
+            <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="w-full overflow-x-auto">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3015.webp"
+                  alt="Kinetic parameters table"
+                  className="w-full h-auto rounded-lg object-contain"
+                />
+              </div>
+              <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">Table 3. Kinetic parameters and initial conditions</p>
             </div>
           </div>
 
@@ -347,7 +367,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2995.webp"
                   alt="General equations"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
               </div>
             </div>
@@ -359,7 +379,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2996.webp"
                   alt="Batch culture equations"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
               </div>
             </div>
@@ -371,7 +391,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2997.webp"
                   alt="Evaporation equations"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
               </div>
             </div>
@@ -383,7 +403,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2998.webp"
                   alt="Fed-batch equations"
-                  className="max-w-md h-auto"
+                  className="w-full max-w-xs md:max-w-md lg:max-w-lg h-auto object-contain"
                 />
               </div>
             </div>
@@ -415,25 +435,29 @@ export function Model() {
             Numerical simulations show the temporal evolution of the three variables in each scenario.
           </p>
 
-          <div className="space-y-6">
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/km71.webp"
-                alt="KM71 simulation"
-                className="w-full h-auto rounded-lg"
-              />
-              <p className="text-sm text-gray-600 mt-2 text-center italic">
+          <div className="space-y-4 md:space-y-6">
+            <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="w-full h-[220px] md:h-[300px] lg:h-[400px] flex items-center justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/model/km71.webp"
+                  alt="KM71 simulation"
+                  className="w-full h-full rounded-lg object-contain"
+                />
+              </div>
+              <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">
                 Figure 8: Simulation of the three cultivation scenarios with an initial volume of 0.5 L KM71
               </p>
             </div>
 
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/x-33.webp"
-                alt="X-33 simulation"
-                className="w-full h-auto rounded-lg"
-              />
-              <p className="text-sm text-gray-600 mt-2 text-center italic">
+            <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="w-full h-[220px] md:h-[300px] lg:h-[400px] flex items-center justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/model/x-33.webp"
+                  alt="X-33 simulation"
+                  className="w-full h-full rounded-lg object-contain"
+                />
+              </div>
+              <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">
                 Figure 9: Simulation of the three cultivation scenarios with an initial volume of 0.5 L X-33
               </p>
             </div>
@@ -503,7 +527,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-2999.webp"
                   alt="Y_p/x equation"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
             </div>
@@ -525,7 +549,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3001.webp"
                   alt="Specific product coefficient"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
             </div>
@@ -545,7 +569,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3002.webp"
                   alt="q_p equation"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
             </div>
@@ -561,7 +585,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3003.webp"
                   alt="dP/dt equation"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
               <p className="text-gray-700 text-center">
@@ -572,7 +596,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3004.webp"
                   alt="q_p = Y_p/x equation"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
 
@@ -583,7 +607,7 @@ export function Model() {
                 <img 
                   src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3005.webp"
                   alt="Final model equation"
-                  className="max-w-sm h-auto"
+                  className="w-full max-w-[250px] md:max-w-sm lg:max-w-md h-auto object-contain"
                 />
               </div>
            
@@ -630,7 +654,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3006.webp"
                       alt="Delta X equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
                 
@@ -642,7 +666,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/ec17.webp"
                       alt="X1 equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
                  
@@ -654,7 +678,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3008.webp"
                       alt="Delta P equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
              
@@ -666,7 +690,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3009.webp"
                       alt="P1 equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
              
@@ -688,7 +712,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3010.webp"
                       alt="Delta X at t=2"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
                
@@ -700,7 +724,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3011.webp"
                       alt="X2 equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
 
@@ -712,7 +736,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3012.webp"
                       alt="Delta P at t=2"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
        
@@ -724,7 +748,7 @@ export function Model() {
                     <img 
                       src="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/model2/img-3013.webp"
                       alt="P2 equation"
-                      className="max-w-xs h-auto"
+                      className="w-full max-w-[200px] md:max-w-xs h-auto object-contain"
                     />
                   </div>
       
@@ -767,14 +791,16 @@ export function Model() {
                 and stabilizing at the same time.
               </li>
             </ul>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/simulationofgrowth.webp"
-                alt="Simulation of biomass and protein"
-                className="w-full h-auto rounded-lg"
-              />
-              <p className="text-sm text-gray-600 mt-2 text-center italic">
-              Figure 8. Simulation of biomass concentration and SP-A1 protein. Biomass grows exponentially until glucose is depleted, at which point the concentration of the protein also stabilizes.
+            <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="w-full h-[220px] md:h-[300px] lg:h-[400px] flex items-center justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/model/simulationofgrowth.webp"
+                  alt="Simulation of biomass and protein"
+                  className="w-full h-full rounded-lg object-contain"
+                />
+              </div>
+              <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">
+              Figure 10: Simulation of biomass concentration and SP-A1 protein. Biomass grows exponentially until glucose is depleted, at which point the concentration of the protein also stabilizes.
               </p>
             </div>
           </div>
@@ -798,14 +824,16 @@ export function Model() {
                 during growth and falls to zero when the culture enters the stationary phase.
               </li>
             </ul>
-            <div className="bg-white border border-gray-200 rounded-lg p-4 shadow-sm">
-              <img 
-                src="https://static.igem.wiki/teams/5575/wikisresource/model/relation-between.webp"
-                alt="Relationship between growth rate and productivity"
-                className="w-full h-auto rounded-lg"
-              />
-              <p className="text-sm text-gray-600 mt-2 text-center italic">
-                Figure 2: Relationship between specific growth rate (µ) and specific productivity (q<sub>P</sub>) 
+            <div className="bg-white border border-gray-200 rounded-lg p-3 md:p-4 shadow-sm">
+              <div className="w-full h-[220px] md:h-[300px] lg:h-[400px] flex items-center justify-center">
+                <img 
+                  src="https://static.igem.wiki/teams/5575/wikisresource/model/relation-between.webp"
+                  alt="Relationship between growth rate and productivity"
+                  className="w-full h-full rounded-lg object-contain"
+                />
+              </div>
+              <p className="text-xs md:text-sm text-gray-600 mt-2 text-center italic">
+                Figure 11: Relationship between specific growth rate (µ) and specific productivity (q<sub>P</sub>) 
                 throughout the culture. Both rates remain constant during the exponential growth phase and fall 
                 to zero when the substrate is depleted.
               </p>
