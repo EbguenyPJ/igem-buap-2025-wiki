@@ -495,7 +495,7 @@ const NotebookDocumentation: React.FC = () => {
                 <p>The extraction protocol was performed with 3 mL of inoculum.</p>
                 <p>Four 50 µL tubes of plasmid DNA were obtained: two tubes with plasmid A and two with plasmid C, purified and suspended in nuclease-free water.</p>
                 <p>A 1% agarose gel was run to verify plasmid identity.</p>
-                <p>https://static.igem.wiki/teams/5575/wlwiki/img-3067.webp LINK IGEM</p>
+            
               </div>
 
               <div className="mb-4">
@@ -783,7 +783,7 @@ const NotebookDocumentation: React.FC = () => {
               </div>
 
               <p className="text-gray-700 mb-3">Successful insertion of the empty plasmid digested with XbaI into the two P. pastoris strains was achieved.</p>
-              <p className="text-gray-700 mb-3">LinkdeiGEM: https://static.igem.wiki/teams/5575/bitacola/f8.webp</p>
+            
 
               <div className="mb-4">
                 <img src={images.figure8} alt="Figure 8" className="w-full max-w-md mx-auto rounded-lg border shadow-sm" />
