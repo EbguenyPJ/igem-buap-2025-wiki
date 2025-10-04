@@ -2,7 +2,6 @@ import { SpeechBubble } from "@/components/visuals/SpeechBubble";
 import { TochtliAvatar } from "@/components/visuals/TochtliAvatar";
 import { cn } from "@/lib/utils";
 import { Dialog } from "@/types/dialog";
-import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Parallax } from "react-scroll-parallax";
 import { TypeAnimation } from "react-type-animation";
@@ -17,20 +16,7 @@ export function TochtliDialogue({
   directionsTail,
   changeDirection,
   isScientific,
-  audioSrc,
-  audioUnlocked,
-  isSoundEnabled,
 }: Dialog) {
-  useEffect(() => {
-    if (!audioSrc || !audioUnlocked || !isSoundEnabled) return;
-
-    const audio = new Audio(audioSrc);
-    audio.play();
-
-    return () => {
-      audio.pause();
-    };
-  }, [audioSrc, audioUnlocked, isSoundEnabled]);
 
   const isDual = Boolean(avatar2Src);
 
