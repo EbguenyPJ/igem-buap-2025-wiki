@@ -1,6 +1,6 @@
-export * from "./advisors";
+
 export * from "./attributions";
-export * from "./collaborators";
+
 export * from "./contribution";
 export * from "./description";
 export * from "./dryLab";
