@@ -3,8 +3,8 @@ import { useState, useEffect, forwardRef, Ref, useRef } from 'react';
 import HTMLFlipBook from 'react-pageflip';
 import { storyData } from '@/consts/tochtli-story-data';
 import { motion } from 'framer-motion';
-import { Volume2, VolumeX } from 'lucide-react';
-import backCoverImage from '@/assets/images/iGem-buap.webp';
+
+
 
 const Page = forwardRef<HTMLDivElement, { children: React.ReactNode, className?: string }>(({ children, className }, ref) => {
   return (
@@ -119,7 +119,9 @@ export default function TochtliStoryBook() {
 
         <Page className="cover">
           <div className="page-content">
-            <img src={backCoverImage} alt="iGEM BUAP Logo" className="cover-image" />
+           
+              <img src={"https://static.igem.wiki/teams/5575/wikisresource/home/logoprincipal.webp"} alt="iGEM BUAP Logo" className="cover-image w-auto h-auto bg-white p-4" />
+         
             <div className="cover-text">
               <h2>The End</h2>
             </div>

@@ -4,7 +4,6 @@ import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { ChevronDown, Dna, Users, Trophy, BookOpen, Mail, Github, Instagram, X } from "lucide-react"
-import iGemLogo from "@/assets/images/hp-images/igem-buap-logo.png"
 
 export default function HomePage() {
   const [isVisible, setIsVisible] = useState(false)
@@ -29,7 +28,7 @@ export default function HomePage() {
       <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-[#B8C8E8]/20 shadow-sm">
         <div className="container mx-auto px-4 py-4 md:py-6 flex items-center justify-between">
           <div className="flex items-center space-x-2 md:space-x-3">
-            <img src={iGemLogo} alt="iGEM BUAP Logo" width={40} height={40} className="md:w-[50px] md:h-[50px] animate-pulse" />
+            <img src="https://static.igem.wiki/teams/5575/wikisresource/home/logoprincipal.webp" alt="iGEM BUAP Logo" width={40} height={40} className="md:w-[50px] md:h-[50px] animate-pulse" />
             <span className="text-[#292B60] font-bold text-lg md:text-2xl">iGEM BUAP</span>
           </div>
           <div className="hidden md:flex space-x-8">
@@ -105,7 +104,7 @@ export default function HomePage() {
             <div className="mb-6 md:mb-8 flex justify-center">
               <div className="relative">
                 <img
-                  src={iGemLogo}
+                  src="https://static.igem.wiki/teams/5575/wikisresource/home/logoprincipal.webp"
                   alt="iGEM BUAP Logo"
                   width={150}
                   height={150}
@@ -784,7 +783,7 @@ export default function HomePage() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <div className="flex items-center space-x-3 mb-4 md:mb-0">
-              <img src={iGemLogo} alt="iGEM BUAP Logo" width={40} height={40} />
+              <img src="https://static.igem.wiki/teams/5575/wikisresource/home/logoprincipal.webp" alt="iGEM BUAP Logo" width={40} height={40} />
               <span className="text-white font-bold">iGEM BUAP Puebla 2024</span>
             </div>
             <p className="text-white/70 text-center md:text-right">

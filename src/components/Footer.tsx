@@ -1,5 +1,4 @@
 import { stringToSlug } from "../utils";
-import iGemLogo from "@/assets/images/hp-images/igem-buap-logo.png";
 
 export function Footer() {
   const teamYear = import.meta.env.VITE_TEAM_YEAR;
@@ -148,9 +147,9 @@ export function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="flex items-center space-x-3">
               <img 
-                src={iGemLogo} 
+                src="https://static.igem.wiki/teams/5575/wikisresource/home/logo-white.webp" 
                 alt="iGEM BUAP Logo" 
-                className="h-12 w-auto filter brightness-0 invert"
+                className="h-12 w-auto filter brightness-0 invert drop-shadow-lg"
               />
               <div>
                 <p className="font-semibold text-lg">iGEM BUAP Puebla 2025</p>
