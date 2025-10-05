@@ -260,21 +260,23 @@ const IntegratedHumanPractices: React.FC = () => {
               It is important to note that these findings should be interpreted as indicative rather than conclusive due to the limited sample size. The complete dataset, including all responses, is available in the Excel file provided below.
             </p>
             
-            {/* Excel Download */}
+            {/* PDF Viewer */}
             <div className="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-400">
               <h4 className="text-lg font-semibold text-blue-800 mb-3">Complete Survey Dataset</h4>
               <p className="text-blue-700 mb-4">
-                Download the complete Excel file with all survey responses and detailed analysis.
+                See the complete PDF
               </p>
               <a 
-                href="https://docs.google.com/spreadsheets/d/1oSWKM7RTZJqtTgV2bqLOabOWXLEAuqTQ/export?format=xlsx"
-                download="Complete_Survey_Dataset.xlsx"
+                href="https://static.igem.wiki/teams/5575/wikisresource/humanpractices/surfactory.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors"
               >
                 <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clipRule="evenodd" />
+                  <path d="M10 12a2 2 0 100-4 2 2 0 000 4z" />
+                  <path fillRule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clipRule="evenodd" />
                 </svg>
-                Download Complete Dataset
+                View Complete Dataset
               </a>
             </div>
           </div>
