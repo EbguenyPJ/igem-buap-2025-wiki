@@ -573,3 +573,128 @@ margin-bottom: 2rem;
 .cover-text {
 text-shadow: 0 2px 5px rgba(0,0,0,0.5);
 }
+/* ===== Tochtli's Story: botón de portada + barra de reproductor ===== */
+.cover-play-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.1rem auto 0.4rem;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #b3123b 0%, #7a0c28 100%);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.cover-play-button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+.cover-play-button:active {
+  transform: scale(0.98);
+}
+
+.storybook-controls {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 9999px;
+  /* Liquid glass: translúcido en reposo para no tapar el fondo */
+  background: rgba(22, 22, 28, 0.32);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25); /* brillo superior tipo vidrio */
+  transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Sube el contraste solo al interactuar (hover o navegación por teclado) */
+.storybook-controls:hover,
+.storybook-controls:focus-within {
+  background: rgba(18, 18, 24, 0.74);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.sb-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+.sb-ctrl-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.08);
+}
+.sb-ctrl-btn:active {
+  transform: scale(0.94);
+}
+
+.sb-ctrl-play {
+  width: 48px;
+  height: 48px;
+  background: #b3123b;
+}
+.sb-ctrl-play:hover {
+  background: #cd1746;
+}
+
+.sb-ctrl-progress {
+  min-width: 92px;
+  padding: 0 0.6rem;
+  color: #f2f2f2;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Pulso suave cuando hay narración sonando */
+.sb-ctrl-audio-active {
+  color: #ffd166;
+  animation: sb-audio-pulse 1.4s ease-in-out infinite;
+}
+@keyframes sb-audio-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+
+@media (max-width: 480px) {
+  .storybook-controls {
+    gap: 0.15rem;
+    padding: 0.3rem 0.5rem;
+  }
+  .sb-ctrl-btn { width: 36px; height: 36px; }
+  .sb-ctrl-play { width: 44px; height: 44px; }
+  .sb-ctrl-progress { min-width: 70px; font-size: 0.72rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-play-button,
+  .sb-ctrl-btn,
+  .sb-ctrl-audio-active {
+    transition: none;
+    animation: none;
+  }
+}

@@ -3,13 +3,27 @@ import { WaveDivider } from "@/components/visuals/WaveDivider";
 import { homeDialogues } from "@/consts/dialogues/home-dialogs";
 const SurFactory = 'https://static.igem.wiki/teams/5575/wikisresource/img-3804.webp';
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { AnimatePresence } from "framer-motion";
 import { ScrollTrigger } from "@/components/visuals/ScrollTrigger"; 
 
 export function Home() {
   const [activeIndex, setActiveIndex] = useState(-1);
+  const [audioUnlocked, setAudioUnlocked] = useState(false);
+  const [isSoundEnabled, setIsSoundEnabled] = useState(false);
 
+  useEffect(() => {
+    const unlockAudio = () => {
+      setAudioUnlocked(true);
+      document.removeEventListener("click", unlockAudio);
+    };
+    
+    document.addEventListener("click", unlockAudio);
+
+    return () => {
+      document.removeEventListener("click", unlockAudio);
+    };
+  }, []);
 
   return (
     <>
@@ -40,6 +54,12 @@ export function Home() {
       </section>
 
       <section className="relative w-full">
+        <button
+          onClick={() => setIsSoundEnabled(!isSoundEnabled)}
+          className="fixed bottom-5 right-5 z-50 rounded-full bg-black/50 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-black/70"
+        >
+          {isSoundEnabled ? "Disable Sound" : "Enable Sound"}
+        </button>
 
         <div className="sticky top-0 flex h-screen items-center justify-center">
 
@@ -48,6 +68,8 @@ export function Home() {
               <TochtliDialogue
                 key={activeIndex}
                 {...homeDialogues[activeIndex]}
+                audioUnlocked={audioUnlocked}
+                isSoundEnabled={isSoundEnabled}
               />
             )}
           </AnimatePresence>

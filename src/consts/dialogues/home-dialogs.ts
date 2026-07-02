@@ -9,7 +9,12 @@ const pichiaPastoris = "https://static.igem.wiki/teams/5575/wikisresource/pichia
 const tochtliWithHisLaptop = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-his-laptop.webp";
 const tochtliWithPichia = "https://static.igem.wiki/teams/5575/wikisresource/tochtli-with-pichia.webp";
 
-
+import tochtliSpeech1 from "@/assets/audios/TochtliSpeech1.mp3";
+import tochtliSpeech2 from "@/assets/audios/TochtliSpeech2.mp3";
+import tochtliSpeech3 from "@/assets/audios/TochtliSpeech3.mp3";
+import tochtliSpeech4 from "@/assets/audios/TochtliSpeech4.mp3";
+import tochtliSpeech5 from "@/assets/audios/TochtliSpeech5.mp3";
+import tochtliSpeech6 from "@/assets/audios/TochtliSpeech6.mp3";
 
 import { Dialog } from "@/types/dialog";
 
@@ -18,6 +23,7 @@ export const homeDialogues: Dialog[] = [
     id: 1,
     text: "Hi everyone! My name's Tochtli, I'm a small volcano rabbit with a passion for science and innovation. I love exploring the world of synthetic biology and discovering new ways of improving people's lives.",
     avatarSrc: tochtliHappyAvatar,
+    audioSrc: tochtliSpeech1,
     avatarAltText: "Tochtli happy avatar",
     directionsTail: {
       mobile: "down",
@@ -31,6 +37,7 @@ export const homeDialogues: Dialog[] = [
     avatarSrc: tochtliDeflatingBalloon,
     avatarAltText: "Tochtli deflating balloon",
     avatar2Src: tochtliInflatingBallon,
+    audioSrc: tochtliSpeech2,
     avatar2AltText: "Tochtli inflating balloon",
     directionsTail: {
       mobile: "down",
@@ -44,6 +51,7 @@ export const homeDialogues: Dialog[] = [
     avatarSrc: pulmones,
     avatarAltText: "Lungs",
     avatar2Src: alveolos,
+    audioSrc: tochtliSpeech3,
     avatar2AltText: "Alveolis",
     directionsTail: {
       mobile: "down",
@@ -58,6 +66,7 @@ export const homeDialogues: Dialog[] = [
     avatarSrc: tochtliADN,
     avatarAltText: "Tochtli ADN",
     avatar2Src: pichiaPastoris,
+    audioSrc: tochtliSpeech4,
     avatar2AltText: "Pichia pastoris",
     directionsTail: {
       mobile: "down",
@@ -71,6 +80,7 @@ export const homeDialogues: Dialog[] = [
     id: 5,
     text: "Join us on this exciting journey and discover how synthetic biology can improve people's health and lives!",
     avatarSrc: tochtliWithHisLaptop,
+    audioSrc: tochtliSpeech5,
     avatarAltText: "Tochtli with his laptop",
     directionsTail: {
       mobile: "down",
@@ -82,6 +92,7 @@ export const homeDialogues: Dialog[] = [
     id: 6,
     text: "With Pichia pastoris as our ally, we're ready to inflate the innovation balloons and make breathing easier for everyone",
     avatarSrc: tochtliWithPichia,
+    audioSrc: tochtliSpeech6,
     avatarAltText: "Tochtli with Pichia",
     directionsTail: {
       mobile: "down",

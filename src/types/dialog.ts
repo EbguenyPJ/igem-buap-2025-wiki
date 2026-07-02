@@ -14,4 +14,7 @@ export interface Dialog {
   };
   changeDirection: boolean;
   isScientific?: boolean;
+  audioSrc?: string;
+  audioUnlocked?: boolean;
+  isSoundEnabled?: boolean;
 }
