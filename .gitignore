@@ -25,6 +25,8 @@ dist-ssr
 
 # Environment variables
 .env
+.env.example
+.env.production
 .env.local
 .env.development.local
 .env.test.local
@@ -54,3 +56,12 @@ node_modules/
 # Temporary files
 *.tmp
 *.temp
+
+# Base de conocimiento generada del chatbot Tochtli (se regenera con `npm run kb`)
+TOCHTLI_CHATBOT.md
+src/generated/
+# Wrangler: variables locales del Worker (secretos)
+.dev.vars
+
+# Wrangler: caché/estado local
+.wrangler/

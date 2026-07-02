@@ -56,7 +56,7 @@ export function Home() {
       <section className="relative w-full">
         <button
           onClick={() => setIsSoundEnabled(!isSoundEnabled)}
-          className="fixed bottom-5 right-5 z-50 rounded-full bg-black/50 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-black/70"
+          className="fixed bottom-5 left-5 z-50 rounded-full bg-black/50 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-black/70"
         >
           {isSoundEnabled ? "Disable Sound" : "Enable Sound"}
         </button>

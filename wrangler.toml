@@ -1,0 +1,24 @@
+# Configuración del Worker de Cloudflare para el chatbot Tochtli (producción).
+# Despliegue: ver TOCHTLI_CHATBOT.md → sección "Despliegue a producción".
+
+name = "tochtli-chat"
+main = "worker/index.mjs"
+compatibility_date = "2025-01-01"
+
+# Variables públicas (no secretas). Ajusta ALLOWED_ORIGINS al dominio real de la
+# wiki en producción. Puedes incluir varios separados por coma.
+[vars]
+TOCHTLI_MODEL = "claude-haiku-4-5"
+ALLOWED_ORIGINS = "https://2025.igem.wiki,http://localhost:5173"
+
+# La API key se guarda como SECRETO (no aquí):
+#   npx wrangler secret put ANTHROPIC_API_KEY
+
+# Rate limiting por IP (8 peticiones por ventana de 60 s). El "namespace_id" es un
+# identificador arbitrario único dentro de tu cuenta; el "period" solo admite 10 o 60.
+# Si borras este bloque, el Worker sigue funcionando pero sin límite por IP.
+[[unsafe.bindings]]
+name = "RATE_LIMITER"
+type = "ratelimit"
+namespace_id = "1001"
+simple = { limit = 8, period = 60 }

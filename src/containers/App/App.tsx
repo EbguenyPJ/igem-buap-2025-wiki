@@ -8,6 +8,7 @@ import { Navbar } from "@/components/Navbar";
 import { NavbarMobile } from "@/components/NavbarMobile";
 import { PatternBackground } from "@/components/visuals/PatternBackground";
 import ScrollToTop from "@/components/ScrollToTop";
+import { TochtliChat } from "@/components/TochtliChat";
 
 const App = () => {
   const pathMapping = getPathMapping();
@@ -72,6 +73,9 @@ const App = () => {
       </div>
 
       <Footer />
+
+      {/* Chatbot flotante Tochtli (RAG) */}
+      <TochtliChat />
     </div>
   );
 };

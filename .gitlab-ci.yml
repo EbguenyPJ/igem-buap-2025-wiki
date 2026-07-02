@@ -1,26 +1,27 @@
-image: node:18.20.0
+image: node:20
 
+# Publica la wiki ESTÁTICA en el servidor de iGEM (GitLab Pages).
+# El backend del chatbot (Worker de Cloudflare) se despliega aparte con Wrangler
+# (ver TOCHTLI_CHATBOT.md); no forma parte de este pipeline.
 pages:
   stage: build
   cache:
     - key:
         files:
-          - yarn.lock
+          - package-lock.json
       paths:
-        - .yarn-cache/
+        - .npm/
   before_script:
-    - echo 'yarn-offline-mirror ".yarn-cache/"' >> .yarnrc
-    - echo 'yarn-offline-mirror-pruning true' >> .yarnrc
-    - yarn install --frozen-lockfile
+    - npm ci --cache .npm --prefer-offline
   script:
-    - yarn build:optimized
+    - npm run build
     - cp -a dist/. public/
     - echo '/* /index.html 200' > public/_redirects
     - find public -name "*.map" -delete  # Remove source maps to reduce size
   artifacts:
     paths:
       - public
-    expire_in: 1 hour 
+    expire_in: 1 hour
   rules:
     - if: $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH
       when: never # No runners will run on branches other than main
